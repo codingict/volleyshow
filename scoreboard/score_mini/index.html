@@ -1,0 +1,144 @@
+
+	
+	
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="viewport" content="width=device-width,initial-scale=1">	
+		<script src="jquery.min.js"></script>       
+		<link rel="stylesheet" href="scoreboard.css" type="text/css" media="all">		
+		<style>
+			:root {
+				--color_home: 		#dc0d2d;																					/* COLOR TEAM HOME */
+				--color_guest: 		#043a5c;																					/* COLOR TEAM GUEST */	
+			}
+			.sgrlogo		{background: white url(assets/img/LogoLegaSerieA.png) no-repeat center; background-size:contain}	/* LOGO COMPETITION */
+			.boxhomelogo	{background: url(assets/img/teams/) no-repeat center; background-size:contain}						/* LOGO TEAM HOME */
+			.boxguestlogo	{background: url(assets/img/teams/) no-repeat center; background-size:contain}						/* LOGO TEAM GUEST */
+			.timeout 		{display: none;}																					/* TIMEOUT VIEW23 */
+			.substition 	{display: none;}																					/* SUBSTITION VIEW */
+			.challenge 		{display: none}																						/* CHALLENGE VIEW */
+			.challenge 		{display: none}																						/* CHALLENGE VIEW */
+			#main			{display: none}		
+		</style>		
+		
+
+	
+                <section id="splash" style="display:block">
+			<div style="background: white; height:100vh; display:flex; justify-content:center; align-items:center">
+				<img style="height:40vh" src="assets/img/LogoLegaSerieA.png">
+			</div>
+		</section>
+		
+		<section id="main">		
+                    <div class="container">
+			
+			<!-- Header -->
+			<div class="box boxhometeam" style="background: linear-gradient(72deg, #FFF 20%, #eee 81%, var(--color_home) 100%);">
+				<span data-field=""></span>
+				<div class="box boxhomelogo"></div>
+			</div>
+			<div class="box boxguestteam" style="background: linear-gradient(-72deg, #FFF 20%, #eee 81%, var(--color_guest) 100%);">
+				<span data-field=""></span>
+				<div class="box boxguestlogo"></div>
+			</div>
+			<div class="box boxhomesets" style="background:var(--color_home);" data-field="set1">0</div>
+			<div class="box boxguestsets" style="background:var(--color_guest);" data-field="set2">0</div>
+			
+			<!-- main view -->
+			
+<!--
+<div class="main sgrlogo"></div>
+-->
+
+			<div class="main box boxhomepts serveHome" data-field="score1" id="pts1">0</div>
+			<div class="main box boxguestpts serveGuest" data-field="score2" id="pts2">0</div>
+			
+			<div class="main box secondliners box1set" id="box1set">
+				<div class="sethome" data-field="1sethome">0</div>
+				<div class="labelset">SET1</div>
+				<div class="setguest" data-field="1setguest">0</div>
+			</div>
+			<div class="main box secondliners box2set" id="box2set">
+				<div class="sethome" data-field="2sethome">0</div>
+				<div class="labelset">SET2</div>
+				<div class="setguest" data-field="2setguest">0</div>
+			</div>
+			<div class="main box secondliners box3set" id="box3set">
+				<div class="sethome" data-field="3sethome">0</div>
+				<div class="labelset">SET3</div>
+				<div class="setguest" data-field="3setguest">0</div>
+			</div>
+			<div class="main box secondliners box4set" id="box4set">
+				<div class="sethome" data-field="4sethome">0</div>
+				<div class="labelset">SET4</div>
+				<div class="setguest" data-field="4setguest">0</div>
+			</div>
+
+			<!-- Timeout view -->
+			<div class="timeout secondaryview box boxhomepts" data-field="score1" style="color:var(--color_home);"></div>
+			<div class="timeout secondaryview box boxguestpts" data-field="score2" style="color:var(--color_guest);"></div>
+			<div class="timeout secondaryview box bannerbox boxtimeout">			
+				<div>
+					<div class="timeouttitle">TIMEOUT</div>
+				</div>
+				<div class="timeouttime" data-field="timeouttime"></div>
+			</div>
+			
+			<!-- Substitution view -->
+			<div class="substition secondaryview box boxhomepts" data-field="score1" style="color:var(--color_home);" id="pts1"></div>
+			<div class="substition secondaryview box boxguestpts" data-field="score2" style="color:var(--color_guest);" id="pts2"></div>
+			<div class="substition secondaryview box bannerbox boxsubstition">
+				<div class="substitionOut">
+					<div class="substitiontitle">OUT</div>
+					<div class="substitionphoto" style="background: white url(assets/img/Shirt.png) no-repeat center; background-size: 100% 100%;" data-field="subShirtOut"></div>
+					<div class="substitionname">
+					
+						<b data-field="subNameOut"></b></div>
+				</div>
+				<!-- <div class="substitionarrows" style="background: url(assets/img/arrows.png) no-repeat center; background-size:contain"></div> -->
+				<div class="substitionIn">
+					<div class="substitiontitle">IN</div>
+					<div class="substitionphoto" style="background: white url(assets/img/Shirt.png) no-repeat center; background-size: 100% 100%;" data-field="subShirtIn"></div>
+					<div class="substitionname">
+						
+						<b data-field="subNameIn"></b></div>
+				</div>
+			</div>
+
+			<!-- Challenge view -->
+			<div class="challenge secondaryview box boxhomepts" data-field="score1" style="color:var(--color_home);" id="pts1"></div>
+			<div class="challenge secondaryview box boxguestpts" data-field="score2" style="color:var(--color_guest);" id="pts2"></div>
+			<div class="challenge secondaryview box bannerbox boxchallenge">
+				<div>
+					<div class="challengeteam1" style="color:var(--color_home);"><span data-field="teamname1">Home</span></div>
+					<div class="challengeteam2" style="color:var(--color_guest);"><span data-field="teamname2">Guest</span></div>
+					<div class="challengetitle">CHALLENGE</div>
+					<!-- <div class="challengetype">Block Touch</div> -->
+				</div>
+				<!--<div class="challengeresult" style="background: red;">
+					NO
+				</div>-->
+			</div>
+			
+			<!-- Footer 
+			<div class="box boxtimer" data-field="timer"></div>
+			<div class=" box secondliners boxsubstitions boxhomesubstitions" data-field="sub1">0</div>
+			<div class=" box secondliners boxsubstitions boxguestsubstitions" data-field="sub2">0</div>
+			<div class=" box secondliners boxtimeouts boxhometimeouts" data-field="timeout1">0</div>
+			<div class=" box secondliners boxtimeouts boxguesttimeouts" data-field="timeout2">0</div>
+			<div class=" box secondliners boxchallenges boxhomechallenges" data-field="vc1">0</div>
+			<div class=" box secondliners boxchallenges boxguestchallenges" data-field="vc2">0</div>	
+-->
+		
+		   </div>
+
+
+		</section>
+	
+	
+
+	<script type="text/javascript" src="scoreboard.js"></script>
+		
+	
+

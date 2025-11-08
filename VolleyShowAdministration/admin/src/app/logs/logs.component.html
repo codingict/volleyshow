@@ -1,0 +1,27 @@
+<mat-toolbar class="bg-color1">
+    <span>Logs</span>
+</mat-toolbar>
+<div style="padding:10px;">
+
+<ng-container *ngFor="let l of logs">
+  <mat-accordion style="margin-bottom:10px">
+      <mat-expansion-panel (opened)="getLog(l);l['open'] = true;"
+                          (closed)="l['open'] = false">
+        <mat-expansion-panel-header>
+          <mat-panel-title>
+              <b>{{l['file']}}</b>
+          </mat-panel-title>
+          <mat-panel-description>
+              <!-- Giovedi 30 giugno 2020 (12:00:00) -->
+          </mat-panel-description>
+        </mat-expansion-panel-header>
+        <ng-container *ngFor="let ld of l['details']">
+          <p>{{ld}}</p>
+        </ng-container>
+        
+      </mat-expansion-panel>
+  </mat-accordion>
+  <div style="padding-top:10px"></div>
+</ng-container>
+
+</div>

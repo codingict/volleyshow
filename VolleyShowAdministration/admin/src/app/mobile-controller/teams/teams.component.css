@@ -1,0 +1,72 @@
+.mat-tab-labels {
+  justify-content: center !important;
+}
+
+.controller-panel{
+  margin: 12px;
+  border-radius: 8px;
+  box-shadow: none;
+  border: 1px solid #efefef;
+}
+
+.panel-close{
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.chip-player-position, .chip-player-position-off, .chip-player-captain, .chip-player-libero{
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 10px;
+}
+.chip-player-position{
+  background: #b6f3b6;
+  margin-left: 0px;
+}
+
+.chip-player-position-off{
+  background:lightgray;
+  margin-left: 0px;
+}
+
+.chip-player-captain{
+  background: lightblue;
+}
+
+.chip-player-libero{
+  background: lightsteelblue;
+}
+
+.list-item-text{
+  font-size: 1.2em !important;
+}
+
+.popup-container {
+  position: fixed;
+  top: 0px;
+  left: 0;
+  padding: 120px 4%;
+  width: 92%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 4; 
+}
+
+
+#introMessage{
+  height: 100%;
+  background: #00296b;
+  color: white;
+  padding: 20px;
+}
+
+.button-action-teams{
+  position: absolute;
+  z-index: 2;
+  border: 1px solid lightgray;
+  margin: 0 4px;
+  padding: 0px 12px;
+  line-height: 30px;
+  box-shadow: none;
+}

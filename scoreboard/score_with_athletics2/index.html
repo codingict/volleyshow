@@ -1,0 +1,184 @@
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="jquery.min.js"></script>
+<link rel="stylesheet" href="atlscoreboard.css" type="text/css" media="all">		
+<style>
+:root
+{
+   --color_home: red /* COLOR TEAM HOME */
+   --color_guest: blue /* COLOR TEAM GUEST */	
+}
+#main {display: flex} /* MAIN VIEW */
+#splash {display: none} /* SPLASH VIEW */
+.sgrbanner {background: white url(assets/img/banner.jpg) no-repeat center; background-size:contain} /* BANNER */
+.boxhomelogo {background: white url(assets/img/teams/.png) no-repeat center; background-size:90%} /* LOGO TEAM HOME */
+.boxguestlogo {background: white url(assets/img/teams/.png) no-repeat center; background-size:90%} /* LOGO TEAM GUEST */
+.timeout {display: none} /* TIMEOUT VIEW */
+.substition {display: none} /* SUBSTITION VIEW */
+.challenge {display: none} /* CHALLENGE VIEW */
+</style>
+<section id="splash">
+	<div style="background: white; height:100vh; display:flex; justify-content:center; align-items:center">				
+		<img style="height:16vh" src="assets/img/banner.jpg">
+	</div>
+</section>
+
+<section id="main">
+  <div class="container">
+	
+	<!-- Header -->
+	<div class="box boxtimer ">SET <span data-field="set"></span></div>			
+	<div class="box boxhometeam serveHome">
+
+                
+		<span class="serveHome" data-field="teamname1"></span>
+<div class="ball serveHome"></div>
+
+		<div class="box boxhomelogo"></div>
+	</div>
+	<div class="box boxguestteam serveGuest">
+
+<div class="ball serveGuest"></div>
+
+		<span class="serveGuest active" data-field="teamname2"></span>
+
+                
+                <div class="box boxguestlogo"></div>
+	</div>
+	<div class="box boxhomesets" style="background:var(--color_home);" data-field="set1"></div>
+	<div class="box boxguestsets" style="background:var(--color_guest);" data-field="set2"></div>
+	
+	<!-- main view -->			
+	<div class="main box boxhomepts serveHome" data-field="score1" id="pts1"></div>
+	<div class="main box boxguestpts serveGuest active" data-field="score2" id="pts2"></div>			
+	<div class="main box secondliners boxtimeouts">
+		<div class="valueHome" data-field="timeout1"></div>
+		<div class="label">TO</div>
+		<div class="valueGuest" data-field="timeout2"></div>
+	</div>
+	<div class="main box secondliners boxsubstitions">
+		<div class="valueHome" data-field="sub1"></div>
+		<div class="label">SUB</div>
+		<div class="valueGuest" data-field="sub2"></div>
+	</div>
+	<div class="main box secondliners boxchallenges">
+		<div class="valueHome" data-field="vc1"></div>
+		<div class="label">CHA</div>
+		<div class="valueGuest" data-field="vc2"></div>
+	</div>
+	
+	<div class="main box secondliners box1set" id="box1set">
+		<div class="sethome active" data-field="1sethome"></div>
+		<div class="labelset">I</div>
+		<div class="setguest" data-field="1setguest"></div>
+	</div>
+	<div class="main box secondliners box2set" id="box2set">
+		<div class="sethome" data-field="2sethome"></div>
+		<div class="labelset">II</div>
+		<div class="setguest active" data-field="2setguest"></div>
+	</div>
+	<div class="main box secondliners box3set" id="box3set">
+		<div class="sethome" data-field="3sethome"></div>
+		<div class="labelset">III</div>
+		<div class="setguest active" data-field="3setguest"></div>
+	</div>
+	<div class="main box secondliners box4set" id="box4set">
+		<div class="sethome" data-field="4sethome"></div>
+		<div class="labelset">IV</div>
+		<div class="setguest" data-field="4setguest"></div>
+	</div>
+	<div class="main box secondliners box5set" id="box5set">
+		<div class="sethome" data-field="5sethome"></div>
+		<div class="labelset">V</div>
+		<div class="setguest" data-field="5setguest"></div>
+	</div>
+		
+	<!-- Aside (home) -->
+	<div class="asidehome">
+	<table>
+		<tbody id="players1"></tbody>
+	</table>
+	</div>
+	
+	<!-- Aside (guest) -->
+	<div class="asideguest">
+	<table>
+		<tbody id="players2"></tbody>
+	</table>
+	</div>
+	
+	<!-- Timeout view -->
+
+	<div class="timeout secondaryview box bannerbox boxtimeout">			
+		<div>
+			<div class="timeoutteam1"><span data-field="teamname1"></span></div>
+			<div class="timeoutteam2"><span data-field="teamname2"></span></div>
+			<div class="timeouttitle">TIMEOUT</div>
+		</div>
+		<div class="timeouttime" data-field="timeouttime"></div>
+	</div>
+
+	<!-- Substitution view -->
+	<div class="substition secondaryview box bannerbox boxsubstition">
+		<div class="substitionOut">
+			<div class="substitiontitle">OUT</div>
+			<div class="substitionname">
+				<span class="subShirt" data-field="subShirtOut">&ensp;</span>
+				<b class="subName" data-field="subNameOut"></b></div>
+		</div>
+		<div class="substitionIn">
+			<div class="substitiontitle">IN</div>
+			<div class="substitionname">
+				<span class="subShirt" data-field="subShirtIn">&ensp;</span>
+				<b class="subName" data-field="subNameIn"></b></div>
+		</div>
+	</div>
+
+	<!-- Challenge view -->
+	<div class="challenge secondaryview box bannerbox boxchallenge">
+		<div>
+			<div class="challengeteam1" style="color:var(--color_home);"><span data-field="teamname1">Home</span></div>
+			<div class="challengeteam2" style="color:var(--color_guest);"><span data-field="teamname2">Guest</span></div>
+			<div class="challengetitle">CHALLENGE REQUEST</div>
+			<div class="challengedesc" data-field="challengeDesc"></div>
+		</div>
+		<!-- <div class="challengeresult" style="background: red;"> </div> -->
+	</div>
+
+
+<!-- Endset view 
+
+	<div class="endset secondaryview box bannerbox boxtimeout">			
+		<div>
+			<div class="endsettitle">FINE SET</div>
+		</div>
+		
+	</div>
+-->
+	
+	<!-- Footer -->
+	<div class="main sgrbanner"></div>
+
+  </div>
+</section>
+
+<table>
+	<tbody>
+        <tr class="player" id="templatePlayer1">
+		<td><div id="playerShirtNumber"></div></td>
+		<td><div id="playerName"></div></td>
+                <td><div id="libero">(L)</div></td>
+	</tr>
+	<tr class="player" id="templatePlayer2">
+		<td><div id="playerShirtNumber"></div></td>
+		<td><div id="playerName"></div></td>
+                <td><div id="libero">(L)</div></td>
+	</tr>
+</tbody></table>
+
+<script type="text/javascript" src="scoreboard.js"></script>
+<script>order_player="shirt";</script>
+<script>view_all_player=false;</script>
+

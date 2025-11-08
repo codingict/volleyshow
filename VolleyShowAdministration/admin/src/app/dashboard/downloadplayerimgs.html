@@ -1,0 +1,13 @@
+<div mat-dialog-title>
+    <h2>Aggiornamento immagini giocatori</h2>
+</div>
+<div>
+    <b>ID Team</b><br>
+    <input name="id_team"  class="bg-color2" type="text" [(ngModel)]="data.id_team"><br><br>
+    <b>Lista Matricole FIPAV</b><br>
+    <textarea style="width:100%" class="bg-color2" name="idplayerlist" rows="5" [(ngModel)]="idplayerlist"></textarea><br><br>
+</div>
+<div>
+    <button mat-button (click)="save()" cdkFocusInitial>PROCEDI</button>
+    <button mat-button (click)="close()">ANNULLA</button>
+</div>

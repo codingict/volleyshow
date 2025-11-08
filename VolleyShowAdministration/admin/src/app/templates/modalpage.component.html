@@ -1,0 +1,7 @@
+
+<angular-editor [placeholder]="'Enter text here...'" [config]="editorConfig" [(ngModel)]="data.page"></angular-editor>
+<!--<textarea  rows="50" cols="150" style="width:100%" name="page" [(ngModel)]="data.page" ></textarea>-->
+<div mat-dialog-actions>
+    <button mat-button [mat-dialog-close]="data.page" cdkFocusInitial>SALVA</button>
+    <button mat-button (click)="close()">CHIUDI</button>
+</div>

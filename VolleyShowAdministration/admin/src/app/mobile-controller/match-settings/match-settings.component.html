@@ -1,0 +1,171 @@
+<mat-accordion >
+  <mat-expansion-panel style="margin: 10px 0;" class="flat-panel" [expanded]="expandedPanel && expandedPanel.includes('end-set')">
+    <mat-expansion-panel-header>
+        <mat-panel-title style="font-weight: bold;">
+          <mat-icon aria-hidden="false" aria-label="Example home icon" class="setting-icon" style="background: #f92e2f;">video_library</mat-icon>
+          Schermate
+        </mat-panel-title>
+    </mat-expansion-panel-header>
+
+    <mat-accordion>
+      <mat-expansion-panel>
+          <mat-expansion-panel-header>
+              <mat-panel-title>
+                <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;">slideshow</mat-icon>
+                Starting 6
+              </mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <button mat-raised-button (click)="playScoreboardTemplate('starting-six')" class="btn-team w-100 play-button">
+            <mat-icon aria-hidden="false" style="color: lightslategray; ">play_arrow</mat-icon>
+            Play Starting Six 
+          </button>
+          <app-starting-six-settings style="width: 100%;"></app-starting-six-settings>
+
+      </mat-expansion-panel>
+
+      <mat-expansion-panel>
+          <mat-expansion-panel-header>
+              <mat-panel-title>
+                <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;">slideshow</mat-icon>
+                Scoreboard
+              </mat-panel-title>
+          </mat-expansion-panel-header>
+          <app-in-set-settings style="margin-top: 20px;"></app-in-set-settings>
+          <br>
+          <br>
+          
+          <button mat-raised-button (click)="playScoreboardTemplate('in-set')" class="btn-team w-100 play-button">
+            <mat-icon aria-hidden="false" style="color: lightslategray;">play_arrow</mat-icon>
+            Play Scoreboard
+          </button>
+  
+      </mat-expansion-panel>
+
+      <mat-expansion-panel [expanded]="expandedPanel === 'end-set'">
+          <mat-expansion-panel-header>
+              <mat-panel-title>
+                <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;">slideshow</mat-icon>
+                End set
+              </mat-panel-title>
+          </mat-expansion-panel-header>
+  
+          
+          <button mat-raised-button (click)="playScoreboardTemplate('end-set')" class="btn-team w-100 play-button">
+            <mat-icon aria-hidden="false" style="color: lightslategray; ">play_arrow</mat-icon>
+            Play End Set
+        </button>
+        <app-end-set-settings></app-end-set-settings>
+  
+      </mat-expansion-panel>
+
+
+      <mat-expansion-panel>
+        <mat-expansion-panel-header>
+            <mat-panel-title>
+              <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;">slideshow</mat-icon>
+              Splash screen
+            </mat-panel-title>
+        </mat-expansion-panel-header>
+
+        <app-splash-screen-settings></app-splash-screen-settings>
+        
+        <button mat-raised-button (click)="playScoreboardTemplate('splash-screen')" class="btn-team w-100 play-button">
+          <mat-icon aria-hidden="false" style="color: lightslategray; ">play_arrow</mat-icon>
+          Play splash screen
+      </button>
+
+
+    </mat-expansion-panel>
+
+
+    </mat-accordion>
+
+  </mat-expansion-panel>
+
+  <mat-expansion-panel style="margin: 10px 0;" class="flat-panel" [expanded]="expandedPanel && expandedPanel.includes('configurations')">
+      <mat-expansion-panel-header>
+          <mat-panel-title style="font-weight: bold;">
+            <mat-icon aria-hidden="false" aria-label="Example home icon" class="setting-icon" style="background: #0775fc;">tune</mat-icon>
+            Configurazioni
+          </mat-panel-title>
+      </mat-expansion-panel-header>
+
+      <!--
+      <mat-form-field>
+        <mat-label>Competition</mat-label>
+        <mat-select (selectionChange)="onCompetitionSelected()" [(ngModel)]="scoreboardConfig.settings.registry">
+          <mat-option value="fipav">Automatico (Superlega)</mat-option>
+          <mat-option value="lega">Automatico (Altre) o Manuale</mat-option>
+        </mat-select>
+      </mat-form-field>
+      -->
+      
+      <mat-form-field>
+        <mat-label>Timeout seconds</mat-label>
+        <input matInput [(ngModel)]="matchInfo.countdowntime" (ngModelChange)="syncUpMatchInfo()" type="number">
+      </mat-form-field>
+      <div *ngIf="matchInfo.eventsParameters">
+        <mat-form-field>
+          <mat-label>Max timeouts per set</mat-label>
+          <input matInput [(ngModel)]="matchInfo.eventsParameters.maxTimeoutsPerSet" (ngModelChange)="syncUpMatchInfo()" type="number">
+        </mat-form-field>
+        <mat-form-field>
+          <mat-label>Max subs per set</mat-label>
+          <input matInput [(ngModel)]="matchInfo.eventsParameters.maxSubsPerSet" (ngModelChange)="syncUpMatchInfo()" type="number">
+        </mat-form-field>
+        <mat-form-field>
+          <mat-label>Max challenges per set</mat-label>
+          <input matInput [(ngModel)]="matchInfo.eventsParameters.maxChallengesPerSet" (ngModelChange)="syncUpMatchInfo()" type="number">
+        </mat-form-field>
+        <mat-form-field>
+          <mat-label>Base points to win set</mat-label>
+          <input matInput [(ngModel)]="matchInfo.eventsParameters.basePointsToWinSet" (ngModelChange)="syncUpMatchInfo()" type="number">
+        </mat-form-field>
+        <mat-form-field>
+          <mat-label>Base sets to win match</mat-label>
+          <input matInput [(ngModel)]="matchInfo.eventsParameters.baseSetsToWinMatch" (ngModelChange)="syncUpMatchInfo()" type="number">
+        </mat-form-field>
+      </div>
+
+  </mat-expansion-panel>
+
+  <mat-expansion-panel style="margin: 10px 0;" class="flat-panel">
+      <mat-expansion-panel-header>
+          <mat-panel-title style="font-weight: bold;">
+            <mat-icon aria-hidden="false" aria-label="Example home icon" class="setting-icon" style="background: #56e064;">filter_1</mat-icon>
+            Sets
+          </mat-panel-title>
+      </mat-expansion-panel-header>
+
+      <app-sets-settings></app-sets-settings>
+
+  </mat-expansion-panel>
+
+
+
+
+
+  <mat-expansion-panel style="margin: 10px 0;" class="flat-panel">
+    <mat-expansion-panel-header>
+        <mat-panel-title style="font-weight: bold;">
+          <mat-icon aria-hidden="false" aria-label="Example home icon" class="setting-icon" style="background: #6b6b6b;">bug_report</mat-icon>
+          Utilities
+        </mat-panel-title>
+    </mat-expansion-panel-header>
+
+        <button mat-raised-button (click)="dev_setNewMatch()" style="background-color: #f5ffd8; margin: 4px 0;">Nuova partita <mat-icon>add_circle</mat-icon></button><br>
+        <br><br>
+        <button mat-raised-button (click)="dev_setDummyValues()" style="background-color: #f5ffd8; margin: 4px 0;">Partita di test <mat-icon>menu</mat-icon></button><br>
+        <button mat-raised-button (click)="dev_clearTeamsPoints()" style="background-color: #d8f3ff; margin: 4px 0;">Azzera punti squadre <mat-icon>cancel</mat-icon></button><br>
+        <button mat-raised-button (click)="dev_printDebug()" style="background-color: #d8ffe4; margin: 4px 0;">Debug log <mat-icon>bug_report</mat-icon></button><br>
+
+
+</mat-expansion-panel>
+
+
+
+</mat-accordion>
+
+<!-- TODO: This has been added just to improve scrolling in the page, find more elegant solution -->
+<div style="margin-top: 100px; display: block;">.</div>

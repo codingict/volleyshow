@@ -1,0 +1,43 @@
+{
+    "teamNameHome": "",
+    "teamLogoURLHome": "",
+    "teamNameGuest": "",
+    "teamLogoURLGuest": "",
+    "playerNameHome": "",
+    "playerPicURLHome": "",
+    "playerNameGuest": "",
+    "playerPicURLGuest": "",
+    "playerStatName": "",
+    "statistics": [
+        {
+            "statName": "Statistic 1",
+            "statHome": null,
+            "statGuest": null,
+            "statMax": null
+        },
+        {
+            "statName": "Statistic 2",
+            "statHome": null,
+            "statGuest": null,
+            "statMax": null
+        },
+        {
+            "statName": "Statistic 3",
+            "statHome": null,
+            "statGuest": null,
+            "statMax": null
+        },
+        {
+            "statName": "Statistic 4",
+            "statHome": null,
+            "statGuest": null,
+            "statMax": null
+        }
+    ],
+    "bannerURL": "",
+    "backgroundURL": "",
+    "colorHome": "#c62828",
+    "colorGuest": "#1565c0",
+    "showBanners": false,
+    "showPlayerComparison": false
+}

@@ -1,0 +1,40 @@
+<!-- Top toolbar Begins -->
+<mat-toolbar color="primary" id="volley-show-mobile-toolbar">
+    <mat-toolbar-row>
+      <span style="margin-left: 35pt;">VolleyShow</span>
+      <span class="example-spacer" style="flex: 1 1 auto;"></span>
+
+      <!--
+      <button mat-icon-button aria-label="Menu icon button" (click)="hideVolleyShowNav()">
+        <mat-icon>expand_less</mat-icon>
+      </button>
+      -->
+
+    <button mat-raised-button color="primary" class="nav-button-dropdown" (click)="openDialog()"> {{ getLabel(scoreboardConfig.settings.source) }} </button>
+    <button mat-raised-button color="primary" class="nav-button-dropdown" style="margin-right: 0;" (click)="openDialog()"> {{ getLabel(scoreboardConfig.settings.league) }} </button>
+    </mat-toolbar-row>
+</mat-toolbar>
+<!-- Top toolbar Ends -->
+
+
+<router-outlet></router-outlet>
+
+<span *ngIf="wakeupScreen" style="color: rgb(145, 145, 145);">.</span>
+
+<!-- Bottom Nav -->
+<ngx-bottom-nav 
+    *ngIf="!currentRoute.includes('detail')"
+    style="position: fixed; left: 0; bottom: 0pt; width: 100%; background:#EBEBEB; z-index: 1;">
+
+    <button ngx-bottom-nav label="Remote" routerLink="remote-controller">
+        <mat-icon ngxBottomNavIcon>settings_remote</mat-icon>
+    </button>
+    
+    <button ngx-bottom-nav label="Teams" routerLink="teams">
+        <mat-icon ngxBottomNavIcon>groups</mat-icon>
+    </button>
+    
+    <button ngx-bottom-nav label="Settings" routerLink="match-settings">
+        <mat-icon ngxBottomNavIcon>settings</mat-icon>
+    </button>
+</ngx-bottom-nav>

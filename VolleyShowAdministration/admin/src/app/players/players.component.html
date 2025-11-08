@@ -1,0 +1,41 @@
+<!-- <mat-toolbar>
+   <span></span>
+    <span class="flex-spacer"></span>
+    <button mat-raised-button color="primary" class="bg-color1 button-style" matTooltip="aggiungi un giocatore" (click)="addPlayer()">
+        <mat-icon>add</mat-icon><span class="hide_mobile">&ensp;Aggiungi</span></button>
+    <button  mat-raised-button color="primary" class="bg-color1 button-style" matTooltip="salva la lista" (click)="save()">
+        <mat-icon>save</mat-icon><span class="hide_mobile">&ensp;Salva</span></button>
+</mat-toolbar> -->
+
+<mat-card style="margin:10px;">
+    <mat-card-title style="padding-bottom:10px;">
+        <mat-icon>list</mat-icon>
+        <span class="hide_mobile">&ensp;Database giocatori</span>
+        <span style="float:right">
+            <button mat-raised-button style="margin-left:10px" class="bg-color0 button-style" matTooltip="aggiungi un giocatore" (click)="addPlayer()">
+                <mat-icon>add</mat-icon><span class="hide_mobile">&ensp;Aggiungi</span></button>
+            <button  mat-raised-button style="margin-left:10px" class="bg-color1 button-style" matTooltip="salva la lista" (click)="save()">
+                <mat-icon>save</mat-icon><span class="hide_mobile">&ensp;Salva</span></button>
+        </span>
+    </mat-card-title>
+    <mat-card-content>
+        <table style="width:100%">
+            <thead>
+                <th style="text-align:left" *ngFor="let h of headers">{{h}}</th>
+                <th></th>
+            </thead>
+            <tbody>
+                <tr *ngFor="let p of players;let j=index">
+                    <td style="height:16px" *ngFor="let h of headers;let i=index">
+                        <input class="bg-color2" style="width:100%" type="text" name="{{h}}" [(ngModel)]="p[i]">
+                    </td>
+                    <td>
+                        <button  mat-icon-button color="warn" matTooltip="elimina il giocatore" class="button-style" (click)="removePlayer(j)">
+                            <mat-icon>delete</mat-icon>
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </mat-card-content>
+</mat-card>

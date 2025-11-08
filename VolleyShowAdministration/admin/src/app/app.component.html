@@ -1,0 +1,32 @@
+<mat-drawer-container class="main-container" id="vs-app-main-container" style="height: 100% !important; margin:0 !important; padding: 0 !important;">
+  <!-- [DP] In my opinion better start that end -->
+  <mat-drawer #drawer class="menu-sidenav menu-sidenav-secondary" mode="side" closed position="start"> 
+    <mat-list role="list">
+
+      <!-- Menu -->
+      <mat-list-item *ngFor="let menuItem of menuItems"
+        class="listitem-menu" role="listitem" 
+        [routerLink]="menuItem.routerLink" routerLinkActive="active" >
+          <mat-icon>{{menuItem.matIcon}}</mat-icon>
+          <span class="hide_mobile">&ensp;{{menuItem.label}}</span>
+      </mat-list-item>
+
+    </mat-list>
+    <div style="position: absolute;bottom:20px;text-align:center;width:100%">
+      <img id="logo" src="assets/icon.png">
+      <br>
+      <span class="hide_mobile">VolleyShow<br><small>Ver. {{version}}</small></span>
+    </div>
+  </mat-drawer>
+  <mat-drawer-content>
+    <router-outlet></router-outlet>
+  </mat-drawer-content>
+</mat-drawer-container>
+
+<!-- Button to toggle sidenav bar -->
+<button mat-mini-fab color="accent" (click)="drawer.toggle()" style="position: fixed; top: 8px; left: 10px; z-index: 1;">
+  <mat-icon>menu</mat-icon>
+</button>
+
+
+

@@ -1,0 +1,351 @@
+<!--
+<mat-toolbar class="bg-color1">
+    <span>Dashboard</span>
+</mat-toolbar>
+-->
+
+<!-- CARD AGGIORNAMENTO - BEGIN -->
+<mat-card style="margin:10px;">
+    <mat-card-title>
+        <mat-icon>update</mat-icon>
+        <span class="hide_mobile">&ensp;Aggiornamento
+            <span *ngIf="autoUpdate">&nbsp;automatico</span>
+            <span *ngIf="!autoUpdate" style="color: #ff0000">&nbsp;manuale</span>
+            <small>&ensp;(ultimo dato {{info.time | date:"H:m:s"}})</small></span>
+        <span style="float:right;color: #0A2883;font-size:150%">
+            <mat-slide-toggle [checked]="autoUpdate" (change)="onAutoUpdate($event)"></mat-slide-toggle>
+        </span>
+    </mat-card-title>
+</mat-card>
+<!-- CARD AGGIORNAMENTO - END -->
+
+
+
+<!-- CARD REGIA - BEGIN -->
+<mat-card style="margin:10px;" >
+    <mat-card-title style="padding-bottom:10px;" >
+        <mat-icon>movie</mat-icon>
+        <span class="hide_mobile">&ensp;Regia</span>
+        <!-- <span style="float:right">
+            <button mat-raised-button class="bg-color1" [disabled]="autoUpdate" *ngIf="true" (click)="sendValue()">
+                <mat-icon>update</mat-icon><span class="hide_mobile">&ensp;Aggiorna</span></button>
+        </span> -->
+    </mat-card-title>
+    <mat-card-content>
+            <ng-container *ngFor="let t of templates" >
+                <mat-card style="margin-top:10px; display:flex" [style.background]="(t['default']) ? '#fdd200' : ''" >
+                        <mat-icon *ngIf="t['default']"style="color:#0A2883">play_circle_filled</mat-icon>
+                        <mat-icon *ngIf="!t['default']" style="color:#CCCCCC">pause</mat-icon>
+                        <mat-card-header>
+                            <mat-card-title>{{t['name']}}</mat-card-title>
+                            <mat-card-subtitle>{{t['description']}}</mat-card-subtitle>
+                        </mat-card-header>
+                        <span class="flex-spacer"></span>
+                    <!-- <mat-card-content>
+                        <label>Modalità</label>&nbsp;
+                        <select name="defaultparam" [(ngModel)]="t['defaultparam']">
+                            <option *ngFor="let p of t['params']" value="{{p}}">{{p}}</option>
+                        </select>
+                    </mat-card-content> -->
+                    
+                    <div>
+                        <button mat-raised-button *ngIf="!t['default']" class="float-right bg-color0" (click)="setTemplate(t['directory'],t['defaultparam'])">Attiva</button>
+                        <span *ngIf="t['default']" >in esecuzione...</span>
+                    </div>
+                  </mat-card>
+            </ng-container>
+    </mat-card-content>
+</mat-card>
+<!-- CARD REGIA - END -->
+
+
+
+<!-- CARD PUNTEGGI - BEGIN -->
+<mat-card style="margin:10px;" >
+    <mat-card-title style="padding-bottom:10px;">
+        <mat-icon>looks_one</mat-icon>
+        <span class="hide_mobile">&ensp;Punteggi</span>
+        <span style="float:right">
+            <button *ngIf="!autoUpdate" mat-raised-button  class="bg-color1" [disabled]="autoUpdate" (click)="sendValue()">
+                <mat-icon>update</mat-icon><span class="hide_mobile">&ensp;Aggiorna</span></button>
+        </span>
+    </mat-card-title>
+    <mat-card-content>
+        <table style="width:100%">
+            <tr>
+                <td style="text-align:right;padding-right: 20px;"><b>Team A</b></td>
+                <td></td>
+                <td style="text-align:left"><b>Team B</b></td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="text" name="teamname1" [(ngModel)]="info.teamname1" (change)="sendValue()">
+                        <button *ngIf="info.teamname1" matSuffix mat-icon-button aria-label="Clear" (click)="info.teamname1=''"><mat-icon>close</mat-icon></button>
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">VS</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="text" name="teamname2" [(ngModel)]="info.teamname2" (change)="sendValue()" >
+                        <button *ngIf="info.teamname2" matSuffix mat-icon-button aria-label="Clear" (click)="info.teamname2=''"><mat-icon>close</mat-icon></button>
+                    </mat-form-field>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:right" [disabled]="autoUpdate" matInput type="number" min="0" max="50" step="1" (change)="sendValue()" name="score1" [(ngModel)]="info.score1" >
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">Punti</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="number" min="0" max="50" step="1" name="score2" [(ngModel)]="info.score2" (change)="sendValue()" >
+                    </mat-form-field>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:right" [disabled]="autoUpdate" matInput type="number" min="0" max="5" step="1" (change)="sendValue()"  name="set1" [(ngModel)]="info.set1" >
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">Set</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="number" min="0" max="5" step="1" (change)="sendValue()"  name="set2" [(ngModel)]="info.set2" >
+                   </mat-form-field>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:right" style="text-align:right" [disabled]="autoUpdate" matInput type="number" min="0" max="6" step="1" (change)="sendValue()"  name="sub1" [(ngModel)]="info.sub1" >
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">Sostituzioni</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="number" min="0" max="6" step="1" (change)="sendValue()"  name="sub2" [(ngModel)]="info.sub2" >
+                    </mat-form-field>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top" style="text-align:right">
+                    <div style="padding-right: 20px" *ngFor="let s of info.subList1;let j=index">{{s}}</div>
+                </td>
+                <td></td>
+                <td valign="top" style="text-align:left">
+                    <div *ngFor="let s of info.subList2;let j=index">{{s}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:right" [disabled]="autoUpdate" matInput type="number" min="0" max="2" step="1" (change)="sendValue()"  name="timeout1" [(ngModel)]="info.timeout1" >
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">TimeOut</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="number" min="0" max="2" step="1" (change)="sendValue()"  name="timeout2" [(ngModel)]="info.timeout2" >
+                    </mat-form-field>
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align:right">
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:right" [disabled]="autoUpdate" matInput type="number" min="0" max="2" step="1" (change)="sendValue()"  name="vc1" [(ngModel)]="info.vc1" >
+                    </mat-form-field>
+                </td>
+                <td style="text-align:center; padding-right: 20px;">Challenge</td>
+                <td style="text-align:left">
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="number" min="0" max="2" step="1" (change)="sendValue()"  name="vc2" [(ngModel)]="info.vc2" >
+                    </mat-form-field>
+                </td>
+            </tr>
+            <tr><td colspan="3" style="border-top: 1px solid #ccc;padding-bottom:10px"></td></tr>
+            <tr>
+                <td style="text-align:right; padding-right: 20px;">Timeout in esecuzione</td>
+                <td>
+                    <mat-form-field appearance="fill">
+                        <input style="text-align:center" [disabled]="autoUpdate" matInput type="text" name="countdowntime" [(ngModel)]="info.countdowntime" >
+                    </mat-form-field>
+                    <span>sec</span>
+                </td>
+                <td>
+                    <button *ngIf="info.countdowntime" matSuffix mat-icon-button class="bg-color3" (click)="info.countdowntime=''">
+                    <mat-icon>close</mat-icon></button>
+                </td>
+            </tr>
+        </table>
+
+        <b>Eventi</b>
+        <mat-button-toggle-group [disabled]="autoUpdate" [(ngModel)]="info.event" name="event" (click)="sendValue()">
+            <mat-button-toggle [value]="0">Match</mat-button-toggle>
+            <mat-button-toggle [value]="2">Timeout</mat-button-toggle>
+            <!--<mat-button-toggle value="3">CountDown</mat-button-toggle>-->
+            <mat-button-toggle [value]="4">Challenge Team A</mat-button-toggle>
+            <mat-button-toggle [value]="5">Challenge Team B</mat-button-toggle>
+            <mat-button-toggle [value]="6">Sub Team A</mat-button-toggle>
+            <mat-button-toggle [value]="7">Sub Team B</mat-button-toggle>
+            <mat-button-toggle [value]="9">Fine Set</mat-button-toggle>
+        </mat-button-toggle-group>
+      
+    </mat-card-content>
+</mat-card>
+<!-- CARD PUNTEGGI - END -->
+
+
+
+
+
+<!-- TEMPLATE GIOCATORI CONFIGURATION - BEGIN -->
+<ng-container *ngTemplateOutlet="cardPlayers; context: {teamid:info.teamid1,teamname:info.teamname1,players:info.players1,teamidside:1} ;"></ng-container>
+<ng-container *ngTemplateOutlet="cardPlayers; context: {teamid:info.teamid2,teamname:info.teamname2,players:info.players2,teamidside:2} ;"></ng-container>
+<!-- TEMPLATE GIOCATORI CONFIGURATION - END -->
+
+<!--
+<mat-card  style="margin:10px;" >
+    <mat-card-title>
+        <mat-icon>list</mat-icon>
+        <img src="{{base_url}}/img/teams/{{info.teamid1}}.png" width="64px">
+        <button mat-raised-button matTooltip="Carica il logo della squadra" class="button-style" (click)="directory_selected='teams';id_player_selected=info.teamid1;fileUpload.click()"><mat-icon>file_upload</mat-icon></button>
+              
+
+        <span class="hide_mobile">&ensp;Giocatori {{info.teamname1}} ({{info.teamid1}})</span>
+        <span style="float:right">
+            <button [disabled]="autoUpdate" mat-raised-button *ngIf="true"   (click)="addPlayer(1)"><mat-icon>add</mat-icon><span class="hide_mobile">&ensp;Aggiungi</span></button>
+        </span>
+    </mat-card-title>
+    <mat-card-content>
+        <table>
+            <thead>
+                <th>ID</th>
+                <th>Foto</th>
+                <th>Maglia</th>
+                <th>Nome</th>
+                <th></th>
+            </thead>
+            <tr *ngFor="let p of info.players1;let i=index">
+               <td>
+                {{p.PlayerID}}
+               </td>
+               <td>
+                <img src="{{base_url}}/img/players/{{p.PlayerID}}.png" width="64px">
+               </td>
+                <td>
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="text" name="team1_player{{i}}" [(ngModel)]="p.shirtNumber" >
+                    </mat-form-field>
+               </td> 
+               <td>
+                <mat-form-field appearance="fill">
+                    <input [disabled]="autoUpdate" matInput type="text" name="team1_player{{i}}" [(ngModel)]="p.Name" >
+                </mat-form-field>
+               </td>
+               <td>
+                    <button mat-raised-button matTooltip="Carica la foto del giocatore" class="button-style" (click)="directory_selected='players';id_player_selected=p.PlayerID;fileUpload.click()"><mat-icon>file_upload</mat-icon></button>
+               </td>
+            </tr>
+        </table>
+
+        <button mat-raised-button (click)="openModalDownloadImgs(info.players1,info.teamid1)">Aggiorna le immagini dei giocatori</button>
+        
+    </mat-card-content>
+</mat-card>
+
+<mat-card  style="margin:10px;" >
+    <mat-card-title>
+        <mat-icon>list</mat-icon>
+        <span class="hide_mobile">&ensp;Giocatori {{info.teamname2}} ({{info.teamid2}})</span>
+        <span style="float:right">
+            <button mat-raised-button [disabled]="autoUpdate" *ngIf="true"   (click)="addPlayer(2)"><mat-icon>add</mat-icon><span class="hide_mobile">&ensp;Aggiungi</span></button>
+        </span>
+        </mat-card-title>
+    <mat-card-content>
+        <table>
+            <thead>
+                <th>Num</th>
+                <th>Nome</th>
+            </thead>
+            <tr *ngFor="let p of info.players2;let i=index">
+               <td>
+                    <mat-form-field appearance="fill">
+                        <input [disabled]="autoUpdate" matInput type="text" name="team2_player{{i}}" [(ngModel)]="p.shirtNumber" >
+                    </mat-form-field>
+               </td> 
+               <td>
+                <mat-form-field appearance="fill">
+                    <input [disabled]="autoUpdate" matInput type="text" name="team2_player{{i}}" [(ngModel)]="p.Name" >
+                </mat-form-field>
+               </td>
+            </tr>
+        </table>
+
+        <button mat-raised-button (click)="openModalDownloadImgs(info.players2,info.teamid2)">Aggiorna le immagini dei giocatori</button>
+    </mat-card-content>
+</mat-card>
+-->
+<input style="display: none;" type="file" #fileUpload (change)="onFileUploadHandle($event)">
+
+
+<!-- TEMPLATE GIOCATORI - BEGIN -->
+<ng-template #cardPlayers let-teamid="teamid" let-teamname="teamname" let-players="players" let-teamidside="teamidside" >
+    <mat-card style="margin:10px;">
+        <mat-card-title style="min-height:64px">
+            <img *ngIf="teamid" class="float-left" src="{{base_url}}/scoreboard/img/teams/{{teamid}}.png" width="64px">&ensp;
+            <span style="padding-top:20px" class="float-left hide_mobile">Giocatori&ensp;<b>{{teamname}}</b><small *ngIf="teamid">&ensp;[{{teamid}}]</small></span>
+            <span style="float:right">
+                <button mat-raised-button *ngIf="!autoUpdate" class="bg-color0" matTooltip="Carica il logo della squadra" (click)="directory_selected='teams';id_player_selected=teamid;fileUpload.click()">
+                    <mat-icon>file_upload</mat-icon><span class="hide_mobile">&ensp;Carica logo</span></button>
+                <button  mat-raised-button *ngIf="!autoUpdate" style="margin-left:10px;" class="bg-color1 float-right" (click)="addPlayer(1)">
+                    <mat-icon>add</mat-icon><span class="hide_mobile">&ensp;Aggiungi</span></button>
+            </span>
+        </mat-card-title>
+        <mat-card-content>
+            <table style="width:100%" >
+                <thead>
+                    <th style="text-align:left">ID</th>
+                    <th>Foto</th>
+                    <th>Num. maglia</th>
+                    <th>Nome</th>
+                    <th></th>
+                </thead>
+                <tr *ngFor="let p of players;let i=index">
+                   <td>
+                        {{p.PlayerID}}
+                   </td>
+                   <td style="text-align:center">
+                        <img placeholder="(vuoto)" src="{{base_url}}/scoreboard/img/players/{{p.PlayerID}}.png" width="64px">
+                   </td>
+                    <td style="text-align:center">
+                        <mat-form-field appearance="fill">
+                            <input [disabled]="autoUpdate"  style="text-align:center" matInput type="number" min="0" max="50" step="1" (change)="sendValue()"  name="team1_player{{i}}" [(ngModel)]="p.shirtNumber" >
+                        </mat-form-field>
+                   </td> 
+                   <td style="text-align:center">
+                        <mat-form-field appearance="fill">
+                            <input [disabled]="autoUpdate" matInput (change)="sendValue()"  name="team1_player{{i}}" [(ngModel)]="p.Name" >
+                        </mat-form-field>
+                   </td>
+                   <td>
+                    <button mat-icon-button *ngIf="!autoUpdate" style="margin-left:10px;" class="bg-color3 float-right" matTooltip="Carica la foto del giocatore" (click)="deletePlayer(p,teamidside)">
+                        <mat-icon>delete</mat-icon></button>
+                    <button mat-raised-button *ngIf="!autoUpdate" style="margin-left:10px;" class="bg-color0 float-right" matTooltip="Carica la foto del giocatore" (click)="directory_selected='players';id_player_selected=p.PlayerID;fileUpload.click()">
+                        <mat-icon>file_upload</mat-icon><span class="hide_mobile">&ensp;&ensp;Carica</span></button>
+                   </td>
+                </tr>
+                <tr>
+                    <td colspan="5">
+                        <button mat-raised-button style="margin-left:10px;" class="bg-color0" (click)="openModalDownloadImgs(players,teamid)">
+                            <mat-icon>cloud_download</mat-icon><span class="hide_mobile"></span>&ensp;Aggiorna le immagini dei giocatori</button>
+                    </td>
+                </tr>
+            </table>
+    </mat-card-content>
+    </mat-card>
+</ng-template>
+<!-- TEMPLATE GIOCATORI - END -->

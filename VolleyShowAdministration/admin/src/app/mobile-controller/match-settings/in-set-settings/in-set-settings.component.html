@@ -1,0 +1,13 @@
+<form [formGroup]="templateConfigForm" (ngSubmit)="onSubmit()">
+
+    <mat-slide-toggle  class="form-group" name="showOnlyOnPitch" formControlName="showOnlyOnPitch" style="margin: 12px 0">Show only on-pitch players</mat-slide-toggle>
+    <br>
+    <mat-slide-toggle  class="form-group" name="showBanners" formControlName="showBanners" style="margin: 12px 0">Show banners</mat-slide-toggle>
+    <br>
+    <mat-slide-toggle  class="form-group" name="showTeamLogos" formControlName="showTeamLogos" style="margin: 12px 0">Show team logos</mat-slide-toggle>
+    <br>
+    <button mat-raised-button type="submit" color="accent" style="margin: 12px 0;">
+      <mat-icon aria-hidden="false">publish</mat-icon>
+      Save
+    </button>
+  </form>

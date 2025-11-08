@@ -1,0 +1,75 @@
+<div class="c-container">
+    <div class="c-1">
+        <button mat-icon-button  aria-label="Timeout" (click)="decreaseTeamSets('set1')">
+        <mat-icon style="color: lightgray;">do_not_disturb_on</mat-icon>
+        </button>
+    </div>
+    <div class="c-2">
+        <button mat-raised-button (click)="increaseTeamSets('set1')" [ngStyle]="{'backgroundColor':setsInfo.teamcolor1 + '80'}" class="btn-team w-100">
+            <span style="font-size: 1.2em;">{{(setsInfo.set1 == undefined)? 0 : setsInfo.set1 }}</span>
+        </button>  
+
+    </div>
+    <div class="c-3" style="color: #bbb ; font-weight: bold;">
+        SETS
+    </div>
+    <div class="c-4">
+        <button mat-raised-button (click)="increaseTeamSets('set2')" [ngStyle]="{'backgroundColor':setsInfo.teamcolor2 + '80'}" class="btn-team w-100">
+            <span style="font-size: 1.2em;">{{(setsInfo.set2 == undefined)? 0 : setsInfo.set2 }}</span>
+        </button>
+    </div>
+    <div class="c-5">
+        <button mat-icon-button  aria-label="Timeout" (click)="decreaseTeamSets('set2')">
+            <mat-icon style="color: lightgray;">do_not_disturb_on</mat-icon>
+        </button>
+    </div>
+</div>
+
+<form #setForm="ngForm" (ngSubmit)="saveSetsInfo()">
+    <mat-form-field >
+        <mat-label>Current set</mat-label>
+        <mat-select [(ngModel)]="setsInfo.set"  name="set">
+          <mat-option *ngFor="let i of [0,1,2,3,4,5,6]" [value]="i"> {{i}} </mat-option>
+        </mat-select>
+    </mat-form-field>
+    <!--
+    <mat-form-field >
+        <mat-label>Set {{setsInfo.teamname1}}</mat-label>
+        <mat-select name="set1" [(ngModel)]="setsInfo.set1">
+          <mat-option *ngFor="let i of [0,1,2,3,4,5,6]" [value]="i"> {{i}} </mat-option>
+        </mat-select>
+    </mat-form-field>
+    <mat-form-field >
+        <mat-label>Set {{setsInfo.teamname2}}</mat-label>
+        <mat-select name="set2" [(ngModel)]="setsInfo.set2">
+          <mat-option *ngFor="let i of [0,1,2,3,4,5,6]" [value]="i"> {{i}} </mat-option>
+        </mat-select>
+    </mat-form-field>
+    -->
+
+    <mat-accordion>
+        <mat-expansion-panel *ngFor="let set of setsInfo.sets; let i = index">
+            <mat-expansion-panel-header>
+                <mat-panel-title>
+                Set {{setsInfo.sets[i].set}}
+                </mat-panel-title>
+            </mat-expansion-panel-header>
+
+            <mat-slide-toggle [(ngModel)]="setsInfo.sets[i].isFinish" name="isFinish[{{i}}]">Is finished</mat-slide-toggle>
+            <mat-form-field>
+                <input matInput placeholder="{{setsInfo.teamname1}}" name="scoreA[{{i}}]" [(ngModel)]="setsInfo.sets[i].scoreA" type="number" min="0">
+            </mat-form-field>
+            <mat-form-field>
+                <input matInput placeholder="{{setsInfo.teamname2}}" name="scoreB[{{i}}]" [(ngModel)]="setsInfo.sets[i].scoreB" type="number" min="0">
+            </mat-form-field>
+            <button mat-button color="warn" (click)="deleteSet(i)">Delete</button>
+
+        </mat-expansion-panel>
+    </mat-accordion>
+
+    <br>
+    <button mat-raised-button color="primary" type="submit">Save</button>
+    <button mat-mini-fab color="accent" style="position: absolute; bottom:4px; right: 4px;" (click)="addNewSet()">
+        <mat-icon>add</mat-icon>
+    </button>
+</form>

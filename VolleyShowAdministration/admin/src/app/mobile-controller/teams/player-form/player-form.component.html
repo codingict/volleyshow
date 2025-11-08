@@ -1,0 +1,39 @@
+<form [formGroup]="playerForm" (ngSubmit)="onSubmit()" class="form-container">  
+    <mat-form-field class="form-group form-field-big" >
+      <mat-label>Name</mat-label>
+      <input matInput type="text" formControlName="Name" required>
+    </mat-form-field>
+
+    <mat-form-field class="form-group form-field-small" >
+        <mat-label>Number</mat-label>
+        <input matInput type="number" formControlName="shirtNumber" min="1" max="99" required>
+      </mat-form-field>
+  
+    <mat-form-field class="form-field">
+      <mat-label>Position</mat-label>
+      <mat-select formControlName="Position">
+        <mat-option *ngFor="let position of [1,2,3,4,5,6]" [value]="position">{{position}}</mat-option>
+        <mat-option [value]="99">Off</mat-option>
+      </mat-select>
+    </mat-form-field>
+  
+    <mat-form-field class="form-group form-field">
+      <mat-label>Points</mat-label>
+      <input matInput type="number" formControlName="points">
+    </mat-form-field>
+
+    <mat-form-field class="form-field">
+      <mat-label>Libero</mat-label>
+      <mat-select formControlName="Libero">
+        <mat-option [value]="0">No</mat-option>
+        <mat-option [value]="1">Libero 1</mat-option>
+        <mat-option [value]="2">Libero 2</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-slide-toggle  class="form-group form-field" name="captain" formControlName="captain">Captain</mat-slide-toggle>
+
+    <br>
+    <button mat-raised-button type="submit" color="primary">Save</button>
+  </form>
+  

@@ -1,0 +1,104 @@
+@import '~material-design-icons/iconfont/material-icons.css';
+
+@font-face{
+    font-family:"FontAwesome";
+    src: url('fontawesome-webfont.ttf')
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; color:#333333 }
+
+.bg-color0 {background-color: #e0e0e0 !important;color:rgba(0,0,0,.87) !important; }
+.bg-color1 {background-color: #0A2883 !important;color:#FFFFFF !important; }
+.bg-color2 {background-color: #FDD200 !important;color:#333333 !important; }
+.bg-color3 {background-color: #ff0000 !important;color:#FFFFFF !important; }
+.bg-color4 {background-color: #333333 !important;color:#FFFFFF !important; }
+
+#logo{ height:6rem;}
+
+.flex-spacer { flex: 1 1 auto; }
+
+small {font-size: 80%;}
+.float-left {float:left}
+.float-right {float:right}
+
+.main-container { height:calc(100%) }
+
+.menu-sidenav {
+    background-color: #333333;
+    color: #FFFFFF;
+}
+
+.menu-sidenav-secondary {
+    background-color: #FFFFFF;
+    color: #0A2883;
+}
+
+.listitem-menu {
+    cursor: pointer;
+    color: #FFFFFF !important;
+}
+
+.menu-sidenav-secondary .listitem-menu {
+    color: #0A2883 !important;
+}
+
+li::marker { display:none; }
+
+.listitem-menu:hover { opacity: 0.8; }
+
+
+/* OVERRIDE */
+
+.mat-radio-button {
+    margin-right: 1rem;
+}
+
+.mat-slide-toggle.mat-checked .mat-slide-toggle-bar {
+    background-color: rgba(10,40,130,.54);
+}
+
+.mat-form-field { margin-right: 20px }
+
+.mat-radio-button.mat-accent .mat-radio-inner-circle, .mat-radio-button.mat-accent .mat-radio-ripple .mat-ripple-element:not(.mat-radio-persistent-ripple),
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-persistent-ripple, .mat-radio-button.mat-accent:active .mat-radio-persistent-ripple,
+.mat-slider.mat-accent .mat-slider-track-fill, .mat-slider.mat-accent .mat-slider-thumb, .mat-slider.mat-accent .mat-slider-thumb-label,
+.mat-slide-toggle.mat-checked .mat-slide-toggle-thumb {
+    background-color: #0A2883;
+}
+
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-outer-circle {
+    border-color: #0A2883;
+}
+
+
+.mat-raised-button {
+    border-radius:18px !important;
+}
+
+.mat-button.mat-warn, .mat-icon-button.mat-warn, .mat-stroked-button.mat-warn {
+    color: #ff0000;
+}
+
+.mat-list-item.active{
+    background-color: #0A2883;
+    color:#FFFFFF !important;
+}
+@media (max-width: 768px) {
+
+    #logo{ height:3rem;}
+    
+    .mat-body, .mat-body-1, .mat-typography,
+    .mat-list-base .mat-list-item,
+    .mat-chip { font-size: 12px; }
+
+    .mat-toolbar,
+    .mat-card-title { font-size: 18px; }
+
+    .mat-form-field,
+    .mat-radio-button { display: block!important; margin:5px 0 }
+  
+    .main-container { height:calc(100% - 54px) }
+
+    .hide_mobile{display:none}
+}

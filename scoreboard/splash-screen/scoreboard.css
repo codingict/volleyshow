@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #212121;
+    font-family: sans-serif;
+  }
+  .container {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .animation-container {
+    height: 100%;
+    position: relative;
+    z-index: 0;
+  
+  }
+  .ball {
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    margin-left: -14px;
+    background-image: url("assets/img/volleyball.svg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    border-radius: 50%;
+    animation:ball-fall 1s ease-in infinite alternate, ball-right 8s linear infinite,  ball-rotate 10s linear infinite;
+  }
+  @keyframes ball-fall {
+    0% {
+      top:0%
+    }
+    100% {
+      top:80%;
+    }
+  }
+  @keyframes ball-right {
+    0% {
+      left: 0%;
+    }
+    100% {
+      left: 100%;
+    }
+  }
+  @keyframes ball-rotate {
+    0% {
+      transform:rotate(0deg);
+    }
+    100% {
+      transform:rotate(990deg)
+    }
+  }
+  .title {
+    margin: 0;
+    padding: 32px 0 16px;
+    font-size:24px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    color: #f5f5f5;
+  }
+  
+  .background {
+    height: 100%;
+    padding: 16px 0 56px;
+    overflow: hidden;
+  }
+  
+
+
+
+
+  .banner-image{
+    height: 95%;
+    width: auto;
+    background: white;
+    border-radius: 1.5vh;
+    padding: 2vh;
+    box-shadow: 1vh 1vh 2vh #00000073;
+  }
+
+  iframe {
+    border-radius: 1.5vh;
+    box-shadow: 1vh 1vh 2vh #00000073;
+  }

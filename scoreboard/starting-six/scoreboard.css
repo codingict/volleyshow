@@ -1,0 +1,227 @@
+* {
+    font-size: 3.5vh;
+    font-family: 'REM', sans-serif; 
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.s6-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+
+    width: 100%;
+    height: 100%;
+}
+
+.s6-container>div {
+    top: 0;
+    left: 0;
+    transition: 2s;
+    position: relative;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.s6-dev-buttons {
+    grid-area: 1 / 14 / 2 / 16;
+}
+
+.s6-logo-team {
+    grid-area: 1 / 1 / 4 / 6;
+}
+.s6-team-text {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 40%;
+    font-size: 7vh;
+}
+.s6-team::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.7); 
+  }
+
+.s6-blank-field {
+    grid-area: 2 / 5 / 7 / 16;
+}
+
+.s6-upcoming,
+.s6-position-L {
+    grid-area: 5 / 1 / 8 / 4;
+}
+
+.s6-position-1 {
+    grid-area: 5 / 13 / 8 / 16;
+}
+
+.s6-position-2 {
+    grid-area: 2 / 12 / 5 / 15;
+}
+
+.s6-position-3 {
+    grid-area: 2 / 9 / 5 / 12;
+}
+
+.s6-position-4 {
+    grid-area: 2 / 6 / 5 / 9;
+}
+
+.s6-position-5 {
+    grid-area: 5 / 5 / 8 / 8;
+}
+
+.s6-position-6 {
+    grid-area: 5 / 9 / 8 / 12;
+}
+
+/*
+.s6-player-card {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 1fr min-content;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-area: 4 / 1 / 7 / 4;
+}
+
+.s6-player-card-image {
+    grid-area: 1 / 1 / 2 / 3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%; 
+    position: relative; 
+    overflow: hidden;
+  
+}
+.s6-player-card-image > img {
+    position: absolute;
+    bottom: 0;
+}
+.s6-player-card-image > img, .s6-player-card-image > svg{
+    -webkit-filter: drop-shadow(5px 5px 5px #555);
+    filter: drop-shadow(5px 5px 5px #555);
+    height: 100%;
+}
+
+
+.s6-player-card-text {
+    grid-area: 2 / 1 / 3 / 3;
+    background: #c4d5dc;
+    border: 0.5vh solid #779eab;
+    border-radius: 3vh;
+    margin: 0 4px;
+}
+
+.s6-player-card-number {
+    grid-area: 2 / 1 / 3 / 2;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    padding: 8px 2px;
+    
+}
+*/
+
+/*NEW*/
+
+.s6-player-card {  display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 4fr 1fr min-content;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+  }
+  
+  .s6-player-card-image { grid-area: 1 / 1 / 3 / 2; }
+  
+  .s6-player-card-number { grid-area: 2 / 1 / 2 / 2; }
+  
+  .s6-player-card-name { grid-area: 3 / 1 / 3 / 2; }
+
+  .s6-player-card-image{
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center bottom;
+    margin: 0 0.5vh;
+  }
+
+  .s6-player-card-image > img, .s6-player-card-image > svg{
+    /*
+    -webkit-filter: drop-shadow(5px 5px 5px #555);
+    filter: drop-shadow(5px 5px 5px #555);
+    */
+    height: 100%;
+  }
+  .s6-player-card-number{
+    z-index: 1;
+  }
+  .s6-player-card-name {
+    background: #c4d5dc;
+    border: 0.5vh solid #779eab;
+    border-radius: 3vh;
+    margin: 0 4px;
+  }
+  .s6-player-card-number-value {
+    background: white;
+    display: inline-block;
+    border: 3px solid #779eab;
+    padding: 0.51vh;
+    border-radius: 50%;
+    width: 6vh;
+    height: 6vh;
+    line-height: 6vh;
+    margin-bottom: -1vh;
+  }
+  
+
+/*END NEW*/
+
+.c-home {
+    color: var(--color_home);
+}
+.c-guest{
+    color: var(--color_guest);
+}
+
+.s6-player-card-name {
+    padding: 8px 2px;
+}
+
+
+
+.s6-position-1 {
+    z-index: 1;
+}
+
+
+.s6-dev-buttons > div {
+    background: lightgray;
+    border-radius: 10vh;
+    font-size: 0.5em;
+    line-height: 2em;
+    cursor: pointer;
+}
+
+
+svg {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.maglia-color-fill {
+    fill: var(--color_home);
+}

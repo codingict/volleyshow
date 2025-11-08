@@ -1,0 +1,14 @@
+
+<mat-card  style="margin:10px;">
+    <mat-card-title><mat-icon>input</mat-icon>&ensp;Sorgente dei dati</mat-card-title>
+    <mat-card-content style="margin-top:20px;">
+        <mat-form-field appearance="fill">
+			<mat-label>Sorgente</mat-label>
+            <select matNativeControl [(ngModel)]="settings.source" (ngModelChange)="saveConfig()" >
+                <option value="">Nessuna</option>
+                <option value="manual">Manuale</option>
+                <option *ngIf="isEscEnabled" value="escoresheetconnector">eScoresheetConnector</option>
+              </select>
+        </mat-form-field>
+    </mat-card-content>
+</mat-card>

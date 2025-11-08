@@ -1,0 +1,5266 @@
+{
+  "competitions": [
+    {
+      "name": "Superlega",
+      "teams": [
+        {
+          "name": "Allianz Milano",
+          "link": "/team/6394",
+          "id": "6394",
+          "players": [
+            {
+              "name": "KAZIYSKI Matey",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "KAZ-MAT-84",
+              "fipavId": "2470338"
+            },
+            {
+              "name": "MERGAREJO HERNANDEZ Osniel Lazaro",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "MEL-OSN-87"
+            },
+            {
+              "name": "ZONTA Nicola",
+              "number": "4",
+              "position": "Palleggiatore",
+              "id": "ZON-NIC-00",
+              "fipavId": "2695492"
+            },
+            {
+              "name": "CATANIA Damiano",
+              "number": "5",
+              "position": "Libero",
+              "id": "CAT-DAM-01",
+              "fipavId": "2835963"
+            },
+            {
+              "name": "VITELLI Marco",
+              "number": "6",
+              "position": "Centrale",
+              "id": "VIT-MAR-96",
+              "fipavId": "2516299"
+            },
+            {
+              "name": "REGGERS Ferre",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "REG-FER-03"
+            },
+            {
+              "name": "LOSER Agustin",
+              "number": "8",
+              "position": "Centrale",
+              "id": "LOS-AGU-97"
+            },
+            {
+              "name": "INNOCENZI Andrea",
+              "number": "10",
+              "position": "Centrale",
+              "id": "INN-AND-00",
+              "fipavId": "3277946"
+            },
+            {
+              "name": "PIANO Matteo",
+              "number": "11",
+              "position": "Centrale",
+              "id": "PIA-MAT-90",
+              "fipavId": "1985341"
+            },
+            {
+              "name": "ISHIKAWA Yuki",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "ISH-YUK-95",
+              "fipavId": "3234297"
+            },
+            {
+              "name": "PORRO Paolo",
+              "number": "16",
+              "position": "Palleggiatore",
+              "id": "POR-PAO-01",
+              "fipavId": "2666215"
+            },
+            {
+              "name": "COLOMBO Luca Samuele Maria",
+              "number": "17",
+              "position": "Libero",
+              "id": "COL-LUC-04",
+              "fipavId": "2942773"
+            },
+            {
+              "name": "DIRLIC Petar",
+              "number": "30",
+              "position": "Schiacciatore",
+              "id": "DIR-PET-97",
+              "fipavId": "3665087"
+            }
+          ],
+          "fipavId": "8138"
+        },
+        {
+          "name": "Cisterna Volley",
+          "link": "/team/6401",
+          "id": "6401",
+          "players": [
+            {
+              "name": "CZERWINSKI Michael",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CZE-MIC-03"
+            },
+            {
+              "name": "NEDELJKOVIC Aleksandar",
+              "number": "",
+              "position": "Centrale",
+              "id": "NED-ALE-97"
+            },
+            {
+              "name": "PERIC Pavle",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "PER-PAV-98"
+            },
+            {
+              "name": "DE SANTIS Saverio",
+              "number": "1",
+              "position": "Libero",
+              "id": "DES-SAV-99",
+              "fipavId": "2667890"
+            },
+            {
+              "name": "FINAURI Alessandro",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "FIN-ALE-04"
+            },
+            {
+              "name": "FERRAGUT Jordi Ramon",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "FER-JOR-99"
+            },
+            {
+              "name": "SAITTA Davide",
+              "number": "8",
+              "position": "Palleggiatore",
+              "id": "SAI-DAV-87",
+              "fipavId": "1810349"
+            },
+            {
+              "name": "PICCINELLI Alessandro",
+              "number": "10",
+              "position": "Libero",
+              "id": "PIC-ALE-97",
+              "fipavId": "2472518"
+            },
+            {
+              "name": "FAURE Theo",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "FAU-THE"
+            },
+            {
+              "name": "ROSSI Andrea",
+              "number": "13",
+              "position": "Centrale",
+              "id": "ROS-AND-89",
+              "fipavId": "1855894"
+            },
+            {
+              "name": "MAZZONE Daniele",
+              "number": "18",
+              "position": "Centrale",
+              "id": "MAZ-DAN-92",
+              "fipavId": "2161418"
+            },
+            {
+              "name": "BAYRAM Efe",
+              "number": "20",
+              "position": "Schiacciatore",
+              "id": "BAY-EFE-02"
+            }
+          ],
+          "fipavId": "10433"
+        },
+        {
+          "name": "Cucine Lube Civitanova",
+          "link": "/team/6395",
+          "id": "6395",
+          "players": [
+            {
+              "name": "CHINENYEZE Barthelemy",
+              "number": "1",
+              "position": "Centrale",
+              "id": "CHI-BAR-98",
+              "fipavId": "3607175"
+            },
+            {
+              "name": "THELLE Jakob Solgaard",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "THE-JAK-99"
+            },
+            {
+              "name": "MOTZO Matheus",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "MOT-MAT-99",
+              "fipavId": "2928329"
+            },
+            {
+              "name": "BISOTTO Francesco",
+              "number": "6",
+              "position": "Libero",
+              "id": "BIS-FRA-02",
+              "fipavId": "3061979"
+            },
+            {
+              "name": "BALASO Fabio",
+              "number": "7",
+              "position": "Libero",
+              "id": "BAL-FAB-95",
+              "fipavId": "2301686"
+            },
+            {
+              "name": "ZAYTSEV Ivan",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "ZAY-IVA-88",
+              "fipavId": "1949113"
+            },
+            {
+              "name": "LAGUMDZIJA Adis",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "LAG-ADI-99",
+              "fipavId": "3664991"
+            },
+            {
+              "name": "NIKOLOV Aleksandar",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "NIK-ALE-03"
+            },
+            {
+              "name": "DIAMANTINI Enrico",
+              "number": "12",
+              "position": "Centrale",
+              "id": "DIA-ENR-93",
+              "fipavId": "2034493"
+            },
+            {
+              "name": "DE CECCO Luciano",
+              "number": "15",
+              "position": "Palleggiatore",
+              "id": "DEC-LUC-88",
+              "fipavId": "2470517"
+            },
+            {
+              "name": "ANZANI Simone",
+              "number": "17",
+              "position": "Centrale",
+              "id": "ANZ-SIM-92",
+              "fipavId": "2475942"
+            },
+            {
+              "name": "BOTTOLO Mattia",
+              "number": "21",
+              "position": "Schiacciatore",
+              "id": "BOT-MAT-00",
+              "fipavId": "2499825"
+            },
+            {
+              "name": "LARIZZA Jacopo",
+              "number": "22",
+              "position": "Centrale",
+              "id": "LAR-JAC-98",
+              "fipavId": "2463140"
+            },
+            {
+              "name": "YANT HERRERA Marlon",
+              "number": "23",
+              "position": "Schiacciatore",
+              "id": "YAN-MAR-01",
+              "fipavId": "3665174"
+            }
+          ],
+          "fipavId": "3711"
+        },
+        {
+          "name": "Farmitalia Catania",
+          "link": "/team/6435",
+          "id": "6435",
+          "players": [
+            {
+              "name": "BASIC Luka",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "BAS-LUK-95",
+              "fipavId": "3521040"
+            },
+            {
+              "name": "PIERRI Francesco",
+              "number": "2",
+              "position": "Libero",
+              "id": "PIE-FRA-99",
+              "fipavId": "2520738"
+            },
+            {
+              "name": "CAVACCINI Domenico",
+              "number": "3",
+              "position": "Libero",
+              "id": "CAV-DOM-87",
+              "fipavId": "1793526"
+            },
+            {
+              "name": "GUARIENTI ZAPPOLI Enrico",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "ZAP-ENR-95",
+              "fipavId": "3184988"
+            },
+            {
+              "name": "ORDUNA Santiago",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "ORD-SAN-83",
+              "fipavId": "2572614"
+            },
+            {
+              "name": "TONDO Alessandro",
+              "number": "7",
+              "position": "Centrale",
+              "id": "TON-ALE-91",
+              "fipavId": "2002827"
+            },
+            {
+              "name": "MASULOVIC Nemanja",
+              "number": "8",
+              "position": "Centrale",
+              "id": "MAS-NEM-95"
+            },
+            {
+              "name": "FRUMUSELU Cristian",
+              "number": "10",
+              "position": "Centrale",
+              "id": "FRU-CRI-97",
+              "fipavId": "3098376"
+            },
+            {
+              "name": "BALDI Andrea",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "BAL-AND-00",
+              "fipavId": "3094770"
+            },
+            {
+              "name": "MANAVINEZHAD Mohammadjavad",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "MAN-MOH-95",
+              "fipavId": "3447728"
+            },
+            {
+              "name": "BOSSI Elia",
+              "number": "15",
+              "position": "Centrale",
+              "id": "BOS-ELI-94",
+              "fipavId": "2301068"
+            },
+            {
+              "name": "BUCHEGGER Paul",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "BUC-PAU-96",
+              "fipavId": "3363645"
+            },
+            {
+              "name": "RANDAZZO Luigi",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "RAN-LUI-94",
+              "fipavId": "2444597"
+            },
+            {
+              "name": "SANTAMBROGIO Filippo",
+              "number": "44",
+              "position": "Palleggiatore",
+              "id": "SAN-FIL-99",
+              "fipavId": "2588486"
+            }
+          ],
+          "fipavId": "10467"
+        },
+        {
+          "name": "Gas Sales Bluenergy Piacenza",
+          "link": "/team/6396",
+          "id": "6396",
+          "players": [
+            {
+              "name": "HOFFER Nicolò",
+              "number": "2",
+              "position": "Libero",
+              "id": "HOF-NIC-01",
+              "fipavId": "2546903"
+            },
+            {
+              "name": "RECINE Francesco",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "REC-FRA-99",
+              "fipavId": "2463144"
+            },
+            {
+              "name": "GIRONI Fabrizio",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "GIR-FAB-00",
+              "fipavId": "2997765"
+            },
+            {
+              "name": "ALONSO Roamy",
+              "number": "5",
+              "position": "Centrale",
+              "id": "ALO-ROA-97",
+              "fipavId": "3613946"
+            },
+            {
+              "name": "BRIZARD Antoine",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "BRI-ANT-94",
+              "fipavId": "3692220"
+            },
+            {
+              "name": "SANTOS DE SOUZA Ricardo Lucarelli",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "LUC-RIC-92",
+              "fipavId": "3664956"
+            },
+            {
+              "name": "LEAL Yoandy",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "LEA-YAN-98",
+              "fipavId": "3519088"
+            },
+            {
+              "name": "SCANFERLA Leonardo",
+              "number": "10",
+              "position": "Libero",
+              "id": "SCA-LEO-98",
+              "fipavId": "2980368"
+            },
+            {
+              "name": "RICCI Fabio",
+              "number": "12",
+              "position": "Centrale",
+              "id": "RIC-FAB-94",
+              "fipavId": "2471221"
+            },
+            {
+              "name": "SIMON Robertlandy",
+              "number": "13",
+              "position": "Centrale",
+              "id": "SIM-ROB-87",
+              "fipavId": "3000445"
+            },
+            {
+              "name": "ANDRINGA Robbert",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "AND-ROB-90"
+            },
+            {
+              "name": "ROMANÒ Yuri",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "ROM-YUR-97",
+              "fipavId": "2971544"
+            },
+            {
+              "name": "CANESCHI Edoardo",
+              "number": "18",
+              "position": "Centrale",
+              "id": "CAN-EDO-97",
+              "fipavId": "2476560"
+            },
+            {
+              "name": "DIAS Bruno",
+              "number": "19",
+              "position": "Palleggiatore",
+              "id": "DIA-BRU-03"
+            }
+          ],
+          "fipavId": "8616"
+        },
+        {
+          "name": "Gioiella Prisma Taranto",
+          "link": "/team/6397",
+          "id": "6397",
+          "players": [
+            {
+              "name": "GARGIULO Giovanni Maria",
+              "number": "3",
+              "position": "Centrale",
+              "id": "GAR-GIO-99",
+              "fipavId": "3176204"
+            },
+            {
+              "name": "ALLETTI Aimone",
+              "number": "4",
+              "position": "Centrale",
+              "id": "ALL-AIM-88",
+              "fipavId": "2024401"
+            },
+            {
+              "name": "LUZZI Davide",
+              "number": "5",
+              "position": "Libero",
+              "id": "LUZ-DAV-04"
+            },
+            {
+              "name": "RIZZO Marco",
+              "number": "6",
+              "position": "Libero",
+              "id": "RIZ-MAR-90",
+              "fipavId": "1913999"
+            },
+            {
+              "name": "TRINIDAD DE HARO Angel",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "TRI-ANG-93",
+              "fipavId": "3067235"
+            },
+            {
+              "name": "EKSTRAND Hampus",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "EKS-HAM-03"
+            },
+            {
+              "name": "LANZA Filippo",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "LAN-FIL-91",
+              "fipavId": "1876631"
+            },
+            {
+              "name": "JENDRYK Jeffrey",
+              "number": "11",
+              "position": "Centrale",
+              "id": "JEN-JEF-95"
+            },
+            {
+              "name": "SALA Lorenzo",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "SAL-LOR-02",
+              "fipavId": "2815689"
+            },
+            {
+              "name": "RUSSELL Kyle",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "RUS-KYL-93"
+            },
+            {
+              "name": "BONACCHI Federico",
+              "number": "17",
+              "position": "Palleggiatore",
+              "id": "BON-FED-04",
+              "fipavId": "2982611"
+            },
+            {
+              "name": "GUTIERREZ Josè Miguel",
+              "number": "22",
+              "position": "Schiacciatore",
+              "id": "GUT-JOS-01"
+            },
+            {
+              "name": "PAGLIALUNGA Luca",
+              "number": "27",
+              "position": "Schiacciatore",
+              "id": "PAG-LUC-04"
+            },
+            {
+              "name": "RAFFAELLI Giacomo",
+              "number": "77",
+              "position": "Schiacciatore",
+              "id": "RAF-GIA-95",
+              "fipavId": "2615654"
+            }
+          ],
+          "fipavId": "9008"
+        },
+        {
+          "name": "Itas Trentino",
+          "link": "/team/6398",
+          "id": "6398",
+          "players": [
+            {
+              "name": "NELLI Gabriele",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "NEL-GAB-93",
+              "fipavId": "2226794"
+            },
+            {
+              "name": "D'HEER Wout",
+              "number": "3",
+              "position": "Centrale",
+              "id": "DHE-WOU-01",
+              "fipavId": "3689792"
+            },
+            {
+              "name": "KOZAMERNIK Jan",
+              "number": "4",
+              "position": "Centrale",
+              "id": "KOZ-JAN-95",
+              "fipavId": "3444463"
+            },
+            {
+              "name": "MICHIELETTO Alessandro",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "MIC-ALE-01",
+              "fipavId": "2731837"
+            },
+            {
+              "name": "SBERTOLI Riccardo",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "SBE-RIC-98",
+              "fipavId": "2393238"
+            },
+            {
+              "name": "CAVUTO Oreste",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "CAV-ORE-96",
+              "fipavId": "2555802"
+            },
+            {
+              "name": "PACE Domenico",
+              "number": "8",
+              "position": "Libero",
+              "id": "PAC-DOM-00",
+              "fipavId": "2720626"
+            },
+            {
+              "name": "BERGER Martin",
+              "number": "10",
+              "position": "Centrale",
+              "id": "BER-MAR-03",
+              "fipavId": "3548264"
+            },
+            {
+              "name": "RYCHLICKI Kamil",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "RYC-KAM-96",
+              "fipavId": "3523482"
+            },
+            {
+              "name": "MAGALINI Giulio",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "MAG-GIU-01",
+              "fipavId": "3285343"
+            },
+            {
+              "name": "LAURENZANO Gabriele",
+              "number": "13",
+              "position": "Libero",
+              "id": "LAU-GAB-03",
+              "fipavId": "3030395"
+            },
+            {
+              "name": "LAVIA Daniele",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "LAV-DAN-99",
+              "fipavId": "2667612"
+            },
+            {
+              "name": "PODRASCANIN Marko",
+              "number": "18",
+              "position": "Centrale",
+              "id": "POD-MAR-87",
+              "fipavId": "3664784"
+            },
+            {
+              "name": "ACQUARONE Alessandro",
+              "number": "24",
+              "position": "Palleggiatore",
+              "id": "ACQ-ALE-99",
+              "fipavId": "2517277"
+            }
+          ],
+          "fipavId": "1669"
+        },
+        {
+          "name": "Pallavolo Padova",
+          "link": "/team/6399",
+          "id": "6399",
+          "players": [
+            {
+              "name": "CARDENAS MORALES Julio Cesar",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CAR-JUL-00"
+            },
+            {
+              "name": "CROSATO Federico",
+              "number": "",
+              "position": "Centrale",
+              "id": "CRO-FED-02",
+              "fipavId": "3084228"
+            },
+            {
+              "name": "DESMET Mathijs",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "DES-MAT-00"
+            },
+            {
+              "name": "FALASCHI Marco",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "FAL-MAR-03",
+              "fipavId": "1784432"
+            },
+            {
+              "name": "FUSARO Francesco",
+              "number": "",
+              "position": "Centrale",
+              "id": "FUS-FRA-99",
+              "fipavId": "2486767"
+            },
+            {
+              "name": "GARDINI Davide",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "GAR-DAV-99",
+              "fipavId": "2883936"
+            },
+            {
+              "name": "GARCIA FERNANDEZ Gabi",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "GAR-GAB-99",
+              "fipavId": "3690709"
+            },
+            {
+              "name": "GUZZO Tommaso",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "GUZ-TOM-02",
+              "fipavId": "3088336"
+            },
+            {
+              "name": "PLAK Fabian",
+              "number": "",
+              "position": "Centrale",
+              "id": "PLA-FAB-97"
+            },
+            {
+              "name": "PORRO Luca",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "POR-LUC-03",
+              "fipavId": "2666216"
+            },
+            {
+              "name": "RUSSO Davide Luigi",
+              "number": "",
+              "position": "Libero",
+              "id": "RUS-DAV-01",
+              "fipavId": "2603798"
+            },
+            {
+              "name": "TANIGUCHI Wataru",
+              "number": "",
+              "position": "Libero",
+              "id": "TAN-WAT-96"
+            },
+            {
+              "name": "TRUOCCHIO Andrea",
+              "number": "",
+              "position": "Centrale",
+              "id": "TRU-AND-00",
+              "fipavId": "2987606"
+            },
+            {
+              "name": "ZENGER Julian",
+              "number": "",
+              "position": "Libero",
+              "id": "ZEN-JUL-97",
+              "fipavId": "3689994"
+            },
+            {
+              "name": "ZOPPELLARI Francesco",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "ZOP-FRA-97",
+              "fipavId": "2424616"
+            }
+          ],
+          "fipavId": "7646"
+        },
+        {
+          "name": "Rana Verona",
+          "link": "/team/6404",
+          "id": "6404",
+          "players": [
+            {
+              "name": "CORTESIA Lorenzo",
+              "number": "2",
+              "position": "Centrale",
+              "id": "COR-LOR-99",
+              "fipavId": "2971532"
+            },
+            {
+              "name": "DZAVORONOK Donovan",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "DZA-DON-97",
+              "fipavId": "3363646"
+            },
+            {
+              "name": "D'AMICO Francesco",
+              "number": "6",
+              "position": "Libero",
+              "id": "DAM-FRA-99",
+              "fipavId": "2562716"
+            },
+            {
+              "name": "JOVOVIC Nikola",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "JOV-NIK-92",
+              "fipavId": "3168677"
+            },
+            {
+              "name": "KEITA Noumory",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "KEI-NOU-01"
+            },
+            {
+              "name": "ESMAEILNEZHAD Amin",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "ESM-AMI-97"
+            },
+            {
+              "name": "GROZDANOV Aleks",
+              "number": "11",
+              "position": "Centrale",
+              "id": "GRO-ALE-98",
+              "fipavId": "3447729"
+            },
+            {
+              "name": "SPIRITO Luca",
+              "number": "13",
+              "position": "Palleggiatore",
+              "id": "SPI-LUC-93",
+              "fipavId": "2193623"
+            },
+            {
+              "name": "BONISOLI Pietro",
+              "number": "15",
+              "position": "Libero",
+              "id": "BON-PIE-05",
+              "fipavId": "3048774"
+            },
+            {
+              "name": "SANI Francesco",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "SAN-FRA-02"
+            },
+            {
+              "name": "MOSCA Leandro",
+              "number": "18",
+              "position": "Centrale",
+              "id": "MOS-LEA-00",
+              "fipavId": "3220476"
+            },
+            {
+              "name": "MOZIC Rok",
+              "number": "19",
+              "position": "Schiacciatore",
+              "id": "MOZ-ROK-02",
+              "fipavId": "3701600"
+            },
+            {
+              "name": "ZANOTTI Andrea",
+              "number": "21",
+              "position": "Centrale",
+              "id": "ZAN-AND-97",
+              "fipavId": "2683774"
+            },
+            {
+              "name": "TRUHTCHEV Axel",
+              "number": "23",
+              "position": "Schiacciatore",
+              "id": "TRU-AXE-95"
+            }
+          ],
+          "fipavId": "9159"
+        },
+        {
+          "name": "Sir Susa Vim Perugia",
+          "link": "/team/6400",
+          "id": "6400",
+          "players": [
+            {
+              "name": "CANDELLARO Davide",
+              "number": "2",
+              "position": "Centrale",
+              "id": "CAN-DAV-89",
+              "fipavId": "2282272"
+            },
+            {
+              "name": "HELD Tim",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "HEL-TIM-98",
+              "fipavId": "2592584"
+            },
+            {
+              "name": "GIANNELLI Simone",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "GIA-SIM-96",
+              "fipavId": "2502060"
+            },
+            {
+              "name": "HERRERA JAIME Jesus",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "HER-JES-95"
+            },
+            {
+              "name": "TOSCANI Alessandro",
+              "number": "8",
+              "position": "Libero",
+              "id": "TOS-ALE-98",
+              "fipavId": "2553483"
+            },
+            {
+              "name": "LEON VENERO Wilfredo",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "LEO-WIL-93",
+              "fipavId": "3519701"
+            },
+            {
+              "name": "BEN TARA Wassim",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "BEN-WAS-96"
+            },
+            {
+              "name": "SOLÉ Sebastian",
+              "number": "11",
+              "position": "Centrale",
+              "id": "SOL-SEB-91",
+              "fipavId": "3067142"
+            },
+            {
+              "name": "COLACI Massimo",
+              "number": "13",
+              "position": "Libero",
+              "id": "COL-MAS-85",
+              "fipavId": "1693577"
+            },
+            {
+              "name": "RESENDE GUALBERTO Flavio",
+              "number": "15",
+              "position": "Centrale",
+              "id": "GUA-FLA-93",
+              "fipavId": "3691637"
+            },
+            {
+              "name": "SEMENIUK Kamil",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "SEM-KAM-96"
+            },
+            {
+              "name": "PLOTNYTSKYI Oleh",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "PLO-OLE-97",
+              "fipavId": "3481328"
+            },
+            {
+              "name": "RUSSO Roberto",
+              "number": "19",
+              "position": "Centrale",
+              "id": "RUS-ROB-97",
+              "fipavId": "2448384"
+            },
+            {
+              "name": "ROPRET Gregor",
+              "number": "20",
+              "position": "Palleggiatore",
+              "id": "ROP-GRE-89",
+              "fipavId": "3363768"
+            }
+          ],
+          "fipavId": "7290"
+        },
+        {
+          "name": "Valsa Group Modena",
+          "link": "/team/6402",
+          "id": "6402",
+          "players": [
+            {
+              "name": "MOSSA DE REZENDE Bruno",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "MOS-BRU-86",
+              "fipavId": "2848497"
+            },
+            {
+              "name": "BONINFANTE Mattia",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "BON-MAT-04",
+              "fipavId": "2971533"
+            },
+            {
+              "name": "JUANTORENA Osmany",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "JUA-OSM-85",
+              "fipavId": "2666018"
+            },
+            {
+              "name": "SANGUINETTI Giovanni",
+              "number": "6",
+              "position": "Centrale",
+              "id": "SAN-GIO-00",
+              "fipavId": "2914374"
+            },
+            {
+              "name": "STANKOVIC Dragan",
+              "number": "7",
+              "position": "Centrale",
+              "id": "STA-DRA-85",
+              "fipavId": "3688732"
+            },
+            {
+              "name": "PINALI Giulio",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "PIN-GIU-97",
+              "fipavId": "2350715"
+            },
+            {
+              "name": "PINALI Roberto",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "PIN-ROB-95",
+              "fipavId": "2350717"
+            },
+            {
+              "name": "GOLLINI Riccardo",
+              "number": "11",
+              "position": "Libero",
+              "id": "GOL-RIC-00",
+              "fipavId": "3361875"
+            },
+            {
+              "name": "SAPOZHKOV Maksim",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "SAP-MAK-00"
+            },
+            {
+              "name": "BREHME Anton",
+              "number": "14",
+              "position": "Centrale",
+              "id": "BRE-ANT-99"
+            },
+            {
+              "name": "DAVYSKIBA Vlad",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "DAV-ULA-01",
+              "fipavId": "3664990"
+            },
+            {
+              "name": "FEDERICI Filippo",
+              "number": "17",
+              "position": "Libero",
+              "id": "FED-FIL-00",
+              "fipavId": "2504831"
+            },
+            {
+              "name": "SIGHINOLFI Nicholas",
+              "number": "18",
+              "position": "Centrale",
+              "id": "SIG-NIC-94",
+              "fipavId": "2762600"
+            },
+            {
+              "name": "RINALDI Tommaso",
+              "number": "90",
+              "position": "Schiacciatore",
+              "id": "RIN-TOM-01",
+              "fipavId": "2820164"
+            }
+          ],
+          "fipavId": "7506"
+        },
+        {
+          "name": "Vero Volley Monza",
+          "link": "/team/6403",
+          "id": "6403",
+          "players": [
+            {
+              "name": "VISIC Petar",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "VIS-PET-98"
+            },
+            {
+              "name": "MARTTILA Luka",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "MAR-LUK-03"
+            },
+            {
+              "name": "LOEPPKY Eric",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "LOE-ERI-98",
+              "fipavId": "3665326"
+            },
+            {
+              "name": "COMPARONI Francesco",
+              "number": "6",
+              "position": "Centrale",
+              "id": "COM-FRA-01",
+              "fipavId": "3304930"
+            },
+            {
+              "name": "MAAR Stephen",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "MAA-STE-94",
+              "fipavId": "3361119"
+            },
+            {
+              "name": "LAWANI Ibrahim",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "LAW-IBR-01"
+            },
+            {
+              "name": "MORAZZINI Flavio",
+              "number": "10",
+              "position": "Libero",
+              "id": "MOR-FLA-05"
+            },
+            {
+              "name": "GALASSI Gianluca",
+              "number": "11",
+              "position": "Centrale",
+              "id": "GAL-GIA-97",
+              "fipavId": "2859531"
+            },
+            {
+              "name": "TAKAHASHI Ran",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "TAK-RAN-01",
+              "fipavId": "3750738"
+            },
+            {
+              "name": "BERETTA Thomas",
+              "number": "13",
+              "position": "Centrale",
+              "id": "BER-THO-90",
+              "fipavId": "2197839"
+            },
+            {
+              "name": "KRELING Fernando",
+              "number": "14",
+              "position": "Palleggiatore",
+              "id": "KRE-FER"
+            },
+            {
+              "name": "DI MARTINO Gabriele",
+              "number": "18",
+              "position": "Centrale",
+              "id": "DIM-GAB-97",
+              "fipavId": "2587755"
+            },
+            {
+              "name": "GAGGINI Marco",
+              "number": "20",
+              "position": "Libero",
+              "id": "GAG-MAR-02",
+              "fipavId": "3210096"
+            },
+            {
+              "name": "SZWARC Arthur",
+              "number": "31",
+              "position": "Schiacciatore",
+              "id": "SZW-ART-95",
+              "fipavId": "3610141"
+            }
+          ],
+          "fipavId": "7647"
+        }
+      ]
+    },
+    {
+      "name": "Serie A2",
+      "teams": [
+        {
+          "name": "Abba Pineto",
+          "link": "/team/6438",
+          "id": "6438",
+          "players": [
+            {
+              "name": "MIRANDA Henry",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "MIR-HEN-97"
+            },
+            {
+              "name": "MIGNANO Matteo",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "MIG-MAT-02",
+              "fipavId": "2506599"
+            },
+            {
+              "name": "PESARE Giancarlo",
+              "number": "3",
+              "position": "Libero",
+              "id": "PES-GIA-95",
+              "fipavId": "2326030"
+            },
+            {
+              "name": "SORGENTE Alessandro",
+              "number": "4",
+              "position": "Libero",
+              "id": "SOR-ALE-93",
+              "fipavId": "2304880"
+            },
+            {
+              "name": "JERONCIC Rok",
+              "number": "5",
+              "position": "Centrale",
+              "id": "JER-ROK-01",
+              "fipavId": "3574248"
+            },
+            {
+              "name": "CHAVERS Corey",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "CHA-COR-97",
+              "fipavId": "3610026"
+            },
+            {
+              "name": "PADURA DIAZ Williams",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "PAD-WIL-86",
+              "fipavId": "2476086"
+            },
+            {
+              "name": "BASSO Enrico",
+              "number": "8",
+              "position": "Centrale",
+              "id": "BAS-ENR-00",
+              "fipavId": "3023465"
+            },
+            {
+              "name": "DI SILVESTRE Paolo Luigi",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "DIS-PAO-98",
+              "fipavId": "2829286"
+            },
+            {
+              "name": "PARIS Matteo",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "PAR-MAT-83",
+              "fipavId": "1613556"
+            },
+            {
+              "name": "NIKACEVIC Kruno",
+              "number": "11",
+              "position": "Centrale",
+              "id": "NIK-KRU-96"
+            },
+            {
+              "name": "LOGLISCI Gianluca",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "LOG-GIA-98",
+              "fipavId": "2455791"
+            },
+            {
+              "name": "MSATFI Zouhair",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "MSA-ZOU-97"
+            },
+            {
+              "name": "MAROLLA Angelo",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "MAR-ANG-83",
+              "fipavId": "2844197"
+            },
+            {
+              "name": "BENAVIDEZ Felipe",
+              "number": "99",
+              "position": "Schiacciatore",
+              "id": "BEN-FEL-97"
+            }
+          ]
+        },
+        {
+          "name": "BCC Tecbus Castellana Grotte",
+          "link": "/team/6406",
+          "id": "6406",
+          "players": [
+            {
+              "name": "PRINCI Ismael",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "PRI-ISM-00",
+              "fipavId": "2616604"
+            },
+            {
+              "name": "BERMUDEZ Willian Alejandro",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "BER-WIL-94",
+              "fipavId": "3179499"
+            },
+            {
+              "name": "CICCOLELLA Nicolò",
+              "number": "5",
+              "position": "Centrale",
+              "id": "CIC-NIC-04"
+            },
+            {
+              "name": "POL Alberto",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "POL-ALB-01",
+              "fipavId": "2787524"
+            },
+            {
+              "name": "MENCHETTI Filippo",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "MEN-FIL-03",
+              "fipavId": "2811847"
+            },
+            {
+              "name": "BALESTRA Cosimo",
+              "number": "9",
+              "position": "Centrale",
+              "id": "BAL-COS-03",
+              "fipavId": "2855321"
+            },
+            {
+              "name": "RAMPAZZO Emanuele",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "RAM-EMA-03",
+              "fipavId": "2755728"
+            },
+            {
+              "name": "FANIZZA Alessandro",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "FAN-ALE-04",
+              "fipavId": "2900353"
+            },
+            {
+              "name": "GUADAGNINI Federico",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "GUA-FED-04",
+              "fipavId": "3220721"
+            },
+            {
+              "name": "CIANCIOTTA Nicola",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "CIA-NIC-97",
+              "fipavId": "3268658"
+            },
+            {
+              "name": "BATTISTA Leonardo",
+              "number": "16",
+              "position": "Libero",
+              "id": "BAT-LEO-95",
+              "fipavId": "2299365"
+            },
+            {
+              "name": "IERVOLINO Riccardo",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "IER-RIC-03",
+              "fipavId": "2955875"
+            },
+            {
+              "name": "CEBAN Victorio",
+              "number": "22",
+              "position": "Centrale",
+              "id": "CEB-VIC-01",
+              "fipavId": "3214767"
+            }
+          ]
+        },
+        {
+          "name": "Conad Reggio Emilia",
+          "link": "/team/6407",
+          "id": "6407",
+          "players": [
+            {
+              "name": "CACIAGLI Lorenzo",
+              "number": "1",
+              "position": "Centrale",
+              "id": "CAC-LOR-00",
+              "fipavId": "2894383"
+            },
+            {
+              "name": "MARIANO Romolo",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "MAR-ROM-91",
+              "fipavId": "2005397"
+            },
+            {
+              "name": "SESTO Nicola",
+              "number": "5",
+              "position": "Centrale",
+              "id": "SES-NIC-87",
+              "fipavId": "2045236"
+            },
+            {
+              "name": "SPEROTTO Lorenzo",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "SPE-LOR-99",
+              "fipavId": "2732121"
+            },
+            {
+              "name": "CATELLANI Mattia",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "CAT-MAT-99",
+              "fipavId": "2618766"
+            },
+            {
+              "name": "MAIOCCHI Matteo",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "MAI-MAT-98",
+              "fipavId": "2487930"
+            },
+            {
+              "name": "GASPARINI Andrea",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "GAS-AND-96",
+              "fipavId": "2477792"
+            },
+            {
+              "name": "BONOLA Paolo",
+              "number": "10",
+              "position": "Centrale",
+              "id": "BON-PAO-92",
+              "fipavId": "2001594"
+            },
+            {
+              "name": "TORCHIA Ernesto",
+              "number": "11",
+              "position": "Libero",
+              "id": "TOR-ERN-98",
+              "fipavId": "2722751"
+            },
+            {
+              "name": "POCHINI Filippo",
+              "number": "13",
+              "position": "Libero",
+              "id": "POC-FIL-89",
+              "fipavId": "2235256"
+            },
+            {
+              "name": "VOLPE Nicolò",
+              "number": "14",
+              "position": "Centrale",
+              "id": "VOL-NIC-03",
+              "fipavId": "2919940"
+            },
+            {
+              "name": "MARKS Christoph",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "MAR-CHR-97",
+              "fipavId": "3527253"
+            },
+            {
+              "name": "GUERRINI Francesco",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "GUE-FRA-03",
+              "fipavId": "2844168"
+            },
+            {
+              "name": "SURACI Antonino",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "SUR-ANT-96",
+              "fipavId": "2551714"
+            }
+          ]
+        },
+        {
+          "name": "Consar Ravenna",
+          "link": "/team/6408",
+          "id": "6408",
+          "players": [
+            {
+              "name": "MENGOZZI Stefano",
+              "number": "1",
+              "position": "Centrale",
+              "id": "MEN-STE-85",
+              "fipavId": "1663311"
+            },
+            {
+              "name": "CHIELLA Leonardo",
+              "number": "2",
+              "position": "Libero",
+              "id": "CHI-LEO-06"
+            },
+            {
+              "name": "PANCIOCCO Marco Rocco",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "PAN-ROC-99",
+              "fipavId": "2909141"
+            },
+            {
+              "name": "BOVOLENTA Alessandro",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "BOV-ALE-04",
+              "fipavId": "2951621"
+            },
+            {
+              "name": "ARASOMWAN Martins",
+              "number": "8",
+              "position": "Centrale",
+              "id": "ARA-MAR-95",
+              "fipavId": "2652169"
+            },
+            {
+              "name": "BARTOLUCCI Filippo",
+              "number": "9",
+              "position": "Centrale",
+              "id": "BAR-FIL-03",
+              "fipavId": "2985204"
+            },
+            {
+              "name": "GOI Riccardo",
+              "number": "10",
+              "position": "Libero",
+              "id": "GOI-RIC-92",
+              "fipavId": "2082472"
+            },
+            {
+              "name": "MANCINI Filippo",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "MAN-FIL-04"
+            },
+            {
+              "name": "ORIOLI Mattia",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "ORI-MAT-04",
+              "fipavId": "3197803"
+            },
+            {
+              "name": "RUSSO Antonino",
+              "number": "16",
+              "position": "Palleggiatore",
+              "id": "RUS-ANT-04"
+            },
+            {
+              "name": "FERI Jan",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "FER-JAN-04"
+            },
+            {
+              "name": "GROTTOLI Lorenzo",
+              "number": "18",
+              "position": "Centrale",
+              "id": "GRO-LOR-00",
+              "fipavId": "2982922"
+            },
+            {
+              "name": "MENICHINI Lorenzo",
+              "number": "24",
+              "position": "Centrale",
+              "id": "MEN-LOR-05"
+            },
+            {
+              "name": "FALARDEAU Evan",
+              "number": "77",
+              "position": "Schiacciatore",
+              "id": "FAL-EVA-99"
+            }
+          ]
+        },
+        {
+          "name": "Consoli Sferc Brescia",
+          "link": "/team/6409",
+          "id": "6409",
+          "players": [
+            {
+              "name": "ERATI Alex",
+              "number": "1",
+              "position": "Centrale",
+              "id": "ERA-ALE-94",
+              "fipavId": "3518575"
+            },
+            {
+              "name": "BRAGHINI Mattia",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "BRA-MAT-04",
+              "fipavId": "3028361"
+            },
+            {
+              "name": "SARZI SARTORI Tommaso",
+              "number": "4",
+              "position": "Centrale",
+              "id": "SAR-TOM-04",
+              "fipavId": "3028343"
+            },
+            {
+              "name": "TIBERTI Simone",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "TIB-SIM-80",
+              "fipavId": "1422576"
+            },
+            {
+              "name": "BETTINZOLI Andrea",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "BET-AND-03",
+              "fipavId": "2838789"
+            },
+            {
+              "name": "FERRI Stefano",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "FER-STE-00",
+              "fipavId": "2994154"
+            },
+            {
+              "name": "COMINETTI Roberto",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "COM-ROB-97",
+              "fipavId": "2491711"
+            },
+            {
+              "name": "MALUAL Dhieu John Majak",
+              "number": "9",
+              "position": "Centrale",
+              "id": "MAL-JOH-99"
+            },
+            {
+              "name": "FRANZONI Andrea",
+              "number": "10",
+              "position": "Libero",
+              "id": "FR2-AND-89",
+              "fipavId": "1827368"
+            },
+            {
+              "name": "GHIRARDI Pietro",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "GHI-PIE-05",
+              "fipavId": "3015168"
+            },
+            {
+              "name": "CANDELI Nicola",
+              "number": "12",
+              "position": "Centrale",
+              "id": "CAN-NIC-93",
+              "fipavId": "2717570"
+            },
+            {
+              "name": "KLAPWIJK Niels",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "KLA-NIE-85",
+              "fipavId": "2860741"
+            },
+            {
+              "name": "MIJATOVIC Dane",
+              "number": "15",
+              "position": "Centrale",
+              "id": "MIJ-DAN-92",
+              "fipavId": "3531883"
+            },
+            {
+              "name": "PELLEGRI Lorenzo",
+              "number": "16",
+              "position": "Palleggiatore",
+              "id": "PEL-LOR-04",
+              "fipavId": "3075713"
+            },
+            {
+              "name": "GAVILAN Abrahan Alfonso",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "GAV-ABR-95"
+            }
+          ]
+        },
+        {
+          "name": "Delta Group Porto Viro",
+          "link": "/team/6410",
+          "id": "6410",
+          "players": [
+            {
+              "name": "ZAMAGNI Matteo",
+              "number": "1",
+              "position": "Centrale",
+              "id": "ZAM-MAT-89",
+              "fipavId": "1852354"
+            },
+            {
+              "name": "ZORZI Enrico",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "ZOR-ENR-90",
+              "fipavId": "1926182"
+            },
+            {
+              "name": "TIOZZO Nicola",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "TIO-NIC-93",
+              "fipavId": "2411545"
+            },
+            {
+              "name": "PEDRO HENRIQUE Ferreira Silva",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "PED-FER-96"
+            },
+            {
+              "name": "SETTE Felice",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "SET-FEL-96",
+              "fipavId": "2430477"
+            },
+            {
+              "name": "LAMPRECHT Egon",
+              "number": "8",
+              "position": "Libero",
+              "id": "LAM-EGO-80",
+              "fipavId": "1358816"
+            },
+            {
+              "name": "BARONE Rocco",
+              "number": "9",
+              "position": "Centrale",
+              "id": "BAR-ROC-87",
+              "fipavId": "1799378"
+            },
+            {
+              "name": "BAROTTO Tommaso",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "BAR-TOM-05"
+            },
+            {
+              "name": "GARNICA Fernando Gabriel",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "GAR-FER-80",
+              "fipavId": "1972832"
+            },
+            {
+              "name": "BELLEI Giacomo",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "BEL-GIA-88",
+              "fipavId": "1849654"
+            },
+            {
+              "name": "SPERANDIO Matteo",
+              "number": "15",
+              "position": "Centrale",
+              "id": "SPE-MAT-92",
+              "fipavId": "2374733"
+            },
+            {
+              "name": "MORGESE Davide",
+              "number": "16",
+              "position": "Libero",
+              "id": "MOR-DAV-96",
+              "fipavId": "2394196"
+            },
+            {
+              "name": "ECCHER Mattia",
+              "number": "17",
+              "position": "Centrale",
+              "id": "ECC-MAT-03",
+              "fipavId": "3448111"
+            },
+            {
+              "name": "CHILOIRO Gabriele",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "CHI-GAB-04",
+              "fipavId": "3200443"
+            }
+          ]
+        },
+        {
+          "name": "Emma Villas Siena",
+          "link": "/team/6441",
+          "id": "6441",
+          "players": [
+            {
+              "name": "COPELLI Riccardo",
+              "number": "1",
+              "position": "Centrale",
+              "id": "COP-RIC-96",
+              "fipavId": "2870455"
+            },
+            {
+              "name": "TRILLINI Stefano",
+              "number": "2",
+              "position": "Centrale",
+              "id": "TRI-STE-99",
+              "fipavId": "2465808"
+            },
+            {
+              "name": "NEVOT Thomas",
+              "number": "3",
+              "position": "Palleggiatore",
+              "id": "NEV-THO-95"
+            },
+            {
+              "name": "COSER Martin",
+              "number": "4",
+              "position": "Libero",
+              "id": "COS-MAR-04"
+            },
+            {
+              "name": "TALLONE Alessio",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "TAL-ALE-99",
+              "fipavId": "2546580"
+            },
+            {
+              "name": "BONAMI Federico",
+              "number": "6",
+              "position": "Libero",
+              "id": "BON-FED-93",
+              "fipavId": "2378075"
+            },
+            {
+              "name": "KRAUCHUK ESQUIVEL Matheus",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "KRA-MAT-97",
+              "fipavId": "3597724"
+            },
+            {
+              "name": "MILAN Sebastiano",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "MIL-SEB-95",
+              "fipavId": "2398996"
+            },
+            {
+              "name": "GONZI Azaria",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "GON-AZA-00",
+              "fipavId": "2774224"
+            },
+            {
+              "name": "ACUTI Alessandro",
+              "number": "12",
+              "position": "Centrale",
+              "id": "ACU-ALE-00",
+              "fipavId": "3105173"
+            },
+            {
+              "name": "PIEROTTI Marco",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "PIE-MAR-96",
+              "fipavId": "2314670"
+            },
+            {
+              "name": "PELLEGRINI Federico",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "PEL-FED-04",
+              "fipavId": "2964938"
+            },
+            {
+              "name": "IVANOV Mathia",
+              "number": "18",
+              "position": "Centrale",
+              "id": "IVA-MAT-05"
+            },
+            {
+              "name": "PICUNO Mattia",
+              "number": "22",
+              "position": "Schiacciatore",
+              "id": "PIC-MAT-99"
+            }
+          ]
+        },
+        {
+          "name": "Kemas Lamipel Santa Croce",
+          "link": "/team/6411",
+          "id": "6411",
+          "players": [
+            {
+              "name": "GABBRIELLINI Lorenzo",
+              "number": "1",
+              "position": "Libero",
+              "id": "GAB-LOR-03",
+              "fipavId": "2783097"
+            },
+            {
+              "name": "COSCIONE Manuel",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "COS-MAN-80",
+              "fipavId": "1426570"
+            },
+            {
+              "name": "PARODI Simone",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "PAR-SIM-86",
+              "fipavId": "1712101"
+            },
+            {
+              "name": "BRUCINI Nicolas",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "BRU-NIC-04",
+              "fipavId": "3453628"
+            },
+            {
+              "name": "CARGIOLI Antonio",
+              "number": "5",
+              "position": "Centrale",
+              "id": "CAR-ANT-94",
+              "fipavId": "2605594"
+            },
+            {
+              "name": "RUSSO Giacomo",
+              "number": "6",
+              "position": "Centrale",
+              "id": "RUS-GIA-05"
+            },
+            {
+              "name": "COLLI Leonardo",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "COL-LEO-96",
+              "fipavId": "2854879"
+            },
+            {
+              "name": "MATTEINI Alessio",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "MAT-ALE-05"
+            },
+            {
+              "name": "PETRATTI Nicholas",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "PET-NIC-02"
+            },
+            {
+              "name": "GATTO Riccardo",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "GAT-RIC-03",
+              "fipavId": "3364054"
+            },
+            {
+              "name": "GIANNINI Francesco",
+              "number": "14",
+              "position": "Palleggiatore",
+              "id": "GIA-FRA-03",
+              "fipavId": "2876118"
+            },
+            {
+              "name": "LORETI Luca",
+              "number": "15",
+              "position": "Libero",
+              "id": "LOR-LUC-05",
+              "fipavId": "2767109"
+            },
+            {
+              "name": "MATI Pardo",
+              "number": "17",
+              "position": "Centrale",
+              "id": "MAT-PAR-06",
+              "fipavId": "3336599"
+            },
+            {
+              "name": "LAWRENCE Klistan",
+              "number": "23",
+              "position": "Schiacciatore",
+              "id": "LAW-KLI-03"
+            }
+          ]
+        },
+        {
+          "name": "Pool Libertas Cantù",
+          "link": "/team/6412",
+          "id": "6412",
+          "players": [
+            {
+              "name": "MAGLIANO Lorenzo",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "MAG-LOR-05",
+              "fipavId": "2922774"
+            },
+            {
+              "name": "MONGUZZI Dario",
+              "number": "3",
+              "position": "Centrale",
+              "id": "MON-DAR-84",
+              "fipavId": "1597208"
+            },
+            {
+              "name": "BUTTI Luca",
+              "number": "4",
+              "position": "Libero",
+              "id": "BUT-LUC-91",
+              "fipavId": "2059177"
+            },
+            {
+              "name": "GIANOTTI Francesco",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "GIA-FRA-MB-03",
+              "fipavId": "3065906"
+            },
+            {
+              "name": "OTTAVIANI Giuseppe",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "OTT-GIU-91",
+              "fipavId": "2035268"
+            },
+            {
+              "name": "AGUENIER Jonas Bastien Baptiste",
+              "number": "7",
+              "position": "Centrale",
+              "id": "AGU-JON-92",
+              "fipavId": "3527854"
+            },
+            {
+              "name": "PEDRON Matteo",
+              "number": "9",
+              "position": "Palleggiatore",
+              "id": "PED-MAT-92",
+              "fipavId": "1838039"
+            },
+            {
+              "name": "QUAGLIOZZI Francesco",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "QUA-FRA-03",
+              "fipavId": "2859595"
+            },
+            {
+              "name": "BACCO Andrea",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "BAC-AND-03"
+            },
+            {
+              "name": "PICCHIO Matteo",
+              "number": "17",
+              "position": "Libero",
+              "id": "PIC-MAT-00",
+              "fipavId": "2508949"
+            },
+            {
+              "name": "BAKIRI Redi",
+              "number": "22",
+              "position": "Schiacciatore",
+              "id": "BAK-RED-00"
+            },
+            {
+              "name": "ROSSI Gianluca",
+              "number": "23",
+              "position": "Centrale",
+              "id": "ROS-GIA-03",
+              "fipavId": "3210821"
+            },
+            {
+              "name": "GAMBA Kristian",
+              "number": "32",
+              "position": "Schiacciatore",
+              "id": "GAM-KRI-00",
+              "fipavId": "2526144"
+            }
+          ]
+        },
+        {
+          "name": "Puliservice Acqua S.Bernardo Cuneo",
+          "link": "/team/6405",
+          "id": "6405",
+          "players": [
+            {
+              "name": "CODARIN Lorenzo",
+              "number": "2",
+              "position": "Centrale",
+              "id": "COD-LOR-96",
+              "fipavId": "2592297"
+            },
+            {
+              "name": "GOTTARDO Mattia",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "GOT-MAT-01",
+              "fipavId": "2531494"
+            },
+            {
+              "name": "SOTTILE Daniele",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "SOT-PAS-79",
+              "fipavId": "1313730"
+            },
+            {
+              "name": "COLANGELO Edoardo",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "COL-EDO-01"
+            },
+            {
+              "name": "GIORDANO Simone",
+              "number": "7",
+              "position": "Libero",
+              "id": "GIO-SIM-03",
+              "fipavId": "3223667"
+            },
+            {
+              "name": "BRISTOT Leonardo",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "BRI-LEO-02"
+            },
+            {
+              "name": "GIACOMINI Federico",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "GIA-FED-00",
+              "fipavId": "2886303"
+            },
+            {
+              "name": "BOTTO Iacopo",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "BOT-IAC-87",
+              "fipavId": "1767150"
+            },
+            {
+              "name": "JENSEN Mads Kyed",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "JEN-MAD-99",
+              "fipavId": "3675900"
+            },
+            {
+              "name": "ANDREOPOULOS Charalampos",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "AND-CHA-01"
+            },
+            {
+              "name": "STAFORINI Matteo",
+              "number": "15",
+              "position": "Libero",
+              "id": "STA-MAT-03",
+              "fipavId": "2670224"
+            },
+            {
+              "name": "COPPA Alessandro",
+              "number": "17",
+              "position": "Centrale",
+              "id": "COP-ALE-04"
+            },
+            {
+              "name": "CIOFFI Massimiliano",
+              "number": "23",
+              "position": "Centrale",
+              "id": "CIO-MAS-92",
+              "fipavId": "3443228"
+            },
+            {
+              "name": "VOLPATO Marco",
+              "number": "90",
+              "position": "Centrale",
+              "id": "VOL-MAR-90",
+              "fipavId": "2276957"
+            }
+          ]
+        },
+        {
+          "name": "Sieco Service Ortona",
+          "link": "/team/6439",
+          "id": "6439",
+          "players": [
+            {
+              "name": "DI GIULIO Matteo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "DIG-MAT-06"
+            },
+            {
+              "name": "FABI Tommaso",
+              "number": "1",
+              "position": "Centrale",
+              "id": "FAB-TOM-96",
+              "fipavId": "2366457"
+            },
+            {
+              "name": "BROCCATELLI Vittorio",
+              "number": "3",
+              "position": "Libero",
+              "id": "BRO-VIT-05",
+              "fipavId": "3139200"
+            },
+            {
+              "name": "BERTOLI Matteo",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "BER-MAT-88",
+              "fipavId": "1849908"
+            },
+            {
+              "name": "BENEDICENTI Alberto",
+              "number": "5",
+              "position": "Libero",
+              "id": "BEN-ALB-01",
+              "fipavId": "2541311"
+            },
+            {
+              "name": "DEL VECCHIO Francesco",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "DEL-FRA-87",
+              "fipavId": "1886941"
+            },
+            {
+              "name": "MARSHALL Leonel",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "MAR-LEO-79",
+              "fipavId": "1719577"
+            },
+            {
+              "name": "PATRIARCA Stefano",
+              "number": "8",
+              "position": "Centrale",
+              "id": "PAT-STE-87",
+              "fipavId": "1801493"
+            },
+            {
+              "name": "CANTAGALLI Diego",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "CAN-DIE-99",
+              "fipavId": "2785022"
+            },
+            {
+              "name": "FALCONE Claudio",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "FAL-CLA-05"
+            },
+            {
+              "name": "TOGNONI Gabriele",
+              "number": "12",
+              "position": "Centrale",
+              "id": "TOG-GAB-00",
+              "fipavId": "3086717"
+            },
+            {
+              "name": "DONATELLI Pietro",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "DON-PIE-06"
+            },
+            {
+              "name": "FERRATO Leonardo",
+              "number": "15",
+              "position": "Palleggiatore",
+              "id": "FER-LEO-01",
+              "fipavId": "2871999"
+            },
+            {
+              "name": "LANCI Edoardo",
+              "number": "18",
+              "position": "Palleggiatore",
+              "id": "LAN-EDO-05",
+              "fipavId": "2789465"
+            }
+          ]
+        },
+        {
+          "name": "Tinet Prata di Pordenone",
+          "link": "/team/6413",
+          "id": "6413",
+          "players": [
+            {
+              "name": "AIELLO Alex Francesco Maria",
+              "number": "",
+              "position": "Libero",
+              "id": "AIE-ALE-02",
+              "fipavId": "3051856"
+            },
+            {
+              "name": "BALDAZZI Alberto",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "BAL-ALB-98",
+              "fipavId": "2865486"
+            },
+            {
+              "name": "KATALAN Nicolò",
+              "number": "2",
+              "position": "Centrale",
+              "id": "KAT-NIC-98",
+              "fipavId": "3072423"
+            },
+            {
+              "name": "ALBERINI Alessio",
+              "number": "3",
+              "position": "Palleggiatore",
+              "id": "ALB-ALE-98",
+              "fipavId": "2423914"
+            },
+            {
+              "name": "SIST Diego",
+              "number": "4",
+              "position": "Libero",
+              "id": "SIS-DIE-05"
+            },
+            {
+              "name": "LUCCONI Manuele",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "LUC-MAN-97",
+              "fipavId": "2502840"
+            },
+            {
+              "name": "SCOPELLITI Simone",
+              "number": "7",
+              "position": "Centrale",
+              "id": "SCO-SIM-94",
+              "fipavId": "2330561"
+            },
+            {
+              "name": "DE ANGELIS Carlo",
+              "number": "8",
+              "position": "Libero",
+              "id": "DEA-CAR-96",
+              "fipavId": "2371348"
+            },
+            {
+              "name": "PEGORARO Andrea",
+              "number": "9",
+              "position": "Centrale",
+              "id": "PEG-AND-03"
+            },
+            {
+              "name": "BELLANOVA Giuseppe",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "BEL-GIU-03",
+              "fipavId": "2769160"
+            },
+            {
+              "name": "TERPIN Jernej",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "TER-JER-96",
+              "fipavId": "2396346"
+            },
+            {
+              "name": "PETRAS Michal",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "PET-MIC-96",
+              "fipavId": "3698424"
+            },
+            {
+              "name": "IANNACCONE Dario",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "IAN-DAR-01",
+              "fipavId": "2978768"
+            },
+            {
+              "name": "TRUOCCHIO Ranieri",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "TRU-RAN-04",
+              "fipavId": "3161768"
+            }
+          ]
+        },
+        {
+          "name": "WOW Green House Aversa",
+          "link": "/team/6440",
+          "id": "6440",
+          "players": [
+            {
+              "name": "PINELLI Riccardo",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "PIN-RIC-91",
+              "fipavId": "1880192"
+            },
+            {
+              "name": "SPIGNESE Edoardo",
+              "number": "2",
+              "position": "Libero",
+              "id": "SPI-EDO-03"
+            },
+            {
+              "name": "ARGENTA Andrea",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "ARG-AND-96",
+              "fipavId": "2258493"
+            },
+            {
+              "name": "CANUTO Bruno",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "CAN-BRU-90",
+              "fipavId": "3361645"
+            },
+            {
+              "name": "LYUTSKANOV Gordan",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "LYU-GOR-97",
+              "fipavId": "3590552"
+            },
+            {
+              "name": "PRESTA Luca",
+              "number": "6",
+              "position": "Centrale",
+              "id": "PRE-LUC-95",
+              "fipavId": "2534893"
+            },
+            {
+              "name": "ROSSINI Salvatore",
+              "number": "7",
+              "position": "Libero",
+              "id": "ROS-SAL-86",
+              "fipavId": "1786692"
+            },
+            {
+              "name": "BIASOTTO Morgan",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "BIA-MOR",
+              "fipavId": "3334951"
+            },
+            {
+              "name": "SPAGNUOLO DE VITO Luca",
+              "number": "9",
+              "position": "Palleggiatore",
+              "id": "SPA-LUC-98",
+              "fipavId": "2787039"
+            },
+            {
+              "name": "CHIAPELLO Luca",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "CHI-LUC-02",
+              "fipavId": "3004567"
+            },
+            {
+              "name": "SCHIOPPA Francesco",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "SCH-FRA-00",
+              "fipavId": "2867958"
+            },
+            {
+              "name": "GATTO Mario",
+              "number": "12",
+              "position": "Centrale",
+              "id": "GAT-MAR",
+              "fipavId": "3414228"
+            },
+            {
+              "name": "MARRA Alberto",
+              "number": "14",
+              "position": "Centrale",
+              "id": "MAR-ALB-98",
+              "fipavId": "2378313"
+            },
+            {
+              "name": "AGRUSTI Marinfranco",
+              "number": "15",
+              "position": "Centrale",
+              "id": "AGR-MAR-99",
+              "fipavId": "2576629"
+            }
+          ]
+        },
+        {
+          "name": "Yuasa Battery Grottazzolina",
+          "link": "/team/6414",
+          "id": "6414",
+          "players": [
+            {
+              "name": "CUBITO Marco",
+              "number": "3",
+              "position": "Centrale",
+              "id": "CUB-MAR-92",
+              "fipavId": "2225907"
+            },
+            {
+              "name": "VECCHI Riccardo",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "VEC-RIC-96",
+              "fipavId": "2268187"
+            },
+            {
+              "name": "LUSETTI Matteo",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "LUS-MAT-02",
+              "fipavId": "2828091"
+            },
+            {
+              "name": "CANELLA Andrea",
+              "number": "6",
+              "position": "Centrale",
+              "id": "CAN-AND-98",
+              "fipavId": "2781528"
+            },
+            {
+              "name": "MATTEI Andrea",
+              "number": "7",
+              "position": "Centrale",
+              "id": "MAT-AND-93",
+              "fipavId": "2416695"
+            },
+            {
+              "name": "NIELSEN Rasmus Breuning",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "NIE-RAS-94",
+              "fipavId": "3443898"
+            },
+            {
+              "name": "BELLOMO Matteo",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "BEL-MAT-01"
+            },
+            {
+              "name": "MITKOV Aleksandar",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "MIT-ALE-96",
+              "fipavId": "3607190"
+            },
+            {
+              "name": "ROMITI Andrea",
+              "number": "12",
+              "position": "Palleggiatore",
+              "id": "ROM-AND-07",
+              "fipavId": "3364334"
+            },
+            {
+              "name": "FEDRIZZI Michele",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "FED-MIC-91",
+              "fipavId": "2058552"
+            },
+            {
+              "name": "MARCHIANI Manuele",
+              "number": "15",
+              "position": "Palleggiatore",
+              "id": "MAR-MAN-89",
+              "fipavId": "1939603"
+            },
+            {
+              "name": "ROMITI Roberto",
+              "number": "18",
+              "position": "Libero",
+              "id": "ROM-ROB-83",
+              "fipavId": "1600570"
+            },
+            {
+              "name": "MARCHISIO Andrea",
+              "number": "44",
+              "position": "Libero",
+              "id": "MAR-AND-90",
+              "fipavId": "1898294"
+            },
+            {
+              "name": "CATTANEO Claudio",
+              "number": "77",
+              "position": "Schiacciatore",
+              "id": "CAT-CLA-97",
+              "fipavId": "2646727"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serie A3 Bianco",
+      "teams": [
+        {
+          "name": "Belluno Volley",
+          "link": "/team/6417",
+          "id": "6417",
+          "players": [
+            {
+              "name": "REYES LEON Hector Alexey",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "REY-HEC-00",
+              "fipavId": "2838211"
+            },
+            {
+              "name": "STUFANO Alessandro",
+              "number": "3",
+              "position": "Centrale",
+              "id": "STU-ALE-02",
+              "fipavId": "3457529"
+            },
+            {
+              "name": "SCHIRO Andrea",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "SCH-AND-01",
+              "fipavId": "2759066"
+            },
+            {
+              "name": "FRACCARO Elia",
+              "number": "5",
+              "position": "Libero",
+              "id": "FRA-ELI-05"
+            },
+            {
+              "name": "BUCKO Bartosz",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "BUC-BAR-95",
+              "fipavId": "3291351"
+            },
+            {
+              "name": "MACCABRUNI Filippo",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "MAC-FIL-99",
+              "fipavId": "2684638"
+            },
+            {
+              "name": "GUOLLA Stefano Antonio",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "GUO-STE-02",
+              "fipavId": "2756813"
+            },
+            {
+              "name": "BISI Fabio",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "BIS-FAB-94",
+              "fipavId": "2215523"
+            },
+            {
+              "name": "MARTINEZ Gonzalo",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "MAR-GON-02",
+              "fipavId": "2879683"
+            },
+            {
+              "name": "ORTO Simone",
+              "number": "11",
+              "position": "Libero",
+              "id": "ORT-SIM-04"
+            },
+            {
+              "name": "MOZZATO Matteo",
+              "number": "12",
+              "position": "Centrale",
+              "id": "MOZ-MAT-02",
+              "fipavId": "3100035"
+            },
+            {
+              "name": "DE COL Andrea",
+              "number": "14",
+              "position": "Centrale",
+              "id": "DEC-AND-03"
+            },
+            {
+              "name": "ANTONACI Piergiorgio",
+              "number": "15",
+              "position": "Centrale",
+              "id": "ANT-PIE-95",
+              "fipavId": "2510396"
+            },
+            {
+              "name": "MARTINEZ Ignacio",
+              "number": "18",
+              "position": "Palleggiatore",
+              "id": "MAR-IGN-98",
+              "fipavId": "2631333"
+            }
+          ]
+        },
+        {
+          "name": "CUS Cagliari",
+          "link": "/team/6442",
+          "id": "6442",
+          "players": [
+            {
+              "name": "ENNA Alessandro",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "ENN-ALE-99"
+            },
+            {
+              "name": "AMMENDOLA Daniele",
+              "number": "3",
+              "position": "Libero",
+              "id": "AMM-DAN-90"
+            },
+            {
+              "name": "CALARCO Simone",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "CAL-SIM-95",
+              "fipavId": "2350862"
+            },
+            {
+              "name": "VITALI Luca",
+              "number": "6",
+              "position": "Libero",
+              "id": "VIT-LUC-96"
+            },
+            {
+              "name": "AMBROSE Ionut",
+              "number": "7",
+              "position": "Centrale",
+              "id": "AMB-ION-04",
+              "fipavId": "3423191"
+            },
+            {
+              "name": "MARINELLI Michele",
+              "number": "8",
+              "position": "Schiacciatore",
+              "id": "MAR-MIC-92",
+              "fipavId": "2229534"
+            },
+            {
+              "name": "KINDGARD Martin Alberto",
+              "number": "9",
+              "position": "Palleggiatore",
+              "id": "KIN-MAR-86",
+              "fipavId": "2248015"
+            },
+            {
+              "name": "MUCCIONE Riccardo",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "MUC-RIC-93"
+            },
+            {
+              "name": "SANNA Giuseppe",
+              "number": "11",
+              "position": "Centrale",
+              "id": "SAN-GIU-07"
+            },
+            {
+              "name": "SARTIRANI Marco",
+              "number": "12",
+              "position": "Centrale",
+              "id": "SAR-MAR-86"
+            },
+            {
+              "name": "BUSCH Slawomir",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "BUS-SLA-98",
+              "fipavId": "3665227"
+            },
+            {
+              "name": "MISELLI Matteo",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "MIS-MAT-00"
+            },
+            {
+              "name": "DURANTE Andrea",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "DUR-AND-91"
+            },
+            {
+              "name": "MENICALI Michael",
+              "number": "18",
+              "position": "Centrale",
+              "id": "MEN-MIC-90",
+              "fipavId": "2469997"
+            }
+          ]
+        },
+        {
+          "name": "Gabbiano Mantova",
+          "link": "/team/6444",
+          "id": "6444",
+          "players": [
+            {
+              "name": "MISELLI Andrea",
+              "number": "1",
+              "position": "Centrale",
+              "id": "MIS-AND-94",
+              "fipavId": "2328971"
+            },
+            {
+              "name": "CATELLANI Luca",
+              "number": "2",
+              "position": "Libero",
+              "id": "CAT-LUC-91",
+              "fipavId": "1938616"
+            },
+            {
+              "name": "PAROLARI Raul",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "PAR-RAU-03",
+              "fipavId": "3253013"
+            },
+            {
+              "name": "NOVELLO Marco",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "NOV-MAR-02",
+              "fipavId": "3023098"
+            },
+            {
+              "name": "YORDANOV Zlatan",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "YOR-ZLA",
+              "fipavId": "3698320"
+            },
+            {
+              "name": "SCALTRITI Riccardo",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "SCA-RIC-94",
+              "fipavId": "2390842"
+            },
+            {
+              "name": "TAULETTA Luca",
+              "number": "8",
+              "position": "Centrale",
+              "id": "TAU-LUC-03",
+              "fipavId": "2884281"
+            },
+            {
+              "name": "MARTINELLI Luca",
+              "number": "9",
+              "position": "Palleggiatore",
+              "id": "MART-LUC-98"
+            },
+            {
+              "name": "FERRARI Jacopo",
+              "number": "10",
+              "position": "Centrale",
+              "id": "FER-JAC-98",
+              "fipavId": "2679524"
+            },
+            {
+              "name": "DEPALMA Niccolò Antonio",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "DEP-NIC-02",
+              "fipavId": "2700486"
+            },
+            {
+              "name": "SOMMAVILLA Riccardo",
+              "number": "13",
+              "position": "Libero",
+              "id": "SOM-RIC-97",
+              "fipavId": "2363250"
+            },
+            {
+              "name": "ZANINI Matteo",
+              "number": "15",
+              "position": "Centrale",
+              "id": "ZAN-MAT-94",
+              "fipavId": "2669549"
+            },
+            {
+              "name": "GOLA Edoardo",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "GOL-EDO-99"
+            },
+            {
+              "name": "MASSAFELI IASI PEDROSO Murilo",
+              "number": "17",
+              "position": "ND",
+              "id": "MAS-MUR-03"
+            }
+          ]
+        },
+        {
+          "name": "Gamma Chimica Brugherio",
+          "link": "/team/6419",
+          "id": "6419",
+          "players": [
+            {
+              "name": "MESCHIARI Matteo",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "MES-MAT-02",
+              "fipavId": "3310963"
+            },
+            {
+              "name": "SELLERI Giacomo",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "SEL-GIA-05",
+              "fipavId": "3059835"
+            },
+            {
+              "name": "MARINI Andrea",
+              "number": "5",
+              "position": "Libero",
+              "id": "MAR-AND-05",
+              "fipavId": "2953243"
+            },
+            {
+              "name": "ICHINO Tommaso",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "ICH-TOM-04",
+              "fipavId": "3336103"
+            },
+            {
+              "name": "CHINELLO Alessandro",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "CHI-ALE-06"
+            },
+            {
+              "name": "PRESPOV Iliyan",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "PRE-ILI-98",
+              "fipavId": "3688845"
+            },
+            {
+              "name": "MANCINI Edoardo",
+              "number": "10",
+              "position": "Centrale",
+              "id": "MAN-EDO-05"
+            },
+            {
+              "name": "COMPAGNONI Mirco",
+              "number": "11",
+              "position": "Centrale",
+              "id": "COM-MIR-03",
+              "fipavId": "2985832"
+            },
+            {
+              "name": "CARPITA Daniele",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "CAR-DAN-05",
+              "fipavId": "3283477"
+            },
+            {
+              "name": "VIGANÒ Michele",
+              "number": "13",
+              "position": "Centrale",
+              "id": "VIG-MIC-05"
+            },
+            {
+              "name": "CONSONNI Luca",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "CON-LUC-03",
+              "fipavId": "2970975"
+            },
+            {
+              "name": "MELLANO Daniele",
+              "number": "18",
+              "position": "Centrale",
+              "id": "MEL-DAN-02",
+              "fipavId": "2935139"
+            },
+            {
+              "name": "PRADA Simone",
+              "number": "20",
+              "position": "Palleggiatore",
+              "id": "PRA-SIM-06"
+            }
+          ]
+        },
+        {
+          "name": "Geetit Bologna",
+          "link": "/team/6420",
+          "id": "6420",
+          "players": [
+            {
+              "name": "APRILE Samuele",
+              "number": "1",
+              "position": "Centrale",
+              "id": "APR-SAM-97",
+              "fipavId": "3134951"
+            },
+            {
+              "name": "GIAMPIETRI Lorenzo",
+              "number": "2",
+              "position": "Centrale",
+              "id": "GIA-LOR-98",
+              "fipavId": "2737325"
+            },
+            {
+              "name": "SERENARI Michele",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "SER-MIC-04",
+              "fipavId": "3115503"
+            },
+            {
+              "name": "OMAGGI Alessio",
+              "number": "4",
+              "position": "Centrale",
+              "id": "OMA-ALE-01",
+              "fipavId": "3052036"
+            },
+            {
+              "name": "SITTI Alessio",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "SIT-ALE-96",
+              "fipavId": "2561442"
+            },
+            {
+              "name": "DONATI Davide",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "DON-DAV-00",
+              "fipavId": "2875616"
+            },
+            {
+              "name": "BACIOCCO Leonardo",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "BAC-LEO-00",
+              "fipavId": "2479654"
+            },
+            {
+              "name": "SACRIPANTI Mauro",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "SAC-MAU-98",
+              "fipavId": "2467561"
+            },
+            {
+              "name": "RONCHI Fabio",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "RON-FAB-04"
+            },
+            {
+              "name": "BRUNETTI Davide",
+              "number": "11",
+              "position": "Libero",
+              "id": "BRU-DAV-95",
+              "fipavId": "2036226"
+            },
+            {
+              "name": "MALETTI Marco",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "MAL-MAR"
+            },
+            {
+              "name": "MINELLI Francesco",
+              "number": "16",
+              "position": "Palleggiatore",
+              "id": "MIN-FRA-02",
+              "fipavId": "3104189"
+            },
+            {
+              "name": "LISTANSKIS Valdas",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "LIS-VAL-97"
+            }
+          ]
+        },
+        {
+          "name": "Monge Gerbaudo Savigliano",
+          "link": "/team/6425",
+          "id": "6425",
+          "players": [
+            {
+              "name": "QUARANTA Ambrogio",
+              "number": "3",
+              "position": "Centrale",
+              "id": "QUA-AMB-03"
+            },
+            {
+              "name": "CALCAGNO Damiano",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "CAL-DAM-96",
+              "fipavId": "2317301"
+            },
+            {
+              "name": "GALLO Daniele",
+              "number": "6",
+              "position": "Libero",
+              "id": "GAL-DAN-93",
+              "fipavId": "2077363"
+            },
+            {
+              "name": "CARLEVARIS Andrea",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "CAR-AND-93",
+              "fipavId": "2192400"
+            },
+            {
+              "name": "RAINERO Lorenzo",
+              "number": "8",
+              "position": "Centrale",
+              "id": "RAI-LOR-02",
+              "fipavId": "3009220"
+            },
+            {
+              "name": "GALAVERNA Andrea",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "GAL-AND-94",
+              "fipavId": "2340983"
+            },
+            {
+              "name": "RABBIA Paolo",
+              "number": "10",
+              "position": "Libero",
+              "id": "RAB-PAO-97",
+              "fipavId": "2317303"
+            },
+            {
+              "name": "ROSSATO Luca",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "ROS-LUC-01",
+              "fipavId": "3190095"
+            },
+            {
+              "name": "BRUGIAFREDDO Simone",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "BRU-SIM-02",
+              "fipavId": "3014025"
+            },
+            {
+              "name": "TURKAJ Kristian",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "TUR-KRI-01"
+            },
+            {
+              "name": "DUTTO Francesco",
+              "number": "17",
+              "position": "Centrale",
+              "id": "DUT-FRA-91",
+              "fipavId": "2251626"
+            },
+            {
+              "name": "PISTOLESI Matteo",
+              "number": "18",
+              "position": "Palleggiatore",
+              "id": "PIS-MAT-95",
+              "fipavId": "2372450"
+            },
+            {
+              "name": "VAN DE KAMP Auke",
+              "number": "55",
+              "position": "Schiacciatore",
+              "id": "VAN-AUK-95"
+            }
+          ]
+        },
+        {
+          "name": "Moyashi Garlasco",
+          "link": "/team/6426",
+          "id": "6426",
+          "players": [
+            {
+              "name": "PESLAC Milan",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "PES-MIL-98",
+              "fipavId": "2429305"
+            },
+            {
+              "name": "TOMASSINI Lorenzo",
+              "number": "3",
+              "position": "Centrale",
+              "id": "TOM-LOR-04"
+            },
+            {
+              "name": "CAVALCANTI Gustavo",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "CAV-GUS-01"
+            },
+            {
+              "name": "PEDRONI Matteo",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "PED-MAT-00",
+              "fipavId": "2527819"
+            },
+            {
+              "name": "CHADTCHYN Alexander",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "CHA-ALE-98",
+              "fipavId": "2503838"
+            },
+            {
+              "name": "MARTINEZ Javier",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "MAR-JAV-95",
+              "fipavId": "3630446"
+            },
+            {
+              "name": "BIASOTTO Manuel",
+              "number": "8",
+              "position": "Centrale",
+              "id": "BIA-MAN-01",
+              "fipavId": "3101502"
+            },
+            {
+              "name": "VATTOVAZ Luis",
+              "number": "9",
+              "position": "Centrale",
+              "id": "VAT-LUI-99",
+              "fipavId": "2959869"
+            },
+            {
+              "name": "CALITRI Gabriele",
+              "number": "10",
+              "position": "Libero",
+              "id": "CAL-GAB-96",
+              "fipavId": "2462503"
+            },
+            {
+              "name": "COLELLA Nicolò",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "COL-NIC-96"
+            },
+            {
+              "name": "ACCORSI Matteo",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "ACC-MAT-03",
+              "fipavId": "3039323"
+            },
+            {
+              "name": "ORLANDO BOSCARDINI Andrea",
+              "number": "14",
+              "position": "Centrale",
+              "id": "ORL-AND-01",
+              "fipavId": "3226753"
+            },
+            {
+              "name": "PULITI Leonardo",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "PUL-LEO-91",
+              "fipavId": "2441956"
+            }
+          ]
+        },
+        {
+          "name": "Negrini CTE Acqui Terme",
+          "link": "/team/6446",
+          "id": "6446",
+          "players": [
+            {
+              "name": "RUSSO Daniele",
+              "number": "1",
+              "position": "Libero",
+              "id": "RUS-DAN-02"
+            },
+            {
+              "name": "MARTINA Luca",
+              "number": "2",
+              "position": "Libero",
+              "id": "MAR-LUC-98",
+              "fipavId": "2669628"
+            },
+            {
+              "name": "PERASSOLO Emilio",
+              "number": "3",
+              "position": "Centrale",
+              "id": "PER-EMI-97"
+            },
+            {
+              "name": "BARATTI Mirko",
+              "number": "4",
+              "position": "Palleggiatore",
+              "id": "BAR-MIR-97",
+              "fipavId": "2300892"
+            },
+            {
+              "name": "CORROZZATTO Luca",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "COR-LUC-86"
+            },
+            {
+              "name": "STAMEGNA Sebastiano",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "STA-SEB-01",
+              "fipavId": "2755089"
+            },
+            {
+              "name": "GRAZIANI Alessandro",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "GRA-ALE-91",
+              "fipavId": "1917192"
+            },
+            {
+              "name": "MORCHIO Luca",
+              "number": "8",
+              "position": "Centrale",
+              "id": "MOR-LUC-94",
+              "fipavId": "2162819"
+            },
+            {
+              "name": "MARTINO Matteo",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "MAR-MAT-87",
+              "fipavId": "1811841"
+            },
+            {
+              "name": "BETTUCCHI Andrea",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "BET-AND-94"
+            },
+            {
+              "name": "GARRA Filippo",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "GAR-FIL-05"
+            },
+            {
+              "name": "ESPOSITO Davide",
+              "number": "14",
+              "position": "Centrale",
+              "id": "ESP-DAV-95",
+              "fipavId": "2493305"
+            },
+            {
+              "name": "CESTER Davide",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "CES-DAV-97",
+              "fipavId": "2326258"
+            },
+            {
+              "name": "PASSO Lorenzo",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "PAS-LOR-04"
+            },
+            {
+              "name": "D'ONOFRIO Lorenzo",
+              "number": "17",
+              "position": "Palleggiatore",
+              "id": "DON-LOR-05"
+            }
+          ]
+        },
+        {
+          "name": "Pallavolo Motta",
+          "link": "/team/6437",
+          "id": "6437",
+          "players": [
+            {
+              "name": "SANTI Sebastiano",
+              "number": "1",
+              "position": "Libero",
+              "id": "SAN-SEB-98",
+              "fipavId": "2620368"
+            },
+            {
+              "name": "SAIBENE Alberto",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "SAI-ALB-98",
+              "fipavId": "2601112"
+            },
+            {
+              "name": "NARDO Alberto",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "NAR-ALB-03",
+              "fipavId": "2838970"
+            },
+            {
+              "name": "MAZZOTTI Matteo",
+              "number": "4",
+              "position": "Opposto",
+              "id": "MAZ-MAT-98"
+            },
+            {
+              "name": "CATONE Mattia",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "CAT-MAT-01",
+              "fipavId": "3052033"
+            },
+            {
+              "name": "D'ANNUNZIO Davide",
+              "number": "7",
+              "position": "Palleggiatore",
+              "id": "DAN-DAV-04"
+            },
+            {
+              "name": "LAZZARO Samuele",
+              "number": "8",
+              "position": "Libero",
+              "id": "LAZ-SAM-01"
+            },
+            {
+              "name": "BORTOLOZZO Matteo",
+              "number": "9",
+              "position": "Centrale",
+              "id": "BOR-MAT-89",
+              "fipavId": "2000220"
+            },
+            {
+              "name": "BULFON Andrea",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "BUL-AND-96",
+              "fipavId": "2606315"
+            },
+            {
+              "name": "MIAN Riccardo",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "MIA-RIC-98",
+              "fipavId": "2531212"
+            },
+            {
+              "name": "LUISETTO Michele",
+              "number": "12",
+              "position": "Centrale",
+              "id": "LUI-MIC-96",
+              "fipavId": "2667949"
+            },
+            {
+              "name": "ARIENTI Alessandro",
+              "number": "13",
+              "position": "Centrale",
+              "id": "ARI-ALE-93",
+              "fipavId": "2509289"
+            },
+            {
+              "name": "MAZZON Riccardo",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "MAZ-RIC-96",
+              "fipavId": "2274419"
+            }
+          ]
+        },
+        {
+          "name": "Sarlux Sarroch",
+          "link": "/team/6443",
+          "id": "6443",
+          "players": [
+            {
+              "name": "FABRONI Marco",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "FAB-MAR-81",
+              "fipavId": "1398799"
+            },
+            {
+              "name": "CURRIDORI Fabio",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "CUR-FAB-98"
+            },
+            {
+              "name": "NTOTILA Floride",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "NTO-FLO-97",
+              "fipavId": "2525331"
+            },
+            {
+              "name": "LECCIS Andrea",
+              "number": "4",
+              "position": "Centrale",
+              "id": "LEC-AND-01"
+            },
+            {
+              "name": "AGOSTINI Filippo",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "AGO-FIL-94",
+              "fipavId": "2234488"
+            },
+            {
+              "name": "CIUPA Lukasz Gregorz",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "CIU-LUK-90"
+            },
+            {
+              "name": "MOCCI Simone",
+              "number": "8",
+              "position": "Libero",
+              "id": "MOC-SIM-99"
+            },
+            {
+              "name": "SIDERI Francesco",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "SID-FRA-94",
+              "fipavId": "2330450"
+            },
+            {
+              "name": "CRISTIANO Gabriele",
+              "number": "10",
+              "position": "Centrale",
+              "id": "CRI-GAB-73"
+            },
+            {
+              "name": "BEGHELLI Manuel",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "BEG-MAN-99",
+              "fipavId": "2838586"
+            },
+            {
+              "name": "GIAFFREDA Francesco",
+              "number": "12",
+              "position": "Libero",
+              "id": "GIA-FRA-00",
+              "fipavId": "2627456"
+            },
+            {
+              "name": "ROMOLI Riccardo",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "ROM-RIC-92"
+            },
+            {
+              "name": "PISU Gabriele",
+              "number": "17",
+              "position": "Centrale",
+              "id": "PIS-GAB-91"
+            },
+            {
+              "name": "FORTES Francesco",
+              "number": "18",
+              "position": "Centrale",
+              "id": "FOR-FRA-99",
+              "fipavId": "2957808"
+            }
+          ]
+        },
+        {
+          "name": "Stadium Mirandola",
+          "link": "/team/6430",
+          "id": "6430",
+          "players": [
+            {
+              "name": "NASARI Andrea",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "NAS-AND-96",
+              "fipavId": "2222763"
+            },
+            {
+              "name": "CAPUA Luca",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "CAP-LUC-00",
+              "fipavId": "2489350"
+            },
+            {
+              "name": "SCITA Elia",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "SCI-ELI-02",
+              "fipavId": "3109567"
+            },
+            {
+              "name": "GOZZI Alessandro",
+              "number": "7",
+              "position": "Libero",
+              "id": "GOZ-ALE-05"
+            },
+            {
+              "name": "CANOSSA Matteo",
+              "number": "8",
+              "position": "Centrale",
+              "id": "CAN-MAT-98",
+              "fipavId": "2761864"
+            },
+            {
+              "name": "BEVILACQUA Alessandro",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "BEV-ALE-94",
+              "fipavId": "2477416"
+            },
+            {
+              "name": "RUSTICHELLI Matteo",
+              "number": "10",
+              "position": "Libero",
+              "id": "RUS-MAT-99",
+              "fipavId": "2488183"
+            },
+            {
+              "name": "SCHINCAGLIA Giovanni",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "SCH-GIO-00"
+            },
+            {
+              "name": "ALBERGATI Daniele",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "ALB-DAN-93",
+              "fipavId": "2338437"
+            },
+            {
+              "name": "BOMBARDI Federico",
+              "number": "13",
+              "position": "Centrale",
+              "id": "BOM-FED-99"
+            },
+            {
+              "name": "RUSTICHELLI Riccardo",
+              "number": "15",
+              "position": "Centrale",
+              "id": "RUS-RIC-96",
+              "fipavId": "2265651"
+            },
+            {
+              "name": "QUARTARONE Davide",
+              "number": "18",
+              "position": "Palleggiatore",
+              "id": "QUA-DAV-86",
+              "fipavId": "1815712"
+            },
+            {
+              "name": "SCAGLIONI Giacomo",
+              "number": "21",
+              "position": "Centrale",
+              "id": "SCA-GIA-02",
+              "fipavId": "3522683"
+            },
+            {
+              "name": "ROSSATTI Federico",
+              "number": "22",
+              "position": "Schiacciatore",
+              "id": "ROS-FED-94",
+              "fipavId": "2189301"
+            }
+          ]
+        },
+        {
+          "name": "Volley Team Club San Donà di Piave",
+          "link": "/team/6433",
+          "id": "6433",
+          "players": [
+            {
+              "name": "TULONE Calogero",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "TUL-CAL-96",
+              "fipavId": "2553349"
+            },
+            {
+              "name": "PARISI Simone",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "PAR-SIM-04"
+            },
+            {
+              "name": "BASSANELLO Nicolò",
+              "number": "3",
+              "position": "Libero",
+              "id": "BAS-NIC-96",
+              "fipavId": "2455244"
+            },
+            {
+              "name": "GIANNOTTI Stefano",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "GIA-STE-89",
+              "fipavId": "1838913"
+            },
+            {
+              "name": "FAVARO Gioele",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "FAV-GIO-03",
+              "fipavId": "2600551"
+            },
+            {
+              "name": "GUASTAMACCHIA Francesco",
+              "number": "8",
+              "position": "Centrale",
+              "id": "GUA-FRA-03",
+              "fipavId": "3373645"
+            },
+            {
+              "name": "IORNO Giuseppe",
+              "number": "9",
+              "position": "Centrale",
+              "id": "IOR-GIU-93"
+            },
+            {
+              "name": "PALUDET Federico",
+              "number": "10",
+              "position": "Libero",
+              "id": "PAL-FED-03"
+            },
+            {
+              "name": "TREVISIOL Fabio",
+              "number": "11",
+              "position": "Centrale",
+              "id": "TRE-FAB-98",
+              "fipavId": "3274660"
+            },
+            {
+              "name": "LAZZARON Francesco",
+              "number": "13",
+              "position": "Palleggiatore",
+              "id": "LAZ-FRA-04"
+            },
+            {
+              "name": "TUIS Francesco",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "TUI-FRA-04",
+              "fipavId": "3257685"
+            },
+            {
+              "name": "CUNIAL Edoardo",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "CUN-EDO-04"
+            },
+            {
+              "name": "UMEK David",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "UME-DAV-98",
+              "fipavId": "2723496"
+            }
+          ]
+        },
+        {
+          "name": "Wimore Salsomaggiore Terme",
+          "link": "/team/6434",
+          "id": "6434",
+          "players": [
+            {
+              "name": "ALBERGHINI Riccardo",
+              "number": "",
+              "position": "Centrale",
+              "id": "ALB-RIC-04"
+            },
+            {
+              "name": "BELTRAMI Matteo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "BEL-MAT-97",
+              "fipavId": "2735855"
+            },
+            {
+              "name": "BOSCHI Federico",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "BOS-FED",
+              "fipavId": "1851093"
+            },
+            {
+              "name": "BUCCIARELLI Nicholas",
+              "number": "",
+              "position": "Centrale",
+              "id": "BUC-NIC",
+              "fipavId": "3559881"
+            },
+            {
+              "name": "BUSSOLARI Manuel",
+              "number": "",
+              "position": "Centrale",
+              "id": "BUS-MAN-99",
+              "fipavId": "2701830"
+            },
+            {
+              "name": "CANTAGALLI Marco",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CAN-MAR-02"
+            },
+            {
+              "name": "CONFORTI Leonardo",
+              "number": "",
+              "position": "Centrale",
+              "id": "CON-LEO-07"
+            },
+            {
+              "name": "FERRAGUTI Fabrizio",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "FER-FAB-95"
+            },
+            {
+              "name": "LEONI Giacomo",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "LEO-GIA-95",
+              "fipavId": "2346680"
+            },
+            {
+              "name": "MONICA Filippo",
+              "number": "",
+              "position": "Libero",
+              "id": "MON-FIL-07"
+            },
+            {
+              "name": "MURONI Luca",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "MUR-LUC-99"
+            },
+            {
+              "name": "RICCÒ Riccardo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "RIC-RIC-05"
+            },
+            {
+              "name": "VAN SOLKEMA Rik",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "VAN-RIK-99"
+            },
+            {
+              "name": "ZECCA Alessandro",
+              "number": "9",
+              "position": "Libero",
+              "id": "ZEC-ALE-04",
+              "fipavId": "3324912"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serie A3 Blu",
+      "teams": [
+        {
+          "name": "Aurispa DelCar Lecce",
+          "link": "/team/6415",
+          "id": "6415",
+          "players": [
+            {
+              "name": "MAZZONE Tiziano",
+              "number": "1",
+              "position": "Schiacciatore",
+              "id": "MAZ-TIZ-95",
+              "fipavId": "2182081"
+            },
+            {
+              "name": "MARIANO Pietronorio",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "PIE-MAR-99",
+              "fipavId": "2874384"
+            },
+            {
+              "name": "FERRINI Alessio",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "FER-ALE-95",
+              "fipavId": "2288037"
+            },
+            {
+              "name": "CAPPIO Paolo",
+              "number": "4",
+              "position": "Libero",
+              "id": "CAP-PAO-99",
+              "fipavId": "2566568"
+            },
+            {
+              "name": "RUSSO Aidan Kit",
+              "number": "5",
+              "position": "Libero",
+              "id": "RUS-AID"
+            },
+            {
+              "name": "SCAFFIDI Giovanni",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "SCA-SIM-00",
+              "fipavId": "2907386"
+            },
+            {
+              "name": "CIPOLLONI SAVE Alessandro",
+              "number": "8",
+              "position": "Palleggiatore",
+              "id": "CIP-ALE",
+              "fipavId": "3242101"
+            },
+            {
+              "name": "ARGUELLES SANCHEZ Edwin",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "ARG-DAV-03",
+              "fipavId": "3641517"
+            },
+            {
+              "name": "MONTEIRO Josè",
+              "number": "10",
+              "position": "Palleggiatore",
+              "id": "MON-JOS-91"
+            },
+            {
+              "name": "LANCIANI Filippo",
+              "number": "11",
+              "position": "Centrale",
+              "id": "LAN-FIL-00",
+              "fipavId": "2732784"
+            },
+            {
+              "name": "SCHIATTINO Francesco",
+              "number": "13",
+              "position": "Centrale",
+              "id": "SCH-FRA-02"
+            },
+            {
+              "name": "MATANI Massimiliano",
+              "number": "17",
+              "position": "Centrale",
+              "id": "MAT-MAS-02",
+              "fipavId": "3105754"
+            },
+            {
+              "name": "DESERIO Michele",
+              "number": "18",
+              "position": "Centrale",
+              "id": "DES-MIC-96",
+              "fipavId": "2770269"
+            }
+          ]
+        },
+        {
+          "name": "Avimecc Modica",
+          "link": "/team/6416",
+          "id": "6416",
+          "players": [
+            {
+              "name": "BUZZI Daniele",
+              "number": "",
+              "position": "Centrale",
+              "id": "BUZ-DAN-00",
+              "fipavId": "2770694"
+            },
+            {
+              "name": "CAPELLI Riccardo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CAP-RIC-00",
+              "fipavId": "2847039"
+            },
+            {
+              "name": "CASCIO Paolo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CAS-PAO-98",
+              "fipavId": "2442840"
+            },
+            {
+              "name": "CHILLEMI Stefano",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "CHI-STE-99",
+              "fipavId": "2484811"
+            },
+            {
+              "name": "DI FRANCO Marco",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "DIF-MAR-02",
+              "fipavId": "2956530"
+            },
+            {
+              "name": "GIUDICE Pierpaolo",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "GIU-PIE-01"
+            },
+            {
+              "name": "LOMBARDO Simone",
+              "number": "",
+              "position": "Libero",
+              "id": "LOM-SIM-95"
+            },
+            {
+              "name": "NASTASI Vincenzo",
+              "number": "",
+              "position": "Libero",
+              "id": "NAS-VIN-95",
+              "fipavId": "2318870"
+            },
+            {
+              "name": "PUTINI Pedro Luiz",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "PUT-PED-90",
+              "fipavId": "3367713"
+            },
+            {
+              "name": "RASO Andrea",
+              "number": "",
+              "position": "Centrale",
+              "id": "RAS-AND-96",
+              "fipavId": "2654408"
+            },
+            {
+              "name": "SPAGNOL Marco",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "SPA-MAR-00",
+              "fipavId": "2598428"
+            },
+            {
+              "name": "TIDONA Carmelo",
+              "number": "",
+              "position": "Centrale",
+              "id": "TID-CAR-03",
+              "fipavId": "3241902"
+            },
+            {
+              "name": "TURLÀ Piero",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "TUR-PIE-01",
+              "fipavId": "2484820"
+            }
+          ]
+        },
+        {
+          "name": "Banca Macerata",
+          "link": "/team/6424",
+          "id": "6424",
+          "players": [
+            {
+              "name": "MARTUSCIELLO Riccardo",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "MAR-RIC-05"
+            },
+            {
+              "name": "MARSILI Sebastiano",
+              "number": "3",
+              "position": "Palleggiatore",
+              "id": "MAR-SEB-96",
+              "fipavId": "2443051"
+            },
+            {
+              "name": "ORAZI Michele",
+              "number": "4",
+              "position": "Centrale",
+              "id": "ORA-MIC-98",
+              "fipavId": "2460982"
+            },
+            {
+              "name": "PAHOR Mitja",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "PAH-MIT-00",
+              "fipavId": "2616879"
+            },
+            {
+              "name": "OWUSU Francis",
+              "number": "6",
+              "position": "Centrale",
+              "id": "OWU-FRA"
+            },
+            {
+              "name": "FALL Bara",
+              "number": "7",
+              "position": "Centrale",
+              "id": "FAL-BAR-97",
+              "fipavId": "3100524"
+            },
+            {
+              "name": "PENNA Gaetano",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "PEN-GAE-04",
+              "fipavId": "3258926"
+            },
+            {
+              "name": "CASARO Nicolò",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "CAS-NIC-94",
+              "fipavId": "2419796"
+            },
+            {
+              "name": "SANFILIPPO Gabriele",
+              "number": "11",
+              "position": "Centrale",
+              "id": "SAN-GAB-00",
+              "fipavId": "2836410"
+            },
+            {
+              "name": "SCROLLAVEZZA Luca",
+              "number": "12",
+              "position": "Palleggiatore",
+              "id": "SCR-LUC-97",
+              "fipavId": "2766303"
+            },
+            {
+              "name": "RAVELLINO Jacopo",
+              "number": "15",
+              "position": "Libero",
+              "id": "RAV-JAC-03",
+              "fipavId": "2747008"
+            },
+            {
+              "name": "D'AMATO Davide",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "DAM-DAV-02",
+              "fipavId": "2690324"
+            },
+            {
+              "name": "GABBANELLI Simone",
+              "number": "17",
+              "position": "Libero",
+              "id": "GAB-SIM-91",
+              "fipavId": "1904285"
+            },
+            {
+              "name": "ZORNETTA Luciano",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "ZOR-LUC-93",
+              "fipavId": "3670159"
+            },
+            {
+              "name": "LAZZARETTO Enrico",
+              "number": "23",
+              "position": "Schiacciatore",
+              "id": "LAZ-ENR-95",
+              "fipavId": "2551551"
+            }
+          ]
+        },
+        {
+          "name": "Erm Group San Giustino",
+          "link": "/team/6418",
+          "id": "6418",
+          "players": [
+            {
+              "name": "TROIANI Tommaso",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "TRO-TOM-95",
+              "fipavId": "2205706"
+            },
+            {
+              "name": "MARRA Davide",
+              "number": "3",
+              "position": "Libero",
+              "id": "MAR-DAV-84",
+              "fipavId": "1625666"
+            },
+            {
+              "name": "MARZOLLA Simone",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "MAR-SIM-99",
+              "fipavId": "2909521"
+            },
+            {
+              "name": "COZZOLINO Salvatore",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "COZ-SAL-03",
+              "fipavId": "3179493"
+            },
+            {
+              "name": "RICCI Leonardo",
+              "number": "7",
+              "position": "Centrale",
+              "id": "RIC-LEO-04"
+            },
+            {
+              "name": "CIOFFI Gianmarco",
+              "number": "8",
+              "position": "Libero",
+              "id": "CIO-GIA-00",
+              "fipavId": "2731324"
+            },
+            {
+              "name": "BRAGATTO Marco",
+              "number": "9",
+              "position": "Centrale",
+              "id": "BRA-MAR-97",
+              "fipavId": "2688790"
+            },
+            {
+              "name": "SKUODIS Ridas",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "SKU-RID-95",
+              "fipavId": "2767232"
+            },
+            {
+              "name": "BIFFI Jacopo",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "BIF-JAC-00",
+              "fipavId": "2535606"
+            },
+            {
+              "name": "STOPPELLI Davide",
+              "number": "12",
+              "position": "Centrale",
+              "id": "STO-DAV-92",
+              "fipavId": "2234481"
+            },
+            {
+              "name": "WAWRZYNCZYK Stanislaw Zbigniew",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "WAW-STA-90"
+            },
+            {
+              "name": "CAPPELLETTI Niccolò",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "CAP-NIC-96",
+              "fipavId": "2434834"
+            },
+            {
+              "name": "QUARTA Augusto",
+              "number": "17",
+              "position": "Centrale",
+              "id": "QUA-AUG-93",
+              "fipavId": "2563843"
+            },
+            {
+              "name": "PANIZZI Lorenzo",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "PAN-LEO-06"
+            }
+          ]
+        },
+        {
+          "name": "Just British Bari",
+          "link": "/team/6421",
+          "id": "6421",
+          "players": [
+            {
+              "name": "PASQUALI Lorenzo",
+              "number": "2",
+              "position": "Centrale",
+              "id": "PAS-LOR-00",
+              "fipavId": "3087877"
+            },
+            {
+              "name": "CENGIA Riccardo",
+              "number": "4",
+              "position": "Centrale",
+              "id": "CEN-RIC-01"
+            },
+            {
+              "name": "CATINELLI Dario",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "CAT-DAR-02"
+            },
+            {
+              "name": "SPORTELLI Mario",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "SPO-MAR-00",
+              "fipavId": "3051759"
+            },
+            {
+              "name": "LONGO Giuseppe",
+              "number": "8",
+              "position": "Palleggiatore",
+              "id": "LON-GIU-98",
+              "fipavId": "2426489"
+            },
+            {
+              "name": "BRUNO Manuel",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "BRU-MAN-94",
+              "fipavId": "2180014"
+            },
+            {
+              "name": "PISONI Alessandro",
+              "number": "10",
+              "position": "Libero",
+              "id": "PIS-ALE-04"
+            },
+            {
+              "name": "PERSOGLIA Sandi",
+              "number": "11",
+              "position": "Centrale",
+              "id": "PER-SAN-95",
+              "fipavId": "2275109"
+            },
+            {
+              "name": "GALLIANI Alessandro",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "GAL-ALE-98",
+              "fipavId": "2423852"
+            },
+            {
+              "name": "WOJCIK Michal",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "WOJ-MIC-95",
+              "fipavId": "3524725"
+            },
+            {
+              "name": "PAOLETTI Matteo",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "PAO-MAT-82",
+              "fipavId": "1479800"
+            },
+            {
+              "name": "BARRETTA Francesco",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "BAR-FRA-05",
+              "fipavId": "3396192"
+            },
+            {
+              "name": "PIRAZZOLI Matteo",
+              "number": "19",
+              "position": "Libero",
+              "id": "PIR-MAT-00",
+              "fipavId": "2914189"
+            },
+            {
+              "name": "MOSSA Enrico",
+              "number": "28",
+              "position": "Schiacciatore",
+              "id": "MOS-ENR-05"
+            }
+          ]
+        },
+        {
+          "name": "Leo Shoes Casarano",
+          "link": "/team/6422",
+          "id": "6422",
+          "players": [
+            {
+              "name": "MOSCHESE Lorenzo",
+              "number": "1",
+              "position": "Centrale",
+              "id": "MOS-LOR-03",
+              "fipavId": "3106574"
+            },
+            {
+              "name": "MARTINELLI Riccardo",
+              "number": "2",
+              "position": "Palleggiatore",
+              "id": "MAR-RIC-02",
+              "fipavId": "3172963"
+            },
+            {
+              "name": "PELUSO Christian",
+              "number": "3",
+              "position": "Centrale",
+              "id": "PEL-CHR-94",
+              "fipavId": "2541665"
+            },
+            {
+              "name": "MIRAGLIA Federico",
+              "number": "4",
+              "position": "Centrale",
+              "id": "MIR-FED-05"
+            },
+            {
+              "name": "CIARDO Federico Tommaso",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "CIA-FED-03",
+              "fipavId": "2958453"
+            },
+            {
+              "name": "LUGLI Leonardo",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "LUG-LEO-98",
+              "fipavId": "2944906"
+            },
+            {
+              "name": "QUARTA Riccardo",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "QUA-RIC-01"
+            },
+            {
+              "name": "CARTA Leonardo",
+              "number": "8",
+              "position": "Libero",
+              "id": "CAR-LEO-03",
+              "fipavId": "2821344"
+            },
+            {
+              "name": "TOPUZLIEV Simeon",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "TOP-SIM-00"
+            },
+            {
+              "name": "LICITRA Samuele",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "LIC-SAM-03",
+              "fipavId": "3113415"
+            },
+            {
+              "name": "PEPE Stefano",
+              "number": "11",
+              "position": "Centrale",
+              "id": "PEP-STE-03",
+              "fipavId": "3264995"
+            },
+            {
+              "name": "TOMMASI Federico",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "TOM-FED-05"
+            },
+            {
+              "name": "BALDARI Simone",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "BAL-SIM-98",
+              "fipavId": "2724649"
+            },
+            {
+              "name": "DE MICHELI Francesco",
+              "number": "14",
+              "position": "Libero",
+              "id": "DEM-FRA-07"
+            }
+          ]
+        },
+        {
+          "name": "OmiFer Palmi",
+          "link": "/team/6427",
+          "id": "6427",
+          "players": [
+            {
+              "name": "COTTARELLI Francesco",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "COT-FRA-96",
+              "fipavId": "2412119"
+            },
+            {
+              "name": "GIULIANI Ludovico",
+              "number": "2",
+              "position": "Libero",
+              "id": "GIU-LUD-98",
+              "fipavId": "2555377"
+            },
+            {
+              "name": "IOVIENO Cristian",
+              "number": "3",
+              "position": "Schiacciatore",
+              "id": "IOV-CRI-02",
+              "fipavId": "2546952"
+            },
+            {
+              "name": "GITTO Carmelo",
+              "number": "4",
+              "position": "Centrale",
+              "id": "GIT-CAR-87",
+              "fipavId": "1800378"
+            },
+            {
+              "name": "DONATI Francesco",
+              "number": "5",
+              "position": "Libero",
+              "id": "DON-FRA-01",
+              "fipavId": "2638053"
+            },
+            {
+              "name": "AMATO Alberto",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "AMA-ALB-96",
+              "fipavId": "2724960"
+            },
+            {
+              "name": "STABRAWA Pawel",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "STA-PAW-96",
+              "fipavId": "3668427"
+            },
+            {
+              "name": "MACCARONE Graziano",
+              "number": "8",
+              "position": "Centrale",
+              "id": "MAC-GRA-96",
+              "fipavId": "2771572"
+            },
+            {
+              "name": "RUSSO Erminio",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "RUS-ERM-94",
+              "fipavId": "2453716"
+            },
+            {
+              "name": "CORRADO Francesco",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "COR-FRA-97",
+              "fipavId": "2629161"
+            },
+            {
+              "name": "RAU Giancarlo",
+              "number": "11",
+              "position": "Centrale",
+              "id": "RAU-GIA-88",
+              "fipavId": "2346168"
+            },
+            {
+              "name": "PELLEGRINO Davide",
+              "number": "14",
+              "position": "Palleggiatore",
+              "id": "PEL-DAV-94",
+              "fipavId": "2326832"
+            },
+            {
+              "name": "CARBONE Peppino",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "CAR-PEP-96",
+              "fipavId": "2413164"
+            }
+          ]
+        },
+        {
+          "name": "Plus Volleyball Sabaudia",
+          "link": "/team/6445",
+          "id": "6445",
+          "players": [
+            {
+              "name": "BISCI Gianluca",
+              "number": "1",
+              "position": "Libero",
+              "id": "BIS-GIA-83",
+              "fipavId": "1633955"
+            },
+            {
+              "name": "ANDRIOLA Francesco",
+              "number": "4",
+              "position": "Centrale",
+              "id": "AND-FRA-02",
+              "fipavId": "3115701"
+            },
+            {
+              "name": "DE PAOLA Antonio",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "DEP-ANT-88",
+              "fipavId": "1862949"
+            },
+            {
+              "name": "FERENCIAC Paul",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "FER-PAU-96",
+              "fipavId": "2489874"
+            },
+            {
+              "name": "MAZZA Federico",
+              "number": "8",
+              "position": "Centrale",
+              "id": "MAZ-FED-96",
+              "fipavId": "2506266"
+            },
+            {
+              "name": "CROLLA Simone",
+              "number": "10",
+              "position": "Schiacciatore",
+              "id": "CRO-SIM-03"
+            },
+            {
+              "name": "ONWUELO Samuel",
+              "number": "12",
+              "position": "Schiacciatore",
+              "id": "ONW-SAM-97",
+              "fipavId": "2846349"
+            },
+            {
+              "name": "DELLA ROSA Mattia",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "DEL-MAT-99",
+              "fipavId": "2815996"
+            },
+            {
+              "name": "RONDONI Andrea",
+              "number": "15",
+              "position": "Libero",
+              "id": "RON-AND-99",
+              "fipavId": "2786142"
+            },
+            {
+              "name": "SCHETTINO Stefano",
+              "number": "16",
+              "position": "Palleggiatore",
+              "id": "SCH-STE-93",
+              "fipavId": "2366820"
+            },
+            {
+              "name": "URBANOWICZ Jakub",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "URB-JAK-93"
+            },
+            {
+              "name": "DE VITO Armando",
+              "number": "18",
+              "position": "Centrale",
+              "id": "DEV-ARM-00",
+              "fipavId": "2654287"
+            },
+            {
+              "name": "CATINELLI GUGLIELMINETTI Mario",
+              "number": "45",
+              "position": "Palleggiatore",
+              "id": "CAT-MAR-00",
+              "fipavId": "2680209"
+            }
+          ]
+        },
+        {
+          "name": "QuantWare Napoli",
+          "link": "/team/6428",
+          "id": "6428",
+          "players": [
+            {
+              "name": "QUARANTELLI Adam",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "QUA-ADA-96",
+              "fipavId": "2342789"
+            },
+            {
+              "name": "SACCONE Giuseppe",
+              "number": "3",
+              "position": "Centrale",
+              "id": "SAC-GIU-86",
+              "fipavId": "1731289"
+            },
+            {
+              "name": "STARACE Simone",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "STA-SIM-99",
+              "fipavId": "3080420"
+            },
+            {
+              "name": "LEONE Michele",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "LEO-MIC-93",
+              "fipavId": "2342048"
+            },
+            {
+              "name": "MONDA Simone",
+              "number": "6",
+              "position": "Libero",
+              "id": "MON-SIM-99",
+              "fipavId": "2569562"
+            },
+            {
+              "name": "CALABRESE Vincenzo",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "CAL-VIN-91"
+            },
+            {
+              "name": "MALANGA Rocco",
+              "number": "8",
+              "position": "Centrale",
+              "id": "MAL-ROC-99",
+              "fipavId": "2752578"
+            },
+            {
+              "name": "CEFARIELLO Marco",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "CEF-MAR-98",
+              "fipavId": "2715486"
+            },
+            {
+              "name": "ARDITO Francesco",
+              "number": "10",
+              "position": "Libero",
+              "id": "ARD-FRA-87",
+              "fipavId": "1808747"
+            },
+            {
+              "name": "SULISTA Petr",
+              "number": "11",
+              "position": "Schiacciatore",
+              "id": "SUL-PET-93"
+            },
+            {
+              "name": "MARTINO Giuseppe",
+              "number": "13",
+              "position": "Centrale",
+              "id": "MAR-GIU-03",
+              "fipavId": "2627762"
+            },
+            {
+              "name": "MATANO Francesco",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "MAT-FRA-81",
+              "fipavId": "1567839"
+            },
+            {
+              "name": "MONTÒ Vincenzo",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "MON-VIN-90",
+              "fipavId": "2103718"
+            },
+            {
+              "name": "CANZANELLA Mario",
+              "number": "18",
+              "position": "Schiacciatore",
+              "id": "CAN-MAR-81",
+              "fipavId": "1436946"
+            }
+          ]
+        },
+        {
+          "name": "Rinascita Lagonegro",
+          "link": "/team/6436",
+          "id": "6436",
+          "players": [
+            {
+              "name": "CALETTI Leonardo",
+              "number": "1",
+              "position": "Libero",
+              "id": "CAL-LEO-00"
+            },
+            {
+              "name": "FORTUNATO Nicola",
+              "number": "2",
+              "position": "Libero",
+              "id": "FOR-NIC-95",
+              "fipavId": "2327819"
+            },
+            {
+              "name": "VASKELIS Edvinas",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "VAS-EDV-96",
+              "fipavId": "3694929"
+            },
+            {
+              "name": "BONGIORNO Roberto",
+              "number": "6",
+              "position": "Schiacciatore",
+              "id": "BON-ROB-96",
+              "fipavId": "2900856"
+            },
+            {
+              "name": "MISCIONE Mirko",
+              "number": "7",
+              "position": "Centrale",
+              "id": "MIS-MIR-88",
+              "fipavId": "2145331"
+            },
+            {
+              "name": "PIAZZA Lorenzo",
+              "number": "8",
+              "position": "Palleggiatore",
+              "id": "PIA-LOR-92",
+              "fipavId": "2145701"
+            },
+            {
+              "name": "MASTRANGELO Roberto",
+              "number": "9",
+              "position": "Palleggiatore",
+              "id": "MAS-ROB-98"
+            },
+            {
+              "name": "MOLINARI Michael",
+              "number": "10",
+              "position": "Centrale",
+              "id": "MOL-MIC-98",
+              "fipavId": "2467925"
+            },
+            {
+              "name": "FIORETTI Andrea",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "FIO-AND-02",
+              "fipavId": "3005738"
+            },
+            {
+              "name": "ARMENANTE Stefano",
+              "number": "15",
+              "position": "Schiacciatore",
+              "id": "ARM-STE-99",
+              "fipavId": "2854858"
+            },
+            {
+              "name": "NICOTRA Alberto Pio",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "NIC-ALB-02",
+              "fipavId": "3265280"
+            },
+            {
+              "name": "PIZZICHINI Matteo",
+              "number": "18",
+              "position": "Centrale",
+              "id": "PIZ-MAT-96",
+              "fipavId": "2451055"
+            },
+            {
+              "name": "DIETRE Samuel",
+              "number": "69",
+              "position": "Schiacciatore",
+              "id": "DIE-SAM-00",
+              "fipavId": "2982144"
+            }
+          ]
+        },
+        {
+          "name": "Shedirpharma Sorrento",
+          "link": "/team/6429",
+          "id": "6429",
+          "players": [
+            {
+              "name": "PONTECORVO Paolo",
+              "number": "1",
+              "position": "Libero",
+              "id": "PON-PAO-98",
+              "fipavId": "2383583"
+            },
+            {
+              "name": "RICCI MACCARINI Lorenzo",
+              "number": "4",
+              "position": "Palleggiatore",
+              "id": "RIC-LOR-03",
+              "fipavId": "2687464"
+            },
+            {
+              "name": "GARGIULO Mariano",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "GAR-MAR-02",
+              "fipavId": "3219563"
+            },
+            {
+              "name": "PILOTTO Enrico",
+              "number": "7",
+              "position": "Centrale",
+              "id": "PIL-ENR-98",
+              "fipavId": "2870610"
+            },
+            {
+              "name": "DISABATO Piervito",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "DIS-PIE-01",
+              "fipavId": "2450639"
+            },
+            {
+              "name": "PROSPERI TURRI Francesco",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "TUR-FRA-01",
+              "fipavId": "2798421"
+            },
+            {
+              "name": "BELLUCCI Alessandro",
+              "number": "14",
+              "position": "Palleggiatore",
+              "id": "BEL-ALE-97",
+              "fipavId": "2606793"
+            },
+            {
+              "name": "GAROFOLO Fabrizio",
+              "number": "15",
+              "position": "Centrale",
+              "id": "GAR-FAB-98",
+              "fipavId": "3117605"
+            },
+            {
+              "name": "GRIMALDI Gabriele",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "GRI-GAB-96",
+              "fipavId": "2657092"
+            },
+            {
+              "name": "GOZZO Stefano",
+              "number": "17",
+              "position": "Schiacciatore",
+              "id": "GOZ-STE-94",
+              "fipavId": "2553786"
+            },
+            {
+              "name": "CAVASIN Alberto",
+              "number": "19",
+              "position": "Schiacciatore",
+              "id": "CAV-ALB-01",
+              "fipavId": "2807580"
+            },
+            {
+              "name": "CARCAGNÌ Francesco",
+              "number": "21",
+              "position": "Schiacciatore",
+              "id": "CAR-FRA-04"
+            },
+            {
+              "name": "IMPERATORE Antonio",
+              "number": "99",
+              "position": "Centrale",
+              "id": "IMP-ANT-99",
+              "fipavId": "2549889"
+            }
+          ]
+        },
+        {
+          "name": "Smartsystem Fano",
+          "link": "/team/6431",
+          "id": "6431",
+          "players": [
+            {
+              "name": "BENOCCI Tommaso",
+              "number": "",
+              "position": "Palleggiatore",
+              "id": "BEN-TOM-22",
+              "fipavId": "2999259"
+            },
+            {
+              "name": "FALCIONI Christian",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "FAL-CHR-06",
+              "fipavId": "3345417"
+            },
+            {
+              "name": "GIROLOMETTI Matteo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "GIR-MAT-03",
+              "fipavId": "3365096"
+            },
+            {
+              "name": "MAGNANELLI Davide",
+              "number": "",
+              "position": "Centrale",
+              "id": "MAG-DAV-03"
+            },
+            {
+              "name": "SABATINI Luca",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "SAB-LUC-01",
+              "fipavId": "2693370"
+            },
+            {
+              "name": "SORCINELLI Giacomo",
+              "number": "",
+              "position": "Schiacciatore",
+              "id": "SOR-GIA-05",
+              "fipavId": "3361791"
+            },
+            {
+              "name": "ROBERTI Federico",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "ROB-FED-04",
+              "fipavId": "3384506"
+            },
+            {
+              "name": "GALDENZI Pietro",
+              "number": "3",
+              "position": "Centrale",
+              "id": "GAL-PIE-04",
+              "fipavId": "3108936"
+            },
+            {
+              "name": "MERLO Pietro",
+              "number": "4",
+              "position": "Schiacciatore",
+              "id": "MER-PIE-99",
+              "fipavId": "2851183"
+            },
+            {
+              "name": "PARTENIO Pier Paolo",
+              "number": "5",
+              "position": "Palleggiatore",
+              "id": "PAR-PIE-93",
+              "fipavId": "2067323"
+            },
+            {
+              "name": "RAFFA Mattia",
+              "number": "6",
+              "position": "Libero",
+              "id": "RAF-MAT-96",
+              "fipavId": "2777571"
+            },
+            {
+              "name": "MARGUTTI Pietro",
+              "number": "9",
+              "position": "Schiacciatore",
+              "id": "MAR-PIE-98",
+              "fipavId": "2649465"
+            },
+            {
+              "name": "FOCOSI Leonardo",
+              "number": "10",
+              "position": "Centrale",
+              "id": "FOC-LEO-00",
+              "fipavId": "2715523"
+            },
+            {
+              "name": "MAZZON Nicola",
+              "number": "11",
+              "position": "Palleggiatore",
+              "id": "MAZ-NIC-03"
+            },
+            {
+              "name": "GORI Luca",
+              "number": "13",
+              "position": "Libero",
+              "id": "GOR-LUC-02",
+              "fipavId": "2977448"
+            },
+            {
+              "name": "RIZO GONZALEZ Alejandro",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "RIZ-ALE-90",
+              "fipavId": "3597413"
+            },
+            {
+              "name": "MALETTO Gabriele",
+              "number": "18",
+              "position": "Centrale",
+              "id": "MAL-GAB-99",
+              "fipavId": "2579286"
+            }
+          ]
+        },
+        {
+          "name": "Volley Marcianise",
+          "link": "/team/6432",
+          "id": "6432",
+          "players": [
+            {
+              "name": "ALFIERI Manuel",
+              "number": "1",
+              "position": "Palleggiatore",
+              "id": "ALF-MAN-98",
+              "fipavId": "2565954"
+            },
+            {
+              "name": "DALMONTE Mirco",
+              "number": "2",
+              "position": "Schiacciatore",
+              "id": "DAL-MIR-95",
+              "fipavId": "2860271"
+            },
+            {
+              "name": "VETRANO Gavino",
+              "number": "3",
+              "position": "Centrale",
+              "id": "VET-GAV-91",
+              "fipavId": "2417269"
+            },
+            {
+              "name": "DI FILIPPO Domenico",
+              "number": "4",
+              "position": "Centrale",
+              "id": "DIF-DOM-07"
+            },
+            {
+              "name": "PASCUCCI Giovanni",
+              "number": "5",
+              "position": "Schiacciatore",
+              "id": "PAS-GIO-04",
+              "fipavId": "3396685"
+            },
+            {
+              "name": "FAENZA Nicola",
+              "number": "6",
+              "position": "Palleggiatore",
+              "id": "FAE-NIC-98",
+              "fipavId": "2458823"
+            },
+            {
+              "name": "GALLO Tomas",
+              "number": "7",
+              "position": "Schiacciatore",
+              "id": "GAL-TOM-98",
+              "fipavId": "3753815"
+            },
+            {
+              "name": "BALLAN Riccardo",
+              "number": "8",
+              "position": "Centrale",
+              "id": "BAL-RIC-97"
+            },
+            {
+              "name": "CAI Nicolò",
+              "number": "9",
+              "position": "Centrale",
+              "id": "CAI-NIC-03"
+            },
+            {
+              "name": "BIZZARRO Giuseppe",
+              "number": "10",
+              "position": "Libero",
+              "id": "BIZ-GIU-93",
+              "fipavId": "2368158"
+            },
+            {
+              "name": "CEREDA Mattia",
+              "number": "12",
+              "position": "Libero",
+              "id": "CER-MAT-97",
+              "fipavId": "2370208"
+            },
+            {
+              "name": "FORABOSCHI Bruno",
+              "number": "13",
+              "position": "Schiacciatore",
+              "id": "FOR-BRU-06"
+            },
+            {
+              "name": "LEONE Alfonso Maria",
+              "number": "14",
+              "position": "Schiacciatore",
+              "id": "LEO-ALF-00",
+              "fipavId": "3106817"
+            },
+            {
+              "name": "COMPAGNONI Federico",
+              "number": "16",
+              "position": "Schiacciatore",
+              "id": "COM-FED-03",
+              "fipavId": "2985833"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

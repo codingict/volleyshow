@@ -1,0 +1,46 @@
+<!-- Top toolbar Begins -->
+<mat-toolbar color="secondary">
+    <mat-toolbar-row>
+        <button mat-icon-button routerLink="/mobile/teams">
+            <mat-icon>arrow_back_ios</mat-icon>
+          </button>
+        <span style="margin-left: 4px;">Player detail</span>
+        <span class="example-spacer" style="flex: 1 1 auto;"></span>
+        <!--
+        <button mat-icon-button class="example-icon" aria-label="Menu icon button">
+            <mat-icon>menu</mat-icon>
+        </button>
+        -->
+    </mat-toolbar-row>
+</mat-toolbar>
+<!-- Top toolbar Ends -->
+
+<br>
+<div>
+    QUI CI VA IL DETTAGLIO DEL GIOCATORE PER LA CREAZIONE E LA MODIFICA. IL FORMETTINO PER LA CREAZIONE ATTUALE è TEMPORANEO, SOLO PER TESTARE LA FUNZIONE
+</div>
+<br>
+
+
+<mat-card id="new-player-card">
+    <form>
+      <mat-form-field>
+        <input matInput placeholder="Name"  name="Name" required>
+      </mat-form-field>
+    
+      <mat-form-field>
+        <input matInput type="number" placeholder="Shirt Number"  name="shirtNumber" required>
+      </mat-form-field>
+    
+      <mat-form-field>
+        <input matInput type="number" placeholder="Points" name="points" required>
+      </mat-form-field>
+    
+      <mat-slide-toggle  name="captain">Captain</mat-slide-toggle>
+      <mat-form-field>
+        <mat-label>Libero</mat-label>
+        <input matInput type="number" formControlName="Libero" required min="0" max="2" >
+      </mat-form-field>
+      
+    </form>
+  </mat-card>

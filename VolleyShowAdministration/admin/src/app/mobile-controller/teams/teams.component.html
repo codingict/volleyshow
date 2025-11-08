@@ -1,0 +1,146 @@
+
+
+<div *ngIf="!matchInfo.sets">
+  <div id="introMessage">
+    <h1 style="font-weight: bold; font-size: 3em;">Squadre</h1>
+    <h3>Qui potrai impostare le squadre una volta avviata una nuova partita </h3>
+    </div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#00296b" fill-opacity="1" d="M0,192L60,208C120,224,240,256,360,250.7C480,245,600,203,720,176C840,149,960,139,1080,138.7C1200,139,1320,149,1380,154.7L1440,160L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z"></path></svg>
+
+</div>
+
+<button mat-raised-button *ngIf="matchInfo.sets" (click)="onRefreshImagesPressed()" 
+  class="button-action-teams" style="top: 65px; right: 10px;">
+  <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;" >{{icon_pics}}</mat-icon>
+  Refresh images
+</button>
+
+<mat-tab-group  *ngIf="matchInfo.sets">
+
+    <mat-tab  *ngFor="let tabIndex of ['Home', 'Guest']" label="{{tabIndex}}"> 
+
+      <app-team-selector [homeOrGuest] = "tabIndex" (teamSelected)="onTeamSelected()"></app-team-selector>
+
+      <!-- SQUADRA -->
+      <mat-card class="controller-panel" >
+        <mat-form-field style="font-size: 1.3em;">
+          <mat-label>Team name</mat-label>
+          <input matInput *ngIf="tabIndex == 'Home'" [(ngModel)]="matchInfo.teamname1" (ngModelChange)="syncUpMatchInfo()">
+          <input matInput *ngIf="tabIndex == 'Guest'" [(ngModel)]="matchInfo.teamname2" (ngModelChange)="syncUpMatchInfo()">
+          <mat-icon style="color: lightgray; position: absolute; top: -20px; left: 85px;">flash_on</mat-icon>
+        </mat-form-field>
+        <ngx-colors ngx-colors-trigger *ngIf="tabIndex == 'Home'" [(ngModel)]="matchInfo.teamcolor1"  (ngModelChange)="syncUpMatchInfo();"></ngx-colors>
+        <ngx-colors ngx-colors-trigger *ngIf="tabIndex == 'Guest'" [(ngModel)]="matchInfo.teamcolor2"  (ngModelChange)="syncUpMatchInfo();"></ngx-colors>
+        <mat-icon style="color: lightgray; position: relative; top: -40px; left: 25px;">flash_on</mat-icon>
+
+        <button mat-raised-button (click)="addingNewPlayer=true" style="position: absolute; bottom: 15px; right: 20px;">
+          <mat-icon aria-hidden="false" style="color: lightslategray; margin-right: 8px;">person_add</mat-icon>
+          Add player</button>
+
+
+      </mat-card>
+
+
+      <!-- AGGIUNGI GIOCATORE -->
+      <mat-card id="new-player-card" *ngIf="addingNewPlayer" class="controller-panel" style="font-size: 1.3em;">
+        <button mat-icon-button (click)="addingNewPlayer=false" class="panel-close">
+          <mat-icon>close</mat-icon>
+        </button>
+        <br>
+        <form (ngSubmit)="(tabIndex == 'Home')? addPlayer('1') : addPlayer('2')">
+          <mat-form-field>
+            <input matInput placeholder="Name" [(ngModel)]="newPlayer.Name" name="Name" required>
+          </mat-form-field>
+        
+          <mat-form-field>
+            <input matInput type="number" placeholder="Shirt Number" [(ngModel)]="newPlayer.shirtNumber" name="shirtNumber" required>
+          </mat-form-field>
+        
+          <mat-form-field>
+            <input matInput type="number" placeholder="Points" [(ngModel)]="newPlayer.points" name="points" required>
+          </mat-form-field>
+    
+          <mat-form-field>
+            <mat-label>Position</mat-label>
+            <mat-select [(ngModel)]="newPlayer.Position" name="Position">
+              <mat-option *ngFor="let position of [1,2,3,4,5,6]" [value]="position">{{position}}</mat-option>
+              <mat-option [value]="99">Off</mat-option>
+            </mat-select>
+          </mat-form-field>
+        
+          <mat-slide-toggle [(ngModel)]="newPlayer.captain" name="captain">Captain</mat-slide-toggle>
+
+          <mat-form-field>
+            <mat-label>Libero</mat-label>
+            <mat-select name="Libero"  [(ngModel)]="newPlayer.Libero">
+              <mat-option [value]="0">No</mat-option>
+              <mat-option [value]="1">Libero 1</mat-option>
+              <mat-option [value]="2">Libero 2</mat-option>
+            </mat-select>
+          </mat-form-field>
+        
+          <button type="submit" mat-raised-button color="primary">Create Player</button>
+        </form>
+
+      </mat-card>
+      
+
+      <!-- POPUP EDIT GIOCATORI -->
+      <div class="popup-container" *ngIf="isEditFormPopupOpened">
+        <mat-card>
+          <button mat-icon-button (click)="isEditFormPopupOpened=false" class="panel-close">
+            <mat-icon>close</mat-icon>
+          </button>
+          <br>
+
+          <app-player-form></app-player-form>
+        </mat-card>
+      </div>
+
+
+      <!-- LISTA GIOCATORI -->
+      <mat-list *ngIf="tabIndex == 'Home'" class="controller-panel" style="background: white;">
+          <mat-list-item *ngFor="let player of playersHome" (click)="editPlayer(player, '1')"  [ngStyle]="{'background-color': (!player.shirtNumber)? '#ffdfdf' : ''}">
+            <button mat-icon-button>
+              <mat-icon style="color: lightgray;" (click)="removePlayer('1', player.shirtNumber)">delete</mat-icon>
+            </button>
+            <span matLine class="list-item-text">
+              <b>#{{ player.shirtNumber }}</b> {{ player.Name }}</span>
+            <span matLine>
+              <span *ngIf="player.Position" class="chip-player-position{{ (player.Position > 0 && player.Position <= 6)? '' : '-off' }}">POS: {{ (player.Position > 0 && player.Position <= 6)? player.Position : "OFF" }} </span>
+              <span *ngIf="player.captain" class="chip-player-captain"> C </span>
+              <span *ngIf="player.Libero == 1" class="chip-player-libero"> L1 </span>
+              <span *ngIf="player.Libero == 2" class="chip-player-libero"> L2 </span>
+            </span>
+            
+            <mat-divider></mat-divider>
+
+          </mat-list-item>
+
+      </mat-list>
+      
+      <mat-list *ngIf="tabIndex == 'Guest'" class="controller-panel" style="background: white;">
+          <mat-list-item *ngFor="let player of playersGuest" (click)="editPlayer(player, '2')" [ngStyle]="{'background-color': (!player.shirtNumber)? '#ffdfdf' : ''}">
+            <button mat-icon-button>
+              <mat-icon style="color: lightgray;" (click)="removePlayer('2', player.shirtNumber)">delete</mat-icon>
+            </button>
+            <span matLine class="list-item-text"  >
+              <b>#{{ player.shirtNumber }}</b> {{ player.Name }}</span>
+            <span matLine>
+              <span *ngIf="player.Position" class="chip-player-position{{ (player.Position > 0 && player.Position <= 6)? '' : '-off' }}">POS: {{ (player.Position > 0 && player.Position <= 6)? player.Position : "OFF" }} </span>
+              <span *ngIf="player.captain" class="chip-player-captain"> C </span>
+              <span *ngIf="player.Libero == 1" class="chip-player-libero"> L1 </span>
+              <span *ngIf="player.Libero == 2" class="chip-player-libero"> L2 </span>
+            </span>
+            <mat-divider></mat-divider>
+          </mat-list-item>
+
+      </mat-list>    
+    </mat-tab>
+</mat-tab-group>
+
+
+
+<div style="display: block;margin-top: 60px;">.</div>
+
+

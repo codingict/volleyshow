@@ -1,0 +1,39 @@
+<mat-radio-group [(ngModel)]="guestFirst" >
+  <mat-radio-button [value]="true">Guest first</mat-radio-button>
+  <mat-radio-button [value]="false">Home first</mat-radio-button>
+</mat-radio-group>
+
+<button mat-raised-button (click)="tryToPrepareTemplateConfig()" *ngIf="registryLoaded" style="margin-top: 12px;">
+  <mat-icon aria-hidden="false" style="color: lightslategray;">playlist_add_check</mat-icon>
+  Setup Starting 6
+</button>
+
+<!-- Include the necessary imports in your component's template -->
+<table mat-table [dataSource]="templateConfig.steps" class="mat-elevation-z8" style="width: 100%; margin: 12px 0 48px;" *ngIf="showStepsTable">
+    <!-- Define the columns -->  
+    <ng-container matColumnDef="stepNumber">
+        <th mat-header-cell *matHeaderCellDef>#</th>
+        <td mat-cell *matCellDef="let i = index">{{ i + 1 }}</td>
+      </ng-container>
+
+    <ng-container matColumnDef="type">
+      <th mat-header-cell *matHeaderCellDef>Type</th>
+      <td mat-cell *matCellDef="let step"> <mat-icon aria-hidden="false" style="color: gray;">{{ (step.type=='team')? "beenhere" : "person" }}</mat-icon></td>
+    </ng-container>
+  
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef>Name</th>
+      <td mat-cell *matCellDef="let step">{{ step.name.substring(0, 15) }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="play">
+        <th mat-header-cell *matHeaderCellDef>Play</th>
+        <td mat-cell *matCellDef="let step"><mat-icon aria-hidden="false" *ngIf="templateConfig.steps.indexOf(step) == stepPlaying + 1 && readyToPlayStep" (click)="playStep()">play_circle_outline</mat-icon></td>
+      </ng-container>
+  
+    <!-- Set the dataSource for the table -->
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <div class="empty-message" *ngIf="!showStepsTable">Starting Six is empty</div>

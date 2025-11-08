@@ -1,0 +1,107 @@
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: normal;
+    align-items: stretch;
+    align-content: normal;
+}
+
+.flex-item {
+    display: block;
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: auto;
+    align-self: stretch;
+    order: 0;
+    margin: 6px 0;
+}
+
+.c-container {
+    display: grid; 
+    grid-auto-columns: 1fr; 
+    grid-auto-rows: 1fr; 
+    grid-template-columns: 1fr 4fr 1fr 4fr 1fr; 
+    grid-template-rows: 1fr; 
+    gap: 0px 0px; 
+    grid-template-areas: 
+        "c-1 c-2 c-3 c-4 c-5"; 
+}
+.c-1 { grid-area: c-1;}
+.c-2 { grid-area: c-2;}
+.c-3 { grid-area: c-3;}
+.c-4 { grid-area: c-4;}
+.c-5 { grid-area: c-5;}
+.c-1, .c-2, .c-3, .c-4, .c-5 {justify-self: center; align-self: center;}
+.c-2, .c-4 {    
+    width: 80%;
+    text-align: center;
+}
+
+.w-100{
+    width: 100%;
+}
+
+.c-container-player {  
+    display: grid;
+    grid-template-columns: 4fr 0fr 4fr;
+    grid-template-rows: 1fr;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "c-1-player c-2-player c-3-player";
+}
+
+.c-1-player { grid-area: c-1-player; }
+.c-2-player { grid-area: c-2-player; }
+.c-3-player { grid-area: c-3-player; text-align: right;}
+  
+
+.btn-team{
+    line-height: 18px; 
+    font-size: 14px; 
+    white-space: normal;
+}
+
+.controller-panel{
+    margin: 8px;
+    margin-top: 0px;
+    border-radius: 12px;
+    box-shadow: none;
+    border: 1px solid #efefef;
+    text-align: center;
+}
+
+
+.panel-close{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.remote-section{
+    background: white;
+    border: 1px solid #efefef;
+    border-radius: 12px;
+    margin: 4px 8px;
+    padding: 8px 4px;
+}
+
+#newMatchScreen > #introMessage{
+    height: 100%;
+    background: #00296b;
+    color: white;
+    padding: 20px;
+}
+
+
+.player-button{
+    width: 70%;
+    border-radius: 12px !important;
+    padding: 0px 8px;
+}
+.player-button-name{
+    display: inline-block; line-height: 16px; width: 80%;
+}

@@ -1,0 +1,29 @@
+<form [formGroup]="templateConfigForm" (ngSubmit)="onSubmit()">
+  <div class="stat-header">Youtube</div>
+  
+  <mat-slide-toggle  class="form-group" name="showYoutube" formControlName="showYoutube" style="margin: 12px 0">Show YouTube</mat-slide-toggle>
+
+  <mat-form-field appearance="fill">
+    <mat-label>YouTube URL</mat-label>
+    <input matInput formControlName="youtubeUrl" placeholder="Enter YouTube URL">
+  </mat-form-field>
+
+  <br>
+
+  <div class="stat-header">Banner</div>
+
+  <mat-slide-toggle  class="form-group" name="showBanner" formControlName="showBanner" style="margin: 12px 0">Show Banner</mat-slide-toggle>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Banner URL</mat-label>
+    <input matInput formControlName="bannerUrl" placeholder="Enter Banner URL">
+  </mat-form-field>
+
+
+
+  <button mat-raised-button type="submit" color="accent" style="margin: 12px 0 40px 0;">
+    <mat-icon aria-hidden="false">publish</mat-icon>
+    Save
+  </button>
+
+</form>

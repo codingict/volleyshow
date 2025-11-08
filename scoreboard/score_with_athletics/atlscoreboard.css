@@ -1,0 +1,160 @@
+/* CODING SRLS (c) 2022 */
+
+
+/* basic (no customizable)*/
+*{margin:0; padding:0}
+html, body {overflow: hidden; cursor: none}
+strong, em {font-weight: normal; font-style: normal}
+.container {
+	width: 100vw; width: 100vw; 
+	font-family: 'Oswald', sans-serif; font-size: 3vh;
+	border: none; color: #111; background: white;
+	display: grid; box-sizing: border-box;
+	grid-template-rows: repeat(16, 6.25vh); 
+	grid-template-columns: repeat(8, 12.5vw)}
+.main {display:flex}
+.box, .sgrlogo:before, .vs,
+.boxhomesets, .boxguestsets,
+.sethome, .setguest,
+.boxhometeam, .boxguestteam {position: relative; display: flex; justify-content: center; align-items: center; text-align: center}
+.sgrlogo:before {content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1}
+.boxhomesets, .boxguestsets, .space {font-weight: bold;}
+.boxhometeam {padding: 0 1vw 0 15vw; text-align: right;}
+.boxguestteam {padding: 0 15vw 0 1vw; text-align: left;}
+.secondliners {font-weight: bold; border: solid 1px #ccc;}
+.boxhometeam span, .boxguestteam span {width: 100%; font-weight: bold; text-transform: uppercase}
+.boxhomesets, .boxguestsets {padding: 0 1vw; transform: none}
+.boxhomepts, .boxguestpts {padding: 0 2vw; font-weight: bold}
+.boxhomelogo, .boxguestlogo {content:''; position: absolute; top:0; right:0; width:30%; height:100%;}
+.boxhomelogo {left:0}
+.boxguestlogo {right:0}
+.secondliners:before, .labelset {margin: 0 .75em; font-weight: normal}
+.asidehome {justify-content: flex-start}
+.asideguest {justify-content: flex-end}
+.boxguesttimeouts:before, .boxhometimeouts:before {content: 'T/O'}
+.boxguestsubstitions:before, .boxhomesubstitions:before {content: 'SUB'}
+.boxguestchallenges:before, .boxhomechallenges:before {content: 'CHA'}
+.sethome, .setguest {font-weight: bold; width: calc(50% - 3vh)}
+.sethome {justify-content: flex-end}
+.setguest {justify-content: flex-start}
+.labelset {width: 6vh}
+.vs {z-index:1;}
+
+
+/* automatismi */
+.serveHome.active  {background: linear-gradient(-72deg, #FFF 20%, #eee 61%, var(--color_home) 100%)}
+.serveGuest.active {background: linear-gradient(72deg, #FFF 20%, #eee 61%, var(--color_guest) 100%)}
+.sethome.active {background: linear-gradient(-72deg, transparent 31%, var(--color_home) 100%)}
+.setguest.active {background: linear-gradient(72deg, transparent 31%, var(--color_guest) 100%)}
+
+
+/* box position*/
+.boxhometeam 				{grid-row: 1/3; grid-column: 1/4}
+.boxguestteam 				{grid-row: 1/3; grid-column: 6/9}
+.boxhomesets 				{grid-row: 1/3; grid-column: 4/5}
+.boxguestsets 				{grid-row: 1/3; grid-column: 5/6}
+.sgrlogo 					{grid-row: 14/16; grid-column: 4/6}
+.boxtimer 					{grid-row: 16/17; grid-column: 4/6}
+.boxhomepts 				{grid-row: 3/10; grid-column: 3/5}
+.boxguestpts 				{grid-row: 3/10; grid-column: 5/7}
+.vs 						{grid-row: 3/10; grid-column: 3/7}
+
+.box1set 					{grid-row: 10/11; grid-column: 3/7}
+.box2set 					{grid-row: 11/12; grid-column: 3/7}
+.box3set 					{grid-row: 12/13; grid-column: 3/7}
+.box4set 					{grid-row: 13/14; grid-column: 3/7}
+
+.boxhometimeouts 			{grid-row: 14/15; grid-column: 3/4}
+.boxhomesubstitions 		{grid-row: 15/16; grid-column: 3/4}
+.boxhomechallenges 			{grid-row: 16/17; grid-column: 3/4}
+.boxguesttimeouts 			{grid-row: 14/15; grid-column: 6/7}
+.boxguestsubstitions		{grid-row: 15/16; grid-column: 6/7}
+.boxguestchallenges 		{grid-row: 16/17; grid-column: 6/7}
+
+.secondaryview.boxhomepts 	{grid-row: 1/3; grid-column: 1/2}
+.secondaryview.boxguestpts 	{grid-row: 1/3; grid-column: 8/9}
+.secondaryview.bannerbox 	{grid-row: 3/17; grid-column: 1/11}
+
+.asidehome 					{grid-row: 3/17; grid-column: 1/3}
+.asideguest 				{grid-row: 3/17; grid-column: 7/9}
+
+
+/* font */
+.boxhometeam span, .boxguestteam span {font-size: 4vh; line-height: 4vh}
+.box, .sgrlogo:before {font-size: 3vh;}
+.boxhomepts, .boxguestpts, .vs {font-size: 14vw}
+.secondliners, .sethome, .setguest {font-size: 6vh}
+.secondliners:before, .labelset, .asidehome {font-size: 3vh}
+.boxhomesets, .boxguestsets {font-size: 5vw;}
+.boxtimer {font-size: 4vh}
+.secondaryview.boxhomepts, .secondaryview.boxguestpts {font-size: 12vh}
+
+
+/* color */
+.boxhometeam, .boxguestteam {background: white linear-gradient(-72deg, white 20%, #eee 51%, #111 100%)}
+.boxtimer {background: white; color: #111}
+.boxhomesets, .boxguestsets {color: white; background: #111; text-stroke: 3px #333; -webkit-text-stroke: 3px #333;}
+.secondliners {background: white; color: #000;}
+.secondliners.before, .labelset {color: #333}
+.secondaryview.boxhomepts, .secondaryview.boxguestpts {text-stroke: 3px #333; -webkit-text-stroke: 3px #333;background:white}
+
+
+/* secondary view */
+.secondaryview {z-index: 1}
+.secondaryview.bannerbox {justify-content: space-evenly; background: linear-gradient(0deg, #333 0%, white 21%, white 81%, #666 99%)}
+/* timeout */
+.timeouttitle {font-size: 14vh}
+.timeouttime {background: #111; font-size: 18vh; color: white; height: 24vh; min-width: 20vw;}
+/* sustition */
+.substitionIn {animation: zoom-in 3s infinite;}
+.substitionOut {animation: zoom-out 3s infinite;}
+.substitiontitle {font-size: 12vh; font-weight: bold;}
+.substitionname {font-size: 4vh}
+.substitionarrows {height: 10vh; min-width: 26vw;}
+.substitionshirt {color: white; height: 20vh; font-size: 10vh; font-weight: bold; text-stroke: 3px #333; -webkit-text-stroke: 3px #333; min-width: 20vw; background: #111 url(img/Shirt.png) no-repeat center; background-size: 100% 100%; padding-top: 9vh;}
+.substitionphoto {height: 20vh; min-width: 20vw; background-repeat: no-repeat; background-position: center; background-size: contain;}
+/* challenge */
+.challengeteam1, .challengeteam2 {display: none; font-weight: bold; font-size: 8vh; margin-bottom: 2vh; text-stroke: 3px #333; -webkit-text-stroke: 3px #333;}
+.challengetitle {font-size: 8vh; animation: pulse 3s infinite;}
+.challengetype {font-size: 14vh; font-weight: bold}
+.challengeteam {font-size: 8vh}
+.challengeresult {background: #111; font-size: 16vh; color: white; height:24vh; min-width:20vw}
+
+
+/* animation */
+@keyframes fade {
+	0% { opacity: 0; }
+	100% { opacity: 1; }
+}
+@keyframes pulse {
+	0% { transform: scale(0.9); }
+	90% { transform: scale(2); }
+	100% { transform: scale(0.9); }
+}
+@keyframes zoom-in {
+	0% { transform: scale(1); }
+	100% { transform: scale(1.2); }
+}
+@keyframes zoom-out {
+	0% { transform: scale(1); }
+	100% { transform: scale(0.7); }
+}
+
+
+/* aside */
+.asidehome table {float: left;}
+.asideguest table {float: right;}
+.asidehome table, .asideguest table {width: 100%; font-size: 2.5vh; background: #eee}
+.asidehome table td, .asideguest table td {border-bottom: solid 1px #ccc}
+.asidehome #playerName, .asideguest #playerName {text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: hidden; font-weight: bold; width: 17vw}
+#playerShirtNumber {padding: 0 0.5rem;}
+#playerImage {height: 4vh; max-width: 2vw}
+.asidehome.roleC:after  {font-size: 2vh; margin: 0 1vw; content: "C"; border-radius: 50%; height: 1.75vw; width: 1.75vw; color: white; background-color: #aaa}
+.asideguest.roleC:before {font-size: 2vh; margin: 0 1vw; content: "C"; border-radius: 50%; height: 1.75vw; width: 1.75vw; color: white; background-color: #aaa}
+.asidehome.roleL:after {font-size: 2vh; margin: 0 1vw; content: "L"; border-radius: 50%; height: 1.75vw; width: 1.75vw; color: white; background-color: #aaa}
+.asideguest.roleL:before {font-size: 2vh; margin: 0 1vw; content: "L"; border-radius: 50%; height: 1.75vw; width: 1.75vw; color: white; background-color: #aaa}
+.asidehome.roleCoach:before {font-size: 2vh; padding: 0 0.5vw 0 0; content: "Couch"; color: #333}
+.asideguest.roleCoach:after {font-size: 2vh; padding: 0 0 0 0.5vw; content: "Couch"; color: #333}
+.asidehome.roleAssist:before {font-size: 2vh; padding: 0 0.5vw 0 0; content: "Assist"; color: #333}
+.asideguest.roleAssist:after {font-size: 2vh; padding: 0 0 0 0.5vw; content: "Assist"; color: #333}
+.player {height: 5vh;}

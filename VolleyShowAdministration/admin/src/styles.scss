@@ -1,0 +1,147 @@
+@import '~material-design-icons/iconfont/material-icons.css';
+
+/* Material Theming */
+@import '~@angular/material/theming';
+$vh-blue: (
+    50 : #e0e5ed,
+    100 : #b3bfd3,
+    200 : #8094b5,
+    300 : #4d6997,
+    400 : #264981,
+    500 : #00296b,
+    600 : #002463,
+    700 : #001f58,
+    800 : #00194e,
+    900 : #000f3c,
+    A100 : #7285ff,
+    A200 : #3f59ff,
+    A400 : #0c2dff,
+    A700 : #0021f1,
+    contrast: (
+        50 : #000000,
+        100 : #000000,
+        200 : #000000,
+        300 : #ffffff,
+        400 : #ffffff,
+        500 : #ffffff,
+        600 : #ffffff,
+        700 : #ffffff,
+        800 : #ffffff,
+        900 : #ffffff,
+        A100 : #000000,
+        A200 : #ffffff,
+        A400 : #ffffff,
+        A700 : #ffffff,
+    )
+);
+
+$app-primary: mat-palette($vh-blue);
+$app-accent:  mat-palette($mat-amber, A200, A100, A400);
+$app-warn:    mat-palette($mat-red);
+$app-theme: mat-light-theme($app-primary, $app-accent, $app-warn);
+@include mat-core();
+@include angular-material-theme($app-theme);
+
+
+@font-face{
+    font-family:"FontAwesome";
+    src: url('fontawesome-webfont.ttf')
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; color:#333333 }
+
+.bg-color0 {background-color: #e0e0e0 !important;color:rgba(0,0,0,.87) !important; }
+.bg-color1 {background-color: #0A2883 !important;color:#FFFFFF !important; }
+.bg-color2 {background-color: #FDD200 !important;color:#333333 !important; }
+.bg-color3 {background-color: #ff0000 !important;color:#FFFFFF !important; }
+.bg-color4 {background-color: #333333 !important;color:#FFFFFF !important; }
+
+#logo{ height:6rem;}
+
+.flex-spacer { flex: 1 1 auto; }
+
+small {font-size: 80%;}
+.float-left {float:left}
+.float-right {float:right}
+
+.main-container { height:calc(100%) }
+
+.menu-sidenav {
+    background-color: #333333;
+    color: #FFFFFF;
+}
+
+.menu-sidenav-secondary {
+    background-color: #FFFFFF;
+    color: #0A2883;
+}
+
+.listitem-menu {
+    cursor: pointer;
+    color: #FFFFFF !important;
+}
+
+.menu-sidenav-secondary .listitem-menu {
+    color: #0A2883 !important;
+}
+
+li::marker { display:none; }
+
+.listitem-menu:hover { opacity: 0.8; }
+
+
+/* OVERRIDE */
+
+.mat-radio-button {
+    margin-right: 1rem;
+}
+
+.mat-slide-toggle.mat-checked .mat-slide-toggle-bar {
+    background-color: rgba(10,40,130,.54);
+}
+
+.mat-form-field { margin-right: 20px }
+
+.mat-radio-button.mat-accent .mat-radio-inner-circle, .mat-radio-button.mat-accent .mat-radio-ripple .mat-ripple-element:not(.mat-radio-persistent-ripple),
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-persistent-ripple, .mat-radio-button.mat-accent:active .mat-radio-persistent-ripple,
+.mat-slider.mat-accent .mat-slider-track-fill, .mat-slider.mat-accent .mat-slider-thumb, .mat-slider.mat-accent .mat-slider-thumb-label,
+.mat-slide-toggle.mat-checked .mat-slide-toggle-thumb {
+    background-color: #0A2883;
+}
+
+.mat-radio-button.mat-accent.mat-radio-checked .mat-radio-outer-circle {
+    border-color: #0A2883;
+}
+
+
+.mat-raised-button {
+    border-radius:18px !important;
+}
+
+.mat-button.mat-warn, .mat-icon-button.mat-warn, .mat-stroked-button.mat-warn {
+    color: #ff0000;
+}
+
+.mat-list-item.active{
+    background-color: #0A2883;
+    color:#FFFFFF !important;
+}
+@media (max-width: 768px) {
+
+    #logo{ height:3rem;}
+    
+    .mat-body, .mat-body-1, .mat-typography,
+    .mat-list-base .mat-list-item,
+    .mat-chip { font-size: 12px; }
+
+    .mat-toolbar,
+    .mat-card-title { font-size: 18px; }
+
+    .mat-form-field,
+    .mat-radio-button { display: block!important; margin:5px 0 }
+  
+    .main-container { height:calc(100% - 54px) }
+
+    .hide_mobile{display:none}
+}

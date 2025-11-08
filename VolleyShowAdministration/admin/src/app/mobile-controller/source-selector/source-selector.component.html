@@ -1,0 +1,42 @@
+<!--
+<div>
+    <mat-form-field>
+      <mat-label>Source</mat-label>
+      <mat-select>
+        <mat-option *ngFor="let option of optionsSource" [value]="option.value">
+          {{ option.viewValue }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  
+    <mat-form-field>
+      <mat-label>League</mat-label>
+      <mat-select>
+        <mat-option *ngFor="let option of optionsLeague" [value]="option.value">
+          {{ option.viewValue }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+  -->
+
+  <div>
+    <mat-form-field>
+      <mat-label>Source</mat-label>
+      <mat-select [(ngModel)]="scoreboardConfig.settings.source" name="source" (selectionChange)="onSelectChange()">
+        <mat-option *ngFor="let option of optionsSource" [value]="option.value">
+          {{ option.viewValue }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  
+    <mat-form-field>
+      <mat-label>League</mat-label>
+      <mat-select [(ngModel)]="scoreboardConfig.settings.league" name="league" (selectionChange)="onSelectChange()">
+        <mat-option *ngFor="let option of optionsLeague" [value]="option.value">
+          {{ option.viewValue }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+  

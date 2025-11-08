@@ -1,0 +1,93 @@
+<!--
+      <mat-expansion-panel *ngFor="let statGroup of getStatisticsControls(); let i = index" [formGroupName]="i">
+-->
+
+
+<form [formGroup]="templateConfigForm" (ngSubmit)="onSubmit()">
+  <div class="stat-header">Player comparison</div>
+  <mat-accordion>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <div class="mat-header-custom">
+          {{templateConfigForm.value.playerStatName}}
+          <br><span style="font-size: 10px;">{{templateConfigForm.value.playerNameHome}} - {{templateConfigForm.value.playerNameGuest}}</span> 
+        </div>
+      </mat-expansion-panel-header>
+
+      <div class="form-group">
+        <mat-form-field>
+          <mat-label>Statistic name</mat-label>
+          <input matInput type="string" formControlName="playerStatName">
+        </mat-form-field>
+      </div>
+
+      <mat-form-field >
+        <mat-label>Home</mat-label>
+        <mat-select name="playerHome" (selectionChange)="updateConfigFormAfterPlayerSelection('1', $event.value, $event.source.triggerValue)">
+          <mat-option *ngFor="let player of matchInfo.players1" [value]="player.PlayerID"> {{player.Name}} </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field >
+        <mat-label>Guest</mat-label>
+        <mat-select name="playerGuest"  (selectionChange)="updateConfigFormAfterPlayerSelection('2', $event.value, $event.source.triggerValue)">
+          <mat-option *ngFor="let player of matchInfo.players2" [value]="player.PlayerID"> {{player.Name}} </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+    </mat-expansion-panel>
+  </mat-accordion>
+
+  <br>
+  <div class="stat-header">Team comparison</div>
+  <mat-accordion>
+    <ng-container formArrayName="statistics">
+      <mat-expansion-panel *ngFor="let statGroup of statistics.controls; let i = index">
+
+      <mat-expansion-panel-header>
+        <mat-panel-title>{{statGroup.value.statName}}</mat-panel-title>
+      </mat-expansion-panel-header>
+
+      <div [formGroupName]="i">
+        <div class="form-group" >
+          <mat-form-field>
+            <mat-label>Stat name</mat-label>
+            <input matInput type="string" formControlName="statName">
+          </mat-form-field>
+        </div>
+        <div class="form-group" >
+          <mat-form-field>
+            <mat-label>Home</mat-label>
+            <input matInput type="number" formControlName="statHome">
+          </mat-form-field>
+        </div>
+        <div class="form-group" >
+          <mat-form-field>
+            <mat-label>Guest</mat-label>
+            <input matInput type="number" formControlName="statGuest">
+          </mat-form-field>
+        </div>
+        <div class="form-group" >
+          <mat-form-field>
+            <mat-label>Max</mat-label>
+            <input matInput type="number" formControlName="statMax">
+          </mat-form-field>
+        </div>
+      </div>
+    </mat-expansion-panel>
+  </ng-container>
+  </mat-accordion>
+
+  <br>
+  <mat-slide-toggle  class="form-group" name="showBanners" formControlName="showBanners" style="margin: 12px 0">Show banners</mat-slide-toggle>
+  <mat-slide-toggle  class="form-group" name="showPlayerComparison" formControlName="showPlayerComparison" style="margin: 12px 0">Show player comparison</mat-slide-toggle>
+  <br>
+  <button mat-raised-button (click)="updateStatisticsFromDataVolley()">
+    <mat-icon aria-hidden="false" style="color: lightslategray;">playlist_add_check</mat-icon>
+    Get automatic statistics</button>
+
+  <button mat-raised-button type="submit" color="accent" style="margin: 12px 0 40px 0;">
+    <mat-icon aria-hidden="false">publish</mat-icon>
+    Save
+  </button>
+</form>
